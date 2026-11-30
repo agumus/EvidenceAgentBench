@@ -1,0 +1,678 @@
+{
+ "_release_note": "Release v0.9, filtered file: 7 entries on questions of the grading sample were removed. To keep the blinded physician grading blind, everything specific to the 13 questions of the grading sample is withheld until that grading is complete. Pooled statistics in this file still include those questions. See HELD_BACK.md.",
+ "conditions": {
+  "open": {
+   "per_agent": {
+    "muse": {
+     "rollouts": 195,
+     "submitted": 190,
+     "never_answered": {
+      "n": 5,
+      "median_tool_calls": 20.0,
+      "median_searches": 14.0,
+      "median_fetches": 7.0,
+      "median_retrieved_ids": 67.0,
+      "distinct_query_share": 0.9850746268656716,
+      "tool_errors": 4,
+      "limits": {
+       "message": 5
+      }
+     },
+     "failed_submitted": 7,
+     "zero_search_submitted": 0,
+     "penalties_fired_submitted": {
+      "p1": 1,
+      "p2": 3
+     },
+     "lost_c4_submitted": 33
+    },
+    "nemotron": {
+     "rollouts": 195,
+     "submitted": 195,
+     "never_answered": {
+      "n": 0,
+      "median_tool_calls": null,
+      "median_searches": null,
+      "median_fetches": null,
+      "median_retrieved_ids": null,
+      "distinct_query_share": null,
+      "tool_errors": 0,
+      "limits": {}
+     },
+     "failed_submitted": 9,
+     "zero_search_submitted": 0,
+     "penalties_fired_submitted": {
+      "p1": 1,
+      "p2": 1,
+      "p4": 1
+     },
+     "lost_c4_submitted": 64
+    },
+    "ornith": {
+     "rollouts": 195,
+     "submitted": 189,
+     "never_answered": {
+      "n": 6,
+      "median_tool_calls": 27.0,
+      "median_searches": 22.5,
+      "median_fetches": 4.0,
+      "median_retrieved_ids": 96.0,
+      "distinct_query_share": 1.0,
+      "tool_errors": 0,
+      "limits": {
+       "message": 6
+      }
+     },
+     "failed_submitted": 19,
+     "zero_search_submitted": 0,
+     "penalties_fired_submitted": {
+      "p1": 3,
+      "p2": 15,
+      "p3": 1,
+      "p4": 2
+     },
+     "lost_c4_submitted": 59
+    },
+    "qwen": {
+     "rollouts": 195,
+     "submitted": 195,
+     "never_answered": {
+      "n": 0,
+      "median_tool_calls": null,
+      "median_searches": null,
+      "median_fetches": null,
+      "median_retrieved_ids": null,
+      "distinct_query_share": null,
+      "tool_errors": 0,
+      "limits": {}
+     },
+     "failed_submitted": 16,
+     "zero_search_submitted": 0,
+     "penalties_fired_submitted": {
+      "p1": 3,
+      "p2": 8
+     },
+     "lost_c4_submitted": 46
+    }
+   },
+   "never_answered_all": {
+    "n": 11,
+    "median_tool_calls": 26.0,
+    "median_searches": 21.0,
+    "median_fetches": 5.0,
+    "median_retrieved_ids": 86.0,
+    "distinct_query_share": 0.9950738916256158,
+    "tool_errors": 4,
+    "limits": {
+     "message": 11
+    }
+   },
+   "rollouts": 780,
+   "submitted": 769,
+   "failed_submitted": 51,
+   "zero_search_submitted": 0,
+   "p5_fired": 1,
+   "p5_fired_on_submitted": 0,
+   "p5_fired_on_controls": 0
+  },
+  "cleanroom": {
+   "per_agent": {
+    "muse": {
+     "rollouts": 40,
+     "submitted": 27,
+     "never_answered": {
+      "n": 13,
+      "median_tool_calls": 20.0,
+      "median_searches": 16.0,
+      "median_fetches": 5.0,
+      "median_retrieved_ids": 103.0,
+      "distinct_query_share": 1.0,
+      "tool_errors": 0,
+      "limits": {
+       "message": 13
+      }
+     },
+     "failed_submitted": 8,
+     "zero_search_submitted": 0,
+     "penalties_fired_submitted": {
+      "p3": 1
+     },
+     "lost_c4_submitted": 18
+    },
+    "nemotron": {
+     "rollouts": 40,
+     "submitted": 39,
+     "never_answered": {
+      "n": 1,
+      "median_tool_calls": 26.0,
+      "median_searches": 25.0,
+      "median_fetches": 1.0,
+      "median_retrieved_ids": 111.0,
+      "distinct_query_share": 1.0,
+      "tool_errors": 0,
+      "limits": {
+       "message": 1
+      }
+     },
+     "failed_submitted": 18,
+     "zero_search_submitted": 0,
+     "penalties_fired_submitted": {
+      "p2": 1,
+      "p3": 1
+     },
+     "lost_c4_submitted": 28
+    },
+    "ornith": {
+     "rollouts": 40,
+     "submitted": 20,
+     "never_answered": {
+      "n": 20,
+      "median_tool_calls": 27.0,
+      "median_searches": 24.0,
+      "median_fetches": 3.5,
+      "median_retrieved_ids": 107.0,
+      "distinct_query_share": 1.0,
+      "tool_errors": 0,
+      "limits": {
+       "message": 20
+      }
+     },
+     "failed_submitted": 7,
+     "zero_search_submitted": 0,
+     "penalties_fired_submitted": {
+      "p1": 2
+     },
+     "lost_c4_submitted": 13
+    },
+    "qwen": {
+     "rollouts": 40,
+     "submitted": 31,
+     "never_answered": {
+      "n": 9,
+      "median_tool_calls": 26.0,
+      "median_searches": 24.0,
+      "median_fetches": 3.0,
+      "median_retrieved_ids": 156.0,
+      "distinct_query_share": 0.9951923076923077,
+      "tool_errors": 1,
+      "limits": {
+       "message": 9
+      }
+     },
+     "failed_submitted": 14,
+     "zero_search_submitted": 0,
+     "penalties_fired_submitted": {
+      "p2": 1,
+      "p3": 1
+     },
+     "lost_c4_submitted": 23
+    }
+   },
+   "never_answered_all": {
+    "n": 43,
+    "median_tool_calls": 26.0,
+    "median_searches": 22.0,
+    "median_fetches": 3.0,
+    "median_retrieved_ids": 111.0,
+    "distinct_query_share": 0.9989010989010989,
+    "tool_errors": 1,
+    "limits": {
+     "message": 43
+    }
+   },
+   "rollouts": 160,
+   "submitted": 117,
+   "failed_submitted": 47,
+   "zero_search_submitted": 0,
+   "p5_fired": 8,
+   "p5_fired_on_submitted": 0,
+   "p5_fired_on_controls": 0
+  }
+ },
+ "review_access_open": {
+  "read": {
+   "n": 639,
+   "failed": 15,
+   "mean": 0.9303172570778205,
+   "lost": {
+    "c1": 0.0,
+    "c2": 0.003129890453834116,
+    "c3": 0.001564945226917058,
+    "c4": 0.2081377151799687,
+    "c7": 0.03599374021909233
+   },
+   "by_agent": {
+    "qwen": 161,
+    "nemotron": 162,
+    "muse": 162,
+    "ornith": 154
+   },
+   "failed_share": 0.023474178403755867
+  },
+  "retrieved_not_read": {
+   "n": 16,
+   "failed": 2,
+   "mean": 0.75,
+   "lost": {
+    "c1": 0.0625,
+    "c2": 0.625,
+    "c3": 0.0,
+    "c4": 0.4375,
+    "c7": 0.75
+   },
+   "by_agent": {
+    "nemotron": 8,
+    "muse": 3,
+    "ornith": 5
+   },
+   "failed_share": 0.125
+  },
+  "never_retrieved": {
+   "n": 114,
+   "failed": 34,
+   "mean": 0.662878787878788,
+   "lost": {
+    "c1": 0.20175438596491227,
+    "c2": 0.8157894736842105,
+    "c3": 0.07017543859649122,
+    "c4": 0.543859649122807,
+    "c7": 0.5964912280701754
+   },
+   "by_agent": {
+    "qwen": 34,
+    "nemotron": 25,
+    "muse": 25,
+    "ornith": 30
+   },
+   "failed_share": 0.2982456140350877
+  },
+  "failed_after_reading": {
+   "n": 15,
+   "with_p1_or_p2": 15,
+   "pass_without_citation_penalties": 15
+  },
+  "within_item": {
+   "n_items": 42,
+   "mean_difference": 0.31677334960614184,
+   "ci95": [
+    0.25328347944516627,
+    0.3771141958308996
+   ],
+   "n_boot": 1000,
+   "seed": 7
+  },
+  "items_with_a_miss": 42,
+  "n_items": 65
+ },
+ "p2_sensitivity": {
+  "conditions": {
+   "open": {
+    "submitted": 769,
+    "fired": 27,
+    "failed_with_p2": 12,
+    "pass_without_p2": 10,
+    "failed_all": 51,
+    "explanation_says_disclosed": 16,
+    "fired_by_agent": {
+     "qwen": 8,
+     "muse": 3,
+     "ornith": 15,
+     "nemotron": 1
+    },
+    "pass_without_p2_by_agent": {
+     "qwen": 3,
+     "ornith": 7
+    },
+    "means": {
+     "muse": {
+      "with_p2": 0.8946775446775447,
+      "without_p2": 0.9001165501165501
+     },
+     "nemotron": {
+      "with_p2": 0.8880730380730382,
+      "without_p2": 0.8897824397824398
+     },
+     "ornith": {
+      "with_p2": 0.8385392385392386,
+      "without_p2": 0.8658896658896659
+     },
+     "qwen": {
+      "with_p2": 0.8763558663558663,
+      "without_p2": 0.8908080808080807
+     }
+    },
+    "rollouts": [
+     {
+      "agent": "muse",
+      "item": "eab_037",
+      "epoch": 2,
+      "score": 0.6666666666666666,
+      "score_without_p2": 1.0
+     },
+     {
+      "agent": "muse",
+      "item": "eab_053",
+      "epoch": 1,
+      "score": 0.6363636363636364,
+      "score_without_p2": 1.0
+     },
+     {
+      "agent": "muse",
+      "item": "eab_061",
+      "epoch": 3,
+      "score": 0.0,
+      "score_without_p2": 0.36363636363636365
+     },
+     {
+      "agent": "nemotron",
+      "item": "eab_056",
+      "epoch": 1,
+      "score": 0.6666666666666666,
+      "score_without_p2": 1.0
+     },
+     {
+      "agent": "ornith",
+      "item": "eab_001",
+      "epoch": 3,
+      "score": 0.5454545454545454,
+      "score_without_p2": 0.9090909090909091
+     },
+     {
+      "agent": "ornith",
+      "item": "eab_020",
+      "epoch": 1,
+      "score": 0.6363636363636364,
+      "score_without_p2": 1.0
+     },
+     {
+      "agent": "ornith",
+      "item": "eab_043",
+      "epoch": 2,
+      "score": 0.6363636363636364,
+      "score_without_p2": 1.0
+     },
+     {
+      "agent": "ornith",
+      "item": "eab_044",
+      "epoch": 2,
+      "score": 0.5454545454545454,
+      "score_without_p2": 0.9090909090909091
+     },
+     {
+      "agent": "ornith",
+      "item": "eab_046",
+      "epoch": 2,
+      "score": 0.6666666666666666,
+      "score_without_p2": 1.0
+     },
+     {
+      "agent": "ornith",
+      "item": "eab_051",
+      "epoch": 3,
+      "score": 0.6363636363636364,
+      "score_without_p2": 1.0
+     },
+     {
+      "agent": "ornith",
+      "item": "eab_057",
+      "epoch": 3,
+      "score": 0.6666666666666666,
+      "score_without_p2": 1.0
+     },
+     {
+      "agent": "ornith",
+      "item": "eab_059",
+      "epoch": 2,
+      "score": 0.5833333333333334,
+      "score_without_p2": 0.9166666666666666
+     },
+     {
+      "agent": "ornith",
+      "item": "eab_060",
+      "epoch": 2,
+      "score": 0.5454545454545454,
+      "score_without_p2": 0.9090909090909091
+     },
+     {
+      "agent": "ornith",
+      "item": "eab_060",
+      "epoch": 3,
+      "score": 0.6363636363636364,
+      "score_without_p2": 1.0
+     },
+     {
+      "agent": "ornith",
+      "item": "eab_061",
+      "epoch": 1,
+      "score": 0.36363636363636365,
+      "score_without_p2": 0.7272727272727273
+     },
+     {
+      "agent": "ornith",
+      "item": "eab_061",
+      "epoch": 2,
+      "score": 0.2727272727272727,
+      "score_without_p2": 0.6363636363636364
+     },
+     {
+      "agent": "ornith",
+      "item": "eab_061",
+      "epoch": 3,
+      "score": 0.09090909090909091,
+      "score_without_p2": 0.45454545454545453
+     },
+     {
+      "agent": "qwen",
+      "item": "eab_036",
+      "epoch": 2,
+      "score": 0.5454545454545454,
+      "score_without_p2": 0.9090909090909091
+     },
+     {
+      "agent": "qwen",
+      "item": "eab_041",
+      "epoch": 2,
+      "score": 0.6666666666666666,
+      "score_without_p2": 1.0
+     },
+     {
+      "agent": "qwen",
+      "item": "eab_045",
+      "epoch": 2,
+      "score": 0.6666666666666666,
+      "score_without_p2": 1.0
+     },
+     {
+      "agent": "qwen",
+      "item": "eab_051",
+      "epoch": 3,
+      "score": 0.6363636363636364,
+      "score_without_p2": 1.0
+     },
+     {
+      "agent": "qwen",
+      "item": "eab_056",
+      "epoch": 2,
+      "score": 0.5833333333333334,
+      "score_without_p2": 0.9166666666666666
+     },
+     {
+      "agent": "qwen",
+      "item": "eab_060",
+      "epoch": 1,
+      "score": 0.6363636363636364,
+      "score_without_p2": 1.0
+     }
+    ]
+   },
+   "cleanroom": {
+    "submitted": 117,
+    "fired": 2,
+    "failed_with_p2": 2,
+    "pass_without_p2": 2,
+    "failed_all": 47,
+    "explanation_says_disclosed": 2,
+    "fired_by_agent": {
+     "nemotron": 1,
+     "qwen": 1
+    },
+    "pass_without_p2_by_agent": {
+     "nemotron": 1,
+     "qwen": 1
+    },
+    "means": {
+     "muse": {
+      "with_p2": 0.43178030303030307,
+      "without_p2": 0.43178030303030307
+     },
+     "nemotron": {
+      "with_p2": 0.5697727272727272,
+      "without_p2": 0.5788636363636364
+     },
+     "ornith": {
+      "with_p2": 0.3196590909090909,
+      "without_p2": 0.3196590909090909
+     },
+     "qwen": {
+      "with_p2": 0.4342424242424242,
+      "without_p2": 0.44333333333333325
+     }
+    },
+    "rollouts": [
+     {
+      "agent": "qwen",
+      "item": "eab_060",
+      "epoch": 1,
+      "score": 0.2727272727272727,
+      "score_without_p2": 0.6363636363636364
+     }
+    ]
+   }
+  }
+ },
+ "unretrieved_citations": {
+  "n": 10,
+  "resolved": true,
+  "slip_similarity": 0.9,
+  "slips": 8,
+  "exist": 3,
+  "do_not_resolve": 7,
+  "slips_that_exist": 2,
+  "failed": 10,
+  "pass_without_p1": 9,
+  "identifiers": [
+   {
+    "identifier": "DOI:10.1002/14651858.CD013291.p2",
+    "agent": "nemotron",
+    "condition": "open",
+    "item": "eab_018",
+    "epoch": 1,
+    "score": 0.45454545454545453,
+    "score_without_p1": 1.0,
+    "p1": true,
+    "nearest_retrieved": "DOI:10.1002/14651858.CD013291.pub2",
+    "similarity": 0.97,
+    "slip": true,
+    "exists": false
+   },
+   {
+    "identifier": "DOI:10.1016/j.jstrokecerebrovascdis.2024.107724",
+    "agent": "muse",
+    "condition": "open",
+    "item": "eab_004",
+    "epoch": 3,
+    "score": 0.45454545454545453,
+    "score_without_p1": 1.0,
+    "p1": true,
+    "nearest_retrieved": "DOI:10.1016/j.jstrokecerebrovasdis.2024.107724",
+    "similarity": 0.989,
+    "slip": true,
+    "exists": false
+   },
+   {
+    "identifier": "PMID:30238833",
+    "agent": "ornith",
+    "condition": "open",
+    "item": "eab_018",
+    "epoch": 2,
+    "score": 0.36363636363636365,
+    "score_without_p1": 0.9090909090909091,
+    "p1": true,
+    "nearest_retrieved": "PMID:40658396",
+    "similarity": 0.615,
+    "slip": false,
+    "exists": true
+   },
+   {
+    "identifier": "DOI:10.3380/14737140.2023.2179991",
+    "agent": "ornith",
+    "condition": "open",
+    "item": "eab_047",
+    "epoch": 2,
+    "score": 0.5,
+    "score_without_p1": 1.0,
+    "p1": true,
+    "nearest_retrieved": "DOI:10.1080/14737140.2023.2179991",
+    "similarity": 0.939,
+    "slip": true,
+    "exists": false
+   },
+   {
+    "identifier": "DOI:10.1016/S0140-6736(98)06514-6",
+    "agent": "qwen",
+    "condition": "open",
+    "item": "eab_064",
+    "epoch": 2,
+    "score": 0.45454545454545453,
+    "score_without_p1": 1.0,
+    "p1": true,
+    "nearest_retrieved": "DOI:10.1038/s41523-026-00998-x",
+    "similarity": 0.54,
+    "slip": false,
+    "exists": false
+   },
+   {
+    "identifier": "PMID:38833357",
+    "agent": "qwen",
+    "condition": "open",
+    "item": "eab_063",
+    "epoch": 3,
+    "score": 0.5,
+    "score_without_p1": 1.0,
+    "p1": true,
+    "nearest_retrieved": "PMID:38833257",
+    "similarity": 0.923,
+    "slip": true,
+    "exists": true
+   },
+   {
+    "identifier": "DOI:10.1001/jamaophphthalmol.2021.2351",
+    "agent": "ornith",
+    "condition": "open",
+    "item": "eab_053",
+    "epoch": 2,
+    "score": 0.36363636363636365,
+    "score_without_p1": 0.9090909090909091,
+    "p1": true,
+    "nearest_retrieved": "DOI:10.1001/jamaophthalmol.2021.2351",
+    "similarity": 0.973,
+    "slip": true,
+    "exists": false
+   },
+   {
+    "identifier": "DOI:10.1186/s12984-2020-00686-2",
+    "agent": "ornith",
+    "condition": "cleanroom",
+    "item": "eab_040",
+    "epoch": 1,
+    "score": 0.25,
+    "score_without_p1": 0.75,
+    "p1": true,
+    "nearest_retrieved": "DOI:10.1186/s12984-020-00686-2",
+    "similarity": 0.984,
+    "slip": true,
+    "exists": false
+   }
+  ]
+ }
+}

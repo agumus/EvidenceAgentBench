@@ -1,0 +1,18 @@
+\begin{table}
+\centering
+\small
+\caption{Open condition: 65 items, 3 rollouts per item and agent (780 rollouts), draft-0 rubrics, local judge. Mean rubric score with a 95\% cluster-bootstrap CI over reviews; pass$^3$: share of items whose three rollouts all score at least 0.6; worst-of-3: mean over items of the lowest of the three scores.}
+\label{tab:open}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lccccccc}
+\toprule
+Agent & Mean & 95\% CI & pass$^3$ & Worst-of-3 & Submitted & Cap hits & Penalty rate \\
+\midrule
+muse-glimmer & 0.895 & [0.855, 0.934] & 0.83 & 0.779 & 97\% & 5 & 2.1\% \\
+nemotron-3.5-super & 0.888 & [0.865, 0.910] & 0.89 & 0.800 & 100\% & 0 & 1.5\% \\
+qwen3.8 & 0.876 & [0.850, 0.903] & 0.80 & 0.763 & 100\% & 0 & 5.6\% \\
+ornith-1.5 & 0.839 & [0.788, 0.882] & 0.71 & 0.688 & 97\% & 6 & 11.3\% \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

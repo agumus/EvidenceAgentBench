@@ -1,0 +1,17 @@
+\begin{table}
+\centering
+\footnotesize
+\caption{Clean-room budget sensitivity: the 24 items on which an agent reached the 40-message cap, re-run with 80 messages (128K context window, 3,000,000-token safety net, 1,800 s; prompt, judge and rubrics unchanged; one rollout each). Paired difference with a cluster-bootstrap 95\% CI; the last column counts rollouts that used more than the base budget.}
+\label{tab:budget}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lccccccc}
+\toprule
+Agent & Submitted & Cap hits & Mean, 40 & Mean, 80 & Difference [95\% CI] & Open, same & $>$40 msgs \\
+\midrule
+muse-glimmer & 11 / 24 & 13 / 0 & 0.275 & 0.569 & +0.295 [+0.163, +0.410] & 0.884 & 11 \\
+qwen3.8 & 15 / 20 & 9 / 4 & 0.379 & 0.451 & +0.072 [$-$0.094, +0.238] & 0.857 & 14 \\
+ornith-1.5 & 4 / 17 & 20 / 7 & 0.113 & 0.400 & +0.286 [+0.167, +0.416] & 0.804 & 14 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

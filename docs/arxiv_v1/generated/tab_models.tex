@@ -1,0 +1,21 @@
+\begin{table}
+\centering
+\footnotesize
+\caption{The four agents and the judges (the judge of record, the second judge and a sensitivity judge), all run locally through Ollama with a 64K-token context window (128K for the budget sensitivity run). Native context from the model metadata; n/r, not reported.}
+\label{tab:models}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{llllccc}
+\toprule
+Ollama tag & Role & Architecture & Params & Weights & Native ctx & Runner \\
+\midrule
+\texttt{qwen3.8:27b-mlx-bf16} & agent & qwen3\_5 & 27.8B & bf16 & 262K & MLX \\
+\texttt{nemotron-3.5-super:120b} & agent & nemotron\_h\_omni (hybrid) & 124.5B & NVFP4 & n/r & llama.cpp \\
+\texttt{muse-glimmer:latest} & agent & muse-glimmer & 27.9B & Q4\_K\_M & 131K & llama.cpp \\
+\texttt{ornith-1.5:35b} & agent & qwen35moe (MoE) & 35.5B & Q4\_K\_M & 262K & llama.cpp \\
+\texttt{gemma4:31b-mlx} & judge & gemma4 & 31.7B & NVFP4 & 262K & MLX \\
+\texttt{laguna-s-2.1:dflash-nvfp4} & second judge & laguna & 118.7B & NVFP4 & 1M & MLX \\
+\texttt{ripple-preview:65b} & sensitivity judge & ricursive & 68.8B & NVFP4 & 2M & MLX \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

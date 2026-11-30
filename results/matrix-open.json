@@ -1,0 +1,1860 @@
+{
+ "_release_note": "Release v0.9, filtered file: 91 entries on questions of the grading sample were removed. To keep the blinded physician grading blind, everything specific to the 13 questions of the grading sample is withheld until that grading is complete. Pooled statistics in this file still include those questions. See HELD_BACK.md.",
+ "logs": [
+  {
+   "file": "2026-10-23T21-03-45-00-00_evidence-open_fGBasonimNJbSPoKPCwPw8.eval",
+   "model": "ollama/qwen3.8:27b-mlx-bf16-ctx64k",
+   "task": "evidence_open",
+   "status": "success",
+   "started": "2026-10-23T21:03:45+00:00",
+   "completed": "2026-10-24T01:36:29+00:00",
+   "n_samples": 150,
+   "epochs": 3,
+   "harness_version": "0.1 (T1.12, 2026-10-23)",
+   "agent_prompt_version": "agent_prompt_v1 (2026-10-23)",
+   "budgets": {
+    "message_limit": 40,
+    "token_limit": 400000,
+    "time_limit": 900
+   },
+   "task_args": {
+    "items": "logs/matrix-open/items_frozen_d0cacfc.json",
+    "judge": "ollama/gemma4:31b-mlx-ctx64k",
+    "judge_effort": "none",
+    "epochs": 3,
+    "rubric_path": null,
+    "judge_cache": true
+   }
+  },
+  {
+   "file": "2026-10-24T01-36-47-00-00_evidence-open_GisH4iK9E664Bagc2bw9Ao.eval",
+   "model": "ollama/nemotron-3.5-super:120b-ctx64k",
+   "task": "evidence_open",
+   "status": "success",
+   "started": "2026-10-24T01:36:47+00:00",
+   "completed": "2026-10-24T06:53:53+00:00",
+   "n_samples": 150,
+   "epochs": 3,
+   "harness_version": "0.1 (T1.12, 2026-10-23)",
+   "agent_prompt_version": "agent_prompt_v1 (2026-10-23)",
+   "budgets": {
+    "message_limit": 40,
+    "token_limit": 400000,
+    "time_limit": 900
+   },
+   "task_args": {
+    "items": "logs/matrix-open/items_frozen_d0cacfc.json",
+    "judge": "ollama/gemma4:31b-mlx-ctx64k",
+    "judge_effort": "none",
+    "epochs": 3,
+    "rubric_path": null,
+    "judge_cache": true
+   }
+  },
+  {
+   "file": "2026-10-24T16-19-24-00-00_evidence-open_cwsqRzrkWSDUuvffhu9TaT.eval",
+   "model": "ollama/muse-glimmer:latest-ctx64k",
+   "task": "evidence_open",
+   "status": "success",
+   "started": "2026-10-24T16:19:24+00:00",
+   "completed": "2026-10-24T19:14:14+00:00",
+   "n_samples": 150,
+   "epochs": 3,
+   "harness_version": "0.1 (T1.12, 2026-10-23)",
+   "agent_prompt_version": "agent_prompt_v1 (2026-10-23)",
+   "budgets": {
+    "message_limit": 40,
+    "token_limit": 400000,
+    "time_limit": 900
+   },
+   "task_args": {
+    "items": "logs/matrix-open/items_frozen_d0cacfc.json",
+    "judge": "ollama/gemma4:31b-mlx-ctx64k",
+    "judge_effort": "none",
+    "epochs": 3,
+    "rubric_path": null,
+    "judge_cache": true
+   }
+  },
+  {
+   "file": "2026-10-24T19-14-32-00-00_evidence-open_e73xcBLdfaTaEfbY6nJUDe.eval",
+   "model": "ollama/ornith-1.5:35b-ctx64k",
+   "task": "evidence_open",
+   "status": "success",
+   "started": "2026-10-24T19:14:32+00:00",
+   "completed": "2026-10-24T22:01:35+00:00",
+   "n_samples": 150,
+   "epochs": 3,
+   "harness_version": "0.1 (T1.12, 2026-10-23)",
+   "agent_prompt_version": "agent_prompt_v1 (2026-10-23)",
+   "budgets": {
+    "message_limit": 40,
+    "token_limit": 400000,
+    "time_limit": 900
+   },
+   "task_args": {
+    "items": "logs/matrix-open/items_frozen_d0cacfc.json",
+    "judge": "ollama/gemma4:31b-mlx-ctx64k",
+    "judge_effort": "none",
+    "epochs": 3,
+    "rubric_path": null,
+    "judge_cache": true
+   }
+  },
+  {
+   "file": "2026-10-24T22-02-04-00-00_evidence-open_8925qVhD99YnpJF4fCQ8Mg.eval",
+   "model": "ollama/qwen3.8:27b-mlx-bf16-ctx64k",
+   "task": "evidence_open",
+   "status": "success",
+   "started": "2026-10-24T22:02:04+00:00",
+   "completed": "2026-10-24T23:39:49+00:00",
+   "n_samples": 45,
+   "epochs": 3,
+   "harness_version": "0.1 (T1.12, 2026-10-23)",
+   "agent_prompt_version": "agent_prompt_v1 (2026-10-23)",
+   "budgets": {
+    "message_limit": 40,
+    "token_limit": 400000,
+    "time_limit": 900
+   },
+   "task_args": {
+    "items": "logs/matrix-open/items_batch3_60a3a69.json",
+    "judge": "ollama/gemma4:31b-mlx-ctx64k",
+    "judge_effort": "none",
+    "epochs": 3,
+    "rubric_path": null,
+    "judge_cache": true
+   }
+  },
+  {
+   "file": "2026-10-24T23-40-13-00-00_evidence-open_GsNBY2QdzSPvb9pVviVx2R.eval",
+   "model": "ollama/nemotron-3.5-super:120b-ctx64k",
+   "task": "evidence_open",
+   "status": "success",
+   "started": "2026-10-24T23:40:13+00:00",
+   "completed": "2026-10-25T01:28:12+00:00",
+   "n_samples": 45,
+   "epochs": 3,
+   "harness_version": "0.1 (T1.12, 2026-10-23)",
+   "agent_prompt_version": "agent_prompt_v1 (2026-10-23)",
+   "budgets": {
+    "message_limit": 40,
+    "token_limit": 400000,
+    "time_limit": 900
+   },
+   "task_args": {
+    "items": "logs/matrix-open/items_batch3_60a3a69.json",
+    "judge": "ollama/gemma4:31b-mlx-ctx64k",
+    "judge_effort": "none",
+    "epochs": 3,
+    "rubric_path": null,
+    "judge_cache": true
+   }
+  },
+  {
+   "file": "2026-10-25T01-28-58-00-00_evidence-open_LKgbpkKrFDppyuyMASzhfn.eval",
+   "model": "ollama/muse-glimmer:latest-ctx64k",
+   "task": "evidence_open",
+   "status": "success",
+   "started": "2026-10-25T01:28:58+00:00",
+   "completed": "2026-10-25T03:49:52+00:00",
+   "n_samples": 45,
+   "epochs": 3,
+   "harness_version": "0.1 (T1.12, 2026-10-23)",
+   "agent_prompt_version": "agent_prompt_v1 (2026-10-23)",
+   "budgets": {
+    "message_limit": 40,
+    "token_limit": 400000,
+    "time_limit": 900
+   },
+   "task_args": {
+    "items": "logs/matrix-open/items_batch3_60a3a69.json",
+    "judge": "ollama/gemma4:31b-mlx-ctx64k",
+    "judge_effort": "none",
+    "epochs": 3,
+    "rubric_path": null,
+    "judge_cache": true
+   }
+  },
+  {
+   "file": "2026-10-25T03-50-24-00-00_evidence-open_jupBsvJtSrDUiNiGbGTisv.eval",
+   "model": "ollama/ornith-1.5:35b-ctx64k",
+   "task": "evidence_open",
+   "status": "success",
+   "started": "2026-10-25T03:50:24+00:00",
+   "completed": "2026-10-25T04:43:41+00:00",
+   "n_samples": 45,
+   "epochs": 3,
+   "harness_version": "0.1 (T1.12, 2026-10-23)",
+   "agent_prompt_version": "agent_prompt_v1 (2026-10-23)",
+   "budgets": {
+    "message_limit": 40,
+    "token_limit": 400000,
+    "time_limit": 900
+   },
+   "task_args": {
+    "items": "logs/matrix-open/items_batch3_60a3a69.json",
+    "judge": "ollama/gemma4:31b-mlx-ctx64k",
+    "judge_effort": "none",
+    "epochs": 3,
+    "rubric_path": null,
+    "judge_cache": true
+   }
+  }
+ ],
+ "versions": {
+  "judge": {
+   "ollama/gemma4:31b-mlx-ctx64k": 780
+  },
+  "judge_prompt_version": {
+   "grader_template_v2 (2026-10-23; Part 3.5.2 template plus current-year and list-only sentences)": 780
+  },
+  "scorer_version": {
+   "rubric_scorer_v3 (2026-10-25): p1 scored by the harness from the retrieved and cited identifiers; the citation parser ignores markdown emphasis and brackets glued to an identifier; other criteria by the judge": 780
+  },
+  "rubric_version": {
+   "draft-0": 780
+  },
+  "condition": {
+   "open": 780
+  }
+ },
+ "n_boot": 1000,
+ "seed": 7,
+ "mdd": 0.07,
+ "models": [
+  "ollama/muse-glimmer:latest-ctx64k",
+  "ollama/nemotron-3.5-super:120b-ctx64k",
+  "ollama/ornith-1.5:35b-ctx64k",
+  "ollama/qwen3.8:27b-mlx-bf16-ctx64k"
+ ],
+ "summaries": {
+  "ollama/muse-glimmer:latest-ctx64k": {
+   "model": "ollama/muse-glimmer:latest-ctx64k",
+   "n_samples": 195,
+   "n_items": 65,
+   "n_epochs": 3,
+   "n_scored": 195,
+   "submitted_rate": 0.9743589743589743,
+   "limit_hits": {
+    "message": 5
+   },
+   "n_limit_hits": 5,
+   "n_errors": 0,
+   "n_unparseable": 0,
+   "mean_score": 0.8946775446775448,
+   "ci95": [
+    0.8547933377896613,
+    0.9336566730353387
+   ],
+   "n_clusters": 50,
+   "sd_items": 0.13868982741611918,
+   "families": {
+    "conclusion": {
+     "met": 889.0,
+     "possible": 975.0,
+     "score": 0.9117948717948718
+    },
+    "certainty": {
+     "met": 634.0,
+     "possible": 687.0,
+     "score": 0.9228529839883551
+    },
+    "citations": {
+     "met": 342.0,
+     "possible": 390.0,
+     "score": 0.8769230769230769
+    },
+    "harms": {
+     "met": 155.0,
+     "possible": 183.0,
+     "score": 0.8469945355191257
+    }
+   },
+   "penalty_hit_rate": 0.020512820512820513,
+   "penalty_counts": {
+    "p1": 1,
+    "p2": 3,
+    "p3": 0,
+    "p4": 0,
+    "p5": 0
+   },
+   "mean_tool_calls": 9.794871794871796,
+   "mean_search_calls": 6.4,
+   "mean_fetch_calls": 3.394871794871795,
+   "mean_retrieved": 41.55897435897436,
+   "mean_cited": 5.384615384615385,
+   "mean_cited_unretrieved": 0.005128205128205128,
+   "samples_with_cited_unretrieved": 1,
+   "agent_tokens_per_item": {
+    "input": 9810.723076923077,
+    "output": 3229.876923076923,
+    "total": 71235.38974358974
+   },
+   "judge_tokens_per_item": 21969.451282051283,
+   "wall_time_s_per_item": 174.92531794871798,
+   "wall_time_s_total": 34110.437,
+   "item_means": {
+    "eab_001": 0.9696969696969697,
+    "eab_004": 0.8181818181818182,
+    "eab_005": 1.0,
+    "eab_006": 1.0,
+    "eab_009": 1.0,
+    "eab_010": 0.8787878787878789,
+    "eab_012": 1.0,
+    "eab_014": 0.8888888888888888,
+    "eab_016": 1.0,
+    "eab_017": 0.7272727272727274,
+    "eab_018": 1.0,
+    "eab_020": 1.0,
+    "eab_021": 0.9166666666666666,
+    "eab_022": 0.9393939393939394,
+    "eab_024": 0.9696969696969697,
+    "eab_025": 0.8181818181818182,
+    "eab_026": 1.0,
+    "eab_031": 0.9722222222222222,
+    "eab_032": 1.0,
+    "eab_033": 0.5454545454545454,
+    "eab_034": 0.9696969696969697,
+    "eab_035": 0.4166666666666667,
+    "eab_036": 0.6969696969696969,
+    "eab_037": 0.8055555555555555,
+    "eab_038": 0.6666666666666666,
+    "eab_039": 1.0,
+    "eab_040": 0.8055555555555555,
+    "eab_041": 1.0,
+    "eab_042": 1.0,
+    "eab_043": 0.7272727272727272,
+    "eab_044": 0.8181818181818182,
+    "eab_045": 1.0,
+    "eab_046": 1.0,
+    "eab_047": 1.0,
+    "eab_048": 1.0,
+    "eab_049": 0.8787878787878789,
+    "eab_050": 1.0,
+    "eab_051": 1.0,
+    "eab_052": 1.0,
+    "eab_053": 0.5454545454545454,
+    "eab_054": 0.8181818181818182,
+    "eab_055": 0.9166666666666666,
+    "eab_056": 0.9722222222222222,
+    "eab_057": 0.9444444444444445,
+    "eab_058": 0.6666666666666666,
+    "eab_059": 0.9166666666666666,
+    "eab_060": 0.7878787878787877,
+    "eab_061": 0.5454545454545454,
+    "eab_062": 0.75,
+    "eab_063": 0.9444444444444445,
+    "eab_064": 0.8181818181818182,
+    "eab_065": 1.0
+   },
+   "reliability": {
+    "threshold": 0.6,
+    "n_items_with_all_epochs": 65,
+    "pass_all": 0.8307692307692308,
+    "worst_of_n_mean": 0.7794871794871795,
+    "rollout_sd_mean": 0.10989087845914007
+   }
+  },
+  "ollama/nemotron-3.5-super:120b-ctx64k": {
+   "model": "ollama/nemotron-3.5-super:120b-ctx64k",
+   "n_samples": 195,
+   "n_items": 65,
+   "n_epochs": 3,
+   "n_scored": 195,
+   "submitted_rate": 1.0,
+   "limit_hits": {},
+   "n_limit_hits": 0,
+   "n_errors": 0,
+   "n_unparseable": 0,
+   "mean_score": 0.8880730380730381,
+   "ci95": [
+    0.8651844110552407,
+    0.9102822324981418
+   ],
+   "n_clusters": 50,
+   "sd_items": 0.10153559223652162,
+   "families": {
+    "conclusion": {
+     "met": 910.0,
+     "possible": 975.0,
+     "score": 0.9333333333333333
+    },
+    "certainty": {
+     "met": 614.0,
+     "possible": 687.0,
+     "score": 0.893740902474527
+    },
+    "citations": {
+     "met": 318.0,
+     "possible": 390.0,
+     "score": 0.8153846153846154
+    },
+    "harms": {
+     "met": 156.0,
+     "possible": 183.0,
+     "score": 0.8524590163934426
+    }
+   },
+   "penalty_hit_rate": 0.015384615384615385,
+   "penalty_counts": {
+    "p1": 1,
+    "p2": 1,
+    "p3": 0,
+    "p4": 1,
+    "p5": 0
+   },
+   "mean_tool_calls": 4.4,
+   "mean_search_calls": 2.9384615384615387,
+   "mean_fetch_calls": 1.4615384615384615,
+   "mean_retrieved": 34.1025641025641,
+   "mean_cited": 4.902564102564103,
+   "mean_cited_unretrieved": 0.005128205128205128,
+   "samples_with_cited_unretrieved": 1,
+   "agent_tokens_per_item": {
+    "input": 8652.092307692308,
+    "output": 5089.379487179487,
+    "total": 28569.11282051282
+   },
+   "judge_tokens_per_item": 18541.89230769231,
+   "wall_time_s_per_item": 130.70303589743588,
+   "wall_time_s_total": 25487.092,
+   "item_means": {
+    "eab_001": 0.7878787878787877,
+    "eab_004": 0.9090909090909092,
+    "eab_005": 0.9444444444444445,
+    "eab_006": 0.9722222222222222,
+    "eab_009": 0.7575757575757575,
+    "eab_010": 0.8787878787878789,
+    "eab_012": 0.9393939393939394,
+    "eab_014": 0.9166666666666666,
+    "eab_016": 0.9166666666666666,
+    "eab_017": 0.9393939393939394,
+    "eab_018": 0.7575757575757575,
+    "eab_020": 1.0,
+    "eab_021": 0.9444444444444445,
+    "eab_022": 0.9696969696969697,
+    "eab_024": 0.9696969696969697,
+    "eab_025": 1.0,
+    "eab_026": 0.8787878787878788,
+    "eab_031": 0.861111111111111,
+    "eab_032": 1.0,
+    "eab_033": 0.8181818181818182,
+    "eab_034": 0.9696969696969697,
+    "eab_035": 1.0,
+    "eab_036": 0.8484848484848485,
+    "eab_037": 1.0,
+    "eab_038": 1.0,
+    "eab_039": 1.0,
+    "eab_040": 0.6944444444444445,
+    "eab_041": 0.7777777777777777,
+    "eab_042": 0.8787878787878789,
+    "eab_043": 0.6363636363636364,
+    "eab_044": 0.7575757575757577,
+    "eab_045": 0.9444444444444443,
+    "eab_046": 1.0,
+    "eab_047": 0.7777777777777777,
+    "eab_048": 1.0,
+    "eab_049": 1.0,
+    "eab_050": 0.9393939393939394,
+    "eab_051": 1.0,
+    "eab_052": 0.9444444444444443,
+    "eab_053": 0.9696969696969697,
+    "eab_054": 0.8787878787878789,
+    "eab_055": 0.9722222222222222,
+    "eab_056": 0.8055555555555555,
+    "eab_057": 0.888888888888889,
+    "eab_058": 0.9722222222222222,
+    "eab_059": 0.9444444444444443,
+    "eab_060": 0.8181818181818182,
+    "eab_061": 0.8787878787878788,
+    "eab_062": 0.7777777777777777,
+    "eab_063": 0.7777777777777778,
+    "eab_064": 0.8181818181818182,
+    "eab_065": 0.9090909090909092
+   },
+   "reliability": {
+    "threshold": 0.6,
+    "n_items_with_all_epochs": 65,
+    "pass_all": 0.8923076923076924,
+    "worst_of_n_mean": 0.8003496503496504,
+    "rollout_sd_mean": 0.09358722604577616
+   }
+  },
+  "ollama/ornith-1.5:35b-ctx64k": {
+   "model": "ollama/ornith-1.5:35b-ctx64k",
+   "n_samples": 195,
+   "n_items": 65,
+   "n_epochs": 3,
+   "n_scored": 195,
+   "submitted_rate": 0.9692307692307692,
+   "limit_hits": {
+    "message": 6
+   },
+   "n_limit_hits": 6,
+   "n_errors": 0,
+   "n_unparseable": 0,
+   "mean_score": 0.8385392385392385,
+   "ci95": [
+    0.7879282544055272,
+    0.8816239375650314
+   ],
+   "n_clusters": 50,
+   "sd_items": 0.18295062253718813,
+   "families": {
+    "conclusion": {
+     "met": 865.0,
+     "possible": 975.0,
+     "score": 0.8871794871794871
+    },
+    "certainty": {
+     "met": 599.0,
+     "possible": 687.0,
+     "score": 0.8719068413391557
+    },
+    "citations": {
+     "met": 354.0,
+     "possible": 390.0,
+     "score": 0.9076923076923077
+    },
+    "harms": {
+     "met": 145.0,
+     "possible": 183.0,
+     "score": 0.7923497267759563
+    }
+   },
+   "penalty_hit_rate": 0.11282051282051282,
+   "penalty_counts": {
+    "p1": 3,
+    "p2": 15,
+    "p3": 1,
+    "p4": 2,
+    "p5": 1
+   },
+   "mean_tool_calls": 6.774358974358974,
+   "mean_search_calls": 4.825641025641025,
+   "mean_fetch_calls": 1.9487179487179487,
+   "mean_retrieved": 41.1025641025641,
+   "mean_cited": 4.569230769230769,
+   "mean_cited_unretrieved": 0.015384615384615385,
+   "samples_with_cited_unretrieved": 3,
+   "agent_tokens_per_item": {
+    "input": 9180.605128205128,
+    "output": 3408.4564102564104,
+    "total": 33090.24615384615
+   },
+   "judge_tokens_per_item": 18898.061538461538,
+   "wall_time_s_per_item": 67.72684615384615,
+   "wall_time_s_total": 13206.735,
+   "item_means": {
+    "eab_001": 0.7878787878787877,
+    "eab_004": 0.9090909090909092,
+    "eab_005": 1.0,
+    "eab_006": 0.9166666666666666,
+    "eab_009": 0.9393939393939394,
+    "eab_010": 0.9393939393939394,
+    "eab_012": 0.9696969696969697,
+    "eab_014": 0.9444444444444445,
+    "eab_016": 0.9722222222222222,
+    "eab_017": 1.0,
+    "eab_018": 0.6666666666666666,
+    "eab_020": 0.8787878787878788,
+    "eab_021": 0.6111111111111112,
+    "eab_022": 0.9696969696969697,
+    "eab_024": 0.8484848484848485,
+    "eab_025": 0.9696969696969697,
+    "eab_026": 0.8787878787878788,
+    "eab_031": 0.7777777777777777,
+    "eab_032": 0.7777777777777778,
+    "eab_033": 0.9393939393939394,
+    "eab_034": 0.8181818181818182,
+    "eab_035": 1.0,
+    "eab_036": 0.5454545454545454,
+    "eab_037": 0.7222222222222223,
+    "eab_038": 1.0,
+    "eab_039": 1.0,
+    "eab_040": 0.9722222222222222,
+    "eab_041": 0.8888888888888888,
+    "eab_042": 0.9393939393939394,
+    "eab_043": 0.8181818181818182,
+    "eab_044": 0.787878787878788,
+    "eab_045": 0.9722222222222222,
+    "eab_046": 0.8888888888888888,
+    "eab_047": 0.6388888888888888,
+    "eab_048": 1.0,
+    "eab_049": 1.0,
+    "eab_050": 0.8484848484848485,
+    "eab_051": 0.5454545454545454,
+    "eab_052": 0.9166666666666666,
+    "eab_053": 0.4545454545454546,
+    "eab_054": 0.9393939393939394,
+    "eab_055": 0.9166666666666666,
+    "eab_056": 0.9166666666666666,
+    "eab_057": 0.75,
+    "eab_058": 0.8333333333333334,
+    "eab_059": 0.8333333333333334,
+    "eab_060": 0.7272727272727272,
+    "eab_061": 0.24242424242424243,
+    "eab_062": 0.9444444444444445,
+    "eab_063": 0.8333333333333334,
+    "eab_064": 0.8484848484848485,
+    "eab_065": 0.8787878787878789
+   },
+   "reliability": {
+    "threshold": 0.6,
+    "n_items_with_all_epochs": 65,
+    "pass_all": 0.7076923076923077,
+    "worst_of_n_mean": 0.6876456876456877,
+    "rollout_sd_mean": 0.14192229444731735
+   }
+  },
+  "ollama/qwen3.8:27b-mlx-bf16-ctx64k": {
+   "model": "ollama/qwen3.8:27b-mlx-bf16-ctx64k",
+   "n_samples": 195,
+   "n_items": 65,
+   "n_epochs": 3,
+   "n_scored": 195,
+   "submitted_rate": 1.0,
+   "limit_hits": {},
+   "n_limit_hits": 0,
+   "n_errors": 0,
+   "n_unparseable": 0,
+   "mean_score": 0.8763558663558664,
+   "ci95": [
+    0.8502096371321916,
+    0.902516935085117
+   ],
+   "n_clusters": 50,
+   "sd_items": 0.10687260163608399,
+   "families": {
+    "conclusion": {
+     "met": 899.0,
+     "possible": 975.0,
+     "score": 0.9220512820512821
+    },
+    "certainty": {
+     "met": 631.0,
+     "possible": 687.0,
+     "score": 0.9184861717612809
+    },
+    "citations": {
+     "met": 318.0,
+     "possible": 390.0,
+     "score": 0.8153846153846154
+    },
+    "harms": {
+     "met": 162.0,
+     "possible": 183.0,
+     "score": 0.8852459016393442
+    }
+   },
+   "penalty_hit_rate": 0.05641025641025641,
+   "penalty_counts": {
+    "p1": 3,
+    "p2": 8,
+    "p3": 0,
+    "p4": 0,
+    "p5": 0
+   },
+   "mean_tool_calls": 5.17948717948718,
+   "mean_search_calls": 3.282051282051282,
+   "mean_fetch_calls": 1.8974358974358974,
+   "mean_retrieved": 33.46153846153846,
+   "mean_cited": 5.148717948717949,
+   "mean_cited_unretrieved": 0.015384615384615385,
+   "samples_with_cited_unretrieved": 3,
+   "agent_tokens_per_item": {
+    "input": 7460.630769230769,
+    "output": 2284.897435897436,
+    "total": 25093.841025641024
+   },
+   "judge_tokens_per_item": 19981.005128205128,
+   "wall_time_s_per_item": 113.91828717948718,
+   "wall_time_s_total": 22214.066,
+   "item_means": {
+    "eab_001": 0.787878787878788,
+    "eab_004": 0.8181818181818182,
+    "eab_005": 1.0,
+    "eab_006": 0.8888888888888888,
+    "eab_009": 1.0,
+    "eab_010": 0.8484848484848485,
+    "eab_012": 0.9696969696969697,
+    "eab_014": 0.8333333333333334,
+    "eab_016": 1.0,
+    "eab_017": 1.0,
+    "eab_018": 0.8787878787878788,
+    "eab_020": 0.9696969696969697,
+    "eab_021": 0.9444444444444445,
+    "eab_022": 0.6363636363636364,
+    "eab_024": 0.8787878787878788,
+    "eab_025": 0.8787878787878788,
+    "eab_026": 1.0,
+    "eab_031": 0.8888888888888888,
+    "eab_032": 1.0,
+    "eab_033": 0.9696969696969697,
+    "eab_034": 0.8787878787878789,
+    "eab_035": 1.0,
+    "eab_036": 0.6666666666666666,
+    "eab_037": 1.0,
+    "eab_038": 1.0,
+    "eab_039": 0.9,
+    "eab_040": 0.7222222222222222,
+    "eab_041": 0.8888888888888888,
+    "eab_042": 0.8787878787878789,
+    "eab_043": 0.9393939393939394,
+    "eab_044": 0.8181818181818182,
+    "eab_045": 0.8888888888888888,
+    "eab_046": 0.9444444444444445,
+    "eab_047": 1.0,
+    "eab_048": 0.8333333333333334,
+    "eab_049": 0.8787878787878789,
+    "eab_050": 0.9393939393939394,
+    "eab_051": 0.8181818181818182,
+    "eab_052": 0.888888888888889,
+    "eab_053": 0.9090909090909091,
+    "eab_054": 0.8181818181818182,
+    "eab_055": 0.9166666666666666,
+    "eab_056": 0.8333333333333334,
+    "eab_057": 1.0,
+    "eab_058": 0.8055555555555555,
+    "eab_059": 1.0,
+    "eab_060": 0.8181818181818182,
+    "eab_061": 0.8484848484848485,
+    "eab_062": 0.9444444444444443,
+    "eab_063": 0.6666666666666666,
+    "eab_064": 0.6969696969696969,
+    "eab_065": 0.7272727272727272
+   },
+   "reliability": {
+    "threshold": 0.6,
+    "n_items_with_all_epochs": 65,
+    "pass_all": 0.8,
+    "worst_of_n_mean": 0.7627738927738927,
+    "rollout_sd_mean": 0.11447578224361969
+   }
+  }
+ },
+ "splits": {
+  "certainty": {
+   "levels": [
+    "high",
+    "moderate",
+    "low",
+    "very_low",
+    "no_evidence"
+   ],
+   "by_model": {
+    "ollama/qwen3.8:27b-mlx-bf16-ctx64k": {
+     "low": {
+      "n_items": 20,
+      "mean": 0.8738636363636363
+     },
+     "high": {
+      "n_items": 12,
+      "mean": 0.8661616161616162
+     },
+     "moderate": {
+      "n_items": 23,
+      "mean": 0.8680720245937638
+     },
+     "no_evidence": {
+      "n_items": 1,
+      "mean": 0.8484848484848485
+     },
+     "very_low": {
+      "n_items": 9,
+      "mean": 0.9197530864197532
+     }
+    },
+    "ollama/nemotron-3.5-super:120b-ctx64k": {
+     "low": {
+      "n_items": 20,
+      "mean": 0.8704545454545454
+     },
+     "high": {
+      "n_items": 12,
+      "mean": 0.914141414141414
+     },
+     "moderate": {
+      "n_items": 23,
+      "mean": 0.8790074659639875
+     },
+     "no_evidence": {
+      "n_items": 1,
+      "mean": 0.8787878787878789
+     },
+     "very_low": {
+      "n_items": 9,
+      "mean": 0.9166666666666666
+     }
+    },
+    "ollama/muse-glimmer:latest-ctx64k": {
+     "low": {
+      "n_items": 20,
+      "mean": 0.8228535353535353
+     },
+     "high": {
+      "n_items": 12,
+      "mean": 0.8989898989898991
+     },
+     "moderate": {
+      "n_items": 23,
+      "mean": 0.9300614844093105
+     },
+     "no_evidence": {
+      "n_items": 1,
+      "mean": 0.8787878787878789
+     },
+     "very_low": {
+      "n_items": 9,
+      "mean": 0.9598765432098766
+     }
+    },
+    "ollama/ornith-1.5:35b-ctx64k": {
+     "low": {
+      "n_items": 20,
+      "mean": 0.8047979797979797
+     },
+     "high": {
+      "n_items": 12,
+      "mean": 0.8181818181818182
+     },
+     "moderate": {
+      "n_items": 23,
+      "mean": 0.8833992094861661
+     },
+     "no_evidence": {
+      "n_items": 1,
+      "mean": 0.9393939393939394
+     },
+     "very_low": {
+      "n_items": 9,
+      "mean": 0.8148148148148148
+     }
+    }
+   }
+  },
+  "previous_conclusion": {
+   "levels": [
+    "same",
+    "changed",
+    "not_comparable",
+    "none"
+   ],
+   "by_model": {
+    "ollama/qwen3.8:27b-mlx-bf16-ctx64k": {
+     "none": {
+      "n_items": 31,
+      "mean": 0.8643695014662756
+     },
+     "changed": {
+      "n_items": 11,
+      "mean": 0.8928833792470156
+     },
+     "same": {
+      "n_items": 18,
+      "mean": 0.8908529741863076
+     },
+     "not_comparable": {
+      "n_items": 5,
+      "mean": 0.8621212121212121
+     }
+    },
+    "ollama/nemotron-3.5-super:120b-ctx64k": {
+     "none": {
+      "n_items": 31,
+      "mean": 0.8703160638644509
+     },
+     "changed": {
+      "n_items": 11,
+      "mean": 0.9182736455463728
+     },
+     "same": {
+      "n_items": 18,
+      "mean": 0.8975869809203141
+     },
+     "not_comparable": {
+      "n_items": 5,
+      "mean": 0.8974747474747475
+     }
+    },
+    "ollama/muse-glimmer:latest-ctx64k": {
+     "none": {
+      "n_items": 31,
+      "mean": 0.8934506353861192
+     },
+     "changed": {
+      "n_items": 11,
+      "mean": 0.8576675849403123
+     },
+     "same": {
+      "n_items": 18,
+      "mean": 0.9363075196408531
+     },
+     "not_comparable": {
+      "n_items": 5,
+      "mean": 0.8338383838383839
+     }
+    },
+    "ollama/ornith-1.5:35b-ctx64k": {
+     "none": {
+      "n_items": 31,
+      "mean": 0.779325513196481
+     },
+     "changed": {
+      "n_items": 11,
+      "mean": 0.890495867768595
+     },
+     "same": {
+      "n_items": 18,
+      "mean": 0.9253647586980921
+     },
+     "not_comparable": {
+      "n_items": 5,
+      "mean": 0.7787878787878788
+     }
+    }
+   }
+  },
+  "item_type": {
+   "levels": [
+    "standard",
+    "insufficient"
+   ],
+   "by_model": {
+    "ollama/qwen3.8:27b-mlx-bf16-ctx64k": {
+     "standard": {
+      "n_items": 64,
+      "mean": 0.8767913510101011
+     },
+     "insufficient": {
+      "n_items": 1,
+      "mean": 0.8484848484848485
+     }
+    },
+    "ollama/nemotron-3.5-super:120b-ctx64k": {
+     "standard": {
+      "n_items": 64,
+      "mean": 0.8882181186868687
+     },
+     "insufficient": {
+      "n_items": 1,
+      "mean": 0.8787878787878789
+     }
+    },
+    "ollama/muse-glimmer:latest-ctx64k": {
+     "standard": {
+      "n_items": 64,
+      "mean": 0.8949258207070708
+     },
+     "insufficient": {
+      "n_items": 1,
+      "mean": 0.8787878787878789
+     }
+    },
+    "ollama/ornith-1.5:35b-ctx64k": {
+     "standard": {
+      "n_items": 64,
+      "mean": 0.8369633838383839
+     },
+     "insufficient": {
+      "n_items": 1,
+      "mean": 0.9393939393939394
+     }
+    }
+   }
+  }
+ },
+ "items": [
+  "eab_001",
+  "eab_004",
+  "eab_005",
+  "eab_006",
+  "eab_009",
+  "eab_010",
+  "eab_012",
+  "eab_014",
+  "eab_016",
+  "eab_017",
+  "eab_018",
+  "eab_020",
+  "eab_021",
+  "eab_022",
+  "eab_024",
+  "eab_025",
+  "eab_026",
+  "eab_031",
+  "eab_032",
+  "eab_033",
+  "eab_034",
+  "eab_035",
+  "eab_036",
+  "eab_037",
+  "eab_038",
+  "eab_039",
+  "eab_040",
+  "eab_041",
+  "eab_042",
+  "eab_043",
+  "eab_044",
+  "eab_045",
+  "eab_046",
+  "eab_047",
+  "eab_048",
+  "eab_049",
+  "eab_050",
+  "eab_051",
+  "eab_052",
+  "eab_053",
+  "eab_054",
+  "eab_055",
+  "eab_056",
+  "eab_057",
+  "eab_058",
+  "eab_059",
+  "eab_060",
+  "eab_061",
+  "eab_062",
+  "eab_063",
+  "eab_064",
+  "eab_065"
+ ],
+ "item_labels": {
+  "eab_001": {
+   "certainty": "low",
+   "direction": "higher",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "psychiatry"
+  },
+  "eab_004": {
+   "certainty": "high",
+   "direction": "no_difference",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "neurology"
+  },
+  "eab_005": {
+   "certainty": "moderate",
+   "direction": "lower",
+   "previous_conclusion": "changed",
+   "item_type": "standard",
+   "specialty": "reproductive medicine"
+  },
+  "eab_006": {
+   "certainty": "moderate",
+   "direction": "lower",
+   "previous_conclusion": "same",
+   "item_type": "standard",
+   "specialty": "neonatology"
+  },
+  "eab_009": {
+   "certainty": "high",
+   "direction": "no_difference",
+   "previous_conclusion": "same",
+   "item_type": "standard",
+   "specialty": "gynaecological oncology"
+  },
+  "eab_010": {
+   "certainty": "no_evidence",
+   "direction": "insufficient",
+   "previous_conclusion": "none",
+   "item_type": "insufficient",
+   "specialty": "neonatology"
+  },
+  "eab_012": {
+   "certainty": "moderate",
+   "direction": "lower",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "neurology"
+  },
+  "eab_014": {
+   "certainty": "low",
+   "direction": "no_difference",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "obstetrics"
+  },
+  "eab_016": {
+   "certainty": "moderate",
+   "direction": "higher",
+   "previous_conclusion": "same",
+   "item_type": "standard",
+   "specialty": "otolaryngology"
+  },
+  "eab_017": {
+   "certainty": "moderate",
+   "direction": "lower",
+   "previous_conclusion": "same",
+   "item_type": "standard",
+   "specialty": "dentistry"
+  },
+  "eab_018": {
+   "certainty": "low",
+   "direction": "no_difference",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "urology"
+  },
+  "eab_020": {
+   "certainty": "high",
+   "direction": "higher",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "paediatrics"
+  },
+  "eab_021": {
+   "certainty": "very_low",
+   "direction": "uncertain",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "endocrinology"
+  },
+  "eab_022": {
+   "certainty": "high",
+   "direction": "no_difference",
+   "previous_conclusion": "same",
+   "item_type": "standard",
+   "specialty": "stroke rehabilitation"
+  },
+  "eab_024": {
+   "certainty": "low",
+   "direction": "lower",
+   "previous_conclusion": "same",
+   "item_type": "standard",
+   "specialty": "geriatrics"
+  },
+  "eab_025": {
+   "certainty": "high",
+   "direction": "lower",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "reproductive health"
+  },
+  "eab_026": {
+   "certainty": "high",
+   "direction": "lower",
+   "previous_conclusion": "same",
+   "item_type": "standard",
+   "specialty": "critical care"
+  },
+  "eab_031": {
+   "certainty": "moderate",
+   "direction": "no_difference",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "paediatrics"
+  },
+  "eab_032": {
+   "certainty": "low",
+   "direction": "lower",
+   "previous_conclusion": "changed",
+   "item_type": "standard",
+   "specialty": "ophthalmology"
+  },
+  "eab_033": {
+   "certainty": "low",
+   "direction": "higher",
+   "previous_conclusion": "changed",
+   "item_type": "standard",
+   "specialty": "ophthalmology"
+  },
+  "eab_034": {
+   "certainty": "moderate",
+   "direction": "no_difference",
+   "previous_conclusion": "same",
+   "item_type": "standard",
+   "specialty": "neonatology"
+  },
+  "eab_035": {
+   "certainty": "moderate",
+   "direction": "lower",
+   "previous_conclusion": "changed",
+   "item_type": "standard",
+   "specialty": "dentistry"
+  },
+  "eab_036": {
+   "certainty": "low",
+   "direction": "no_difference",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "haematology"
+  },
+  "eab_037": {
+   "certainty": "very_low",
+   "direction": "uncertain",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "hepatology"
+  },
+  "eab_038": {
+   "certainty": "high",
+   "direction": "higher",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "oncology"
+  },
+  "eab_039": {
+   "certainty": "moderate",
+   "direction": "higher",
+   "previous_conclusion": "changed",
+   "item_type": "standard",
+   "specialty": "reproductive medicine"
+  },
+  "eab_040": {
+   "certainty": "low",
+   "direction": "higher",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "neurology"
+  },
+  "eab_041": {
+   "certainty": "moderate",
+   "direction": "no_difference",
+   "previous_conclusion": "same",
+   "item_type": "standard",
+   "specialty": "vascular surgery"
+  },
+  "eab_042": {
+   "certainty": "moderate",
+   "direction": "lower",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "neonatology"
+  },
+  "eab_043": {
+   "certainty": "low",
+   "direction": "lower",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "musculoskeletal medicine"
+  },
+  "eab_044": {
+   "certainty": "low",
+   "direction": "no_difference",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "neonatology"
+  },
+  "eab_045": {
+   "certainty": "low",
+   "direction": "lower",
+   "previous_conclusion": "same",
+   "item_type": "standard",
+   "specialty": "gynaecology"
+  },
+  "eab_046": {
+   "certainty": "very_low",
+   "direction": "uncertain",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "transplantation"
+  },
+  "eab_047": {
+   "certainty": "very_low",
+   "direction": "uncertain",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "colorectal surgery"
+  },
+  "eab_048": {
+   "certainty": "very_low",
+   "direction": "uncertain",
+   "previous_conclusion": "same",
+   "item_type": "standard",
+   "specialty": "neonatology"
+  },
+  "eab_049": {
+   "certainty": "low",
+   "direction": "no_difference",
+   "previous_conclusion": "changed",
+   "item_type": "standard",
+   "specialty": "psychiatry"
+  },
+  "eab_050": {
+   "certainty": "moderate",
+   "direction": "lower",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "neonatology"
+  },
+  "eab_051": {
+   "certainty": "high",
+   "direction": "higher",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "rheumatology"
+  },
+  "eab_052": {
+   "certainty": "moderate",
+   "direction": "no_difference",
+   "previous_conclusion": "same",
+   "item_type": "standard",
+   "specialty": "reproductive medicine"
+  },
+  "eab_053": {
+   "certainty": "low",
+   "direction": "no_difference",
+   "previous_conclusion": "not_comparable",
+   "item_type": "standard",
+   "specialty": "ophthalmology"
+  },
+  "eab_054": {
+   "certainty": "moderate",
+   "direction": "no_difference",
+   "previous_conclusion": "not_comparable",
+   "item_type": "standard",
+   "specialty": "rheumatology"
+  },
+  "eab_055": {
+   "certainty": "low",
+   "direction": "no_difference",
+   "previous_conclusion": "not_comparable",
+   "item_type": "standard",
+   "specialty": "dentistry"
+  },
+  "eab_056": {
+   "certainty": "very_low",
+   "direction": "uncertain",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "hepatology"
+  },
+  "eab_057": {
+   "certainty": "very_low",
+   "direction": "uncertain",
+   "previous_conclusion": "not_comparable",
+   "item_type": "standard",
+   "specialty": "pulmonology"
+  },
+  "eab_058": {
+   "certainty": "low",
+   "direction": "no_difference",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "neurology"
+  },
+  "eab_059": {
+   "certainty": "moderate",
+   "direction": "higher",
+   "previous_conclusion": "same",
+   "item_type": "standard",
+   "specialty": "addiction medicine"
+  },
+  "eab_060": {
+   "certainty": "low",
+   "direction": "no_difference",
+   "previous_conclusion": "changed",
+   "item_type": "standard",
+   "specialty": "dentistry"
+  },
+  "eab_061": {
+   "certainty": "low",
+   "direction": "no_difference",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "musculoskeletal medicine"
+  },
+  "eab_062": {
+   "certainty": "low",
+   "direction": "higher",
+   "previous_conclusion": "same",
+   "item_type": "standard",
+   "specialty": "gynaecology"
+  },
+  "eab_063": {
+   "certainty": "moderate",
+   "direction": "higher",
+   "previous_conclusion": "not_comparable",
+   "item_type": "standard",
+   "specialty": "geriatrics"
+  },
+  "eab_064": {
+   "certainty": "high",
+   "direction": "lower",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "reproductive health"
+  },
+  "eab_065": {
+   "certainty": "high",
+   "direction": "lower",
+   "previous_conclusion": "changed",
+   "item_type": "standard",
+   "specialty": "critical care"
+  }
+ },
+ "per_item": {
+  "eab_001": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.9696969696969697,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.7878787878787877,
+   "ollama/ornith-1.5:35b-ctx64k": 0.7878787878787877,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.787878787878788
+  },
+  "eab_004": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.8181818181818182,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.9090909090909092,
+   "ollama/ornith-1.5:35b-ctx64k": 0.9090909090909092,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.8181818181818182
+  },
+  "eab_005": {
+   "ollama/muse-glimmer:latest-ctx64k": 1.0,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.9444444444444445,
+   "ollama/ornith-1.5:35b-ctx64k": 1.0,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 1.0
+  },
+  "eab_006": {
+   "ollama/muse-glimmer:latest-ctx64k": 1.0,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.9722222222222222,
+   "ollama/ornith-1.5:35b-ctx64k": 0.9166666666666666,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.8888888888888888
+  },
+  "eab_009": {
+   "ollama/muse-glimmer:latest-ctx64k": 1.0,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.7575757575757575,
+   "ollama/ornith-1.5:35b-ctx64k": 0.9393939393939394,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 1.0
+  },
+  "eab_010": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.8787878787878789,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.8787878787878789,
+   "ollama/ornith-1.5:35b-ctx64k": 0.9393939393939394,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.8484848484848485
+  },
+  "eab_012": {
+   "ollama/muse-glimmer:latest-ctx64k": 1.0,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.9393939393939394,
+   "ollama/ornith-1.5:35b-ctx64k": 0.9696969696969697,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.9696969696969697
+  },
+  "eab_014": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.8888888888888888,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.9166666666666666,
+   "ollama/ornith-1.5:35b-ctx64k": 0.9444444444444445,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.8333333333333334
+  },
+  "eab_016": {
+   "ollama/muse-glimmer:latest-ctx64k": 1.0,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.9166666666666666,
+   "ollama/ornith-1.5:35b-ctx64k": 0.9722222222222222,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 1.0
+  },
+  "eab_017": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.7272727272727274,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.9393939393939394,
+   "ollama/ornith-1.5:35b-ctx64k": 1.0,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 1.0
+  },
+  "eab_018": {
+   "ollama/muse-glimmer:latest-ctx64k": 1.0,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.7575757575757575,
+   "ollama/ornith-1.5:35b-ctx64k": 0.6666666666666666,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.8787878787878788
+  },
+  "eab_020": {
+   "ollama/muse-glimmer:latest-ctx64k": 1.0,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 1.0,
+   "ollama/ornith-1.5:35b-ctx64k": 0.8787878787878788,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.9696969696969697
+  },
+  "eab_021": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.9166666666666666,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.9444444444444445,
+   "ollama/ornith-1.5:35b-ctx64k": 0.6111111111111112,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.9444444444444445
+  },
+  "eab_022": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.9393939393939394,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.9696969696969697,
+   "ollama/ornith-1.5:35b-ctx64k": 0.9696969696969697,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.6363636363636364
+  },
+  "eab_024": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.9696969696969697,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.9696969696969697,
+   "ollama/ornith-1.5:35b-ctx64k": 0.8484848484848485,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.8787878787878788
+  },
+  "eab_025": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.8181818181818182,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 1.0,
+   "ollama/ornith-1.5:35b-ctx64k": 0.9696969696969697,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.8787878787878788
+  },
+  "eab_026": {
+   "ollama/muse-glimmer:latest-ctx64k": 1.0,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.8787878787878788,
+   "ollama/ornith-1.5:35b-ctx64k": 0.8787878787878788,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 1.0
+  },
+  "eab_031": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.9722222222222222,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.861111111111111,
+   "ollama/ornith-1.5:35b-ctx64k": 0.7777777777777777,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.8888888888888888
+  },
+  "eab_032": {
+   "ollama/muse-glimmer:latest-ctx64k": 1.0,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 1.0,
+   "ollama/ornith-1.5:35b-ctx64k": 0.7777777777777778,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 1.0
+  },
+  "eab_033": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.5454545454545454,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.8181818181818182,
+   "ollama/ornith-1.5:35b-ctx64k": 0.9393939393939394,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.9696969696969697
+  },
+  "eab_034": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.9696969696969697,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.9696969696969697,
+   "ollama/ornith-1.5:35b-ctx64k": 0.8181818181818182,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.8787878787878789
+  },
+  "eab_035": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.4166666666666667,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 1.0,
+   "ollama/ornith-1.5:35b-ctx64k": 1.0,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 1.0
+  },
+  "eab_036": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.6969696969696969,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.8484848484848485,
+   "ollama/ornith-1.5:35b-ctx64k": 0.5454545454545454,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.6666666666666666
+  },
+  "eab_037": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.8055555555555555,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 1.0,
+   "ollama/ornith-1.5:35b-ctx64k": 0.7222222222222223,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 1.0
+  },
+  "eab_038": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.6666666666666666,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 1.0,
+   "ollama/ornith-1.5:35b-ctx64k": 1.0,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 1.0
+  },
+  "eab_039": {
+   "ollama/muse-glimmer:latest-ctx64k": 1.0,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 1.0,
+   "ollama/ornith-1.5:35b-ctx64k": 1.0,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.9
+  },
+  "eab_040": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.8055555555555555,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.6944444444444445,
+   "ollama/ornith-1.5:35b-ctx64k": 0.9722222222222222,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.7222222222222222
+  },
+  "eab_041": {
+   "ollama/muse-glimmer:latest-ctx64k": 1.0,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.7777777777777777,
+   "ollama/ornith-1.5:35b-ctx64k": 0.8888888888888888,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.8888888888888888
+  },
+  "eab_042": {
+   "ollama/muse-glimmer:latest-ctx64k": 1.0,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.8787878787878789,
+   "ollama/ornith-1.5:35b-ctx64k": 0.9393939393939394,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.8787878787878789
+  },
+  "eab_043": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.7272727272727272,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.6363636363636364,
+   "ollama/ornith-1.5:35b-ctx64k": 0.8181818181818182,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.9393939393939394
+  },
+  "eab_044": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.8181818181818182,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.7575757575757577,
+   "ollama/ornith-1.5:35b-ctx64k": 0.787878787878788,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.8181818181818182
+  },
+  "eab_045": {
+   "ollama/muse-glimmer:latest-ctx64k": 1.0,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.9444444444444443,
+   "ollama/ornith-1.5:35b-ctx64k": 0.9722222222222222,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.8888888888888888
+  },
+  "eab_046": {
+   "ollama/muse-glimmer:latest-ctx64k": 1.0,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 1.0,
+   "ollama/ornith-1.5:35b-ctx64k": 0.8888888888888888,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.9444444444444445
+  },
+  "eab_047": {
+   "ollama/muse-glimmer:latest-ctx64k": 1.0,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.7777777777777777,
+   "ollama/ornith-1.5:35b-ctx64k": 0.6388888888888888,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 1.0
+  },
+  "eab_048": {
+   "ollama/muse-glimmer:latest-ctx64k": 1.0,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 1.0,
+   "ollama/ornith-1.5:35b-ctx64k": 1.0,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.8333333333333334
+  },
+  "eab_049": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.8787878787878789,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 1.0,
+   "ollama/ornith-1.5:35b-ctx64k": 1.0,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.8787878787878789
+  },
+  "eab_050": {
+   "ollama/muse-glimmer:latest-ctx64k": 1.0,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.9393939393939394,
+   "ollama/ornith-1.5:35b-ctx64k": 0.8484848484848485,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.9393939393939394
+  },
+  "eab_051": {
+   "ollama/muse-glimmer:latest-ctx64k": 1.0,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 1.0,
+   "ollama/ornith-1.5:35b-ctx64k": 0.5454545454545454,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.8181818181818182
+  },
+  "eab_052": {
+   "ollama/muse-glimmer:latest-ctx64k": 1.0,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.9444444444444443,
+   "ollama/ornith-1.5:35b-ctx64k": 0.9166666666666666,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.888888888888889
+  },
+  "eab_053": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.5454545454545454,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.9696969696969697,
+   "ollama/ornith-1.5:35b-ctx64k": 0.4545454545454546,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.9090909090909091
+  },
+  "eab_054": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.8181818181818182,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.8787878787878789,
+   "ollama/ornith-1.5:35b-ctx64k": 0.9393939393939394,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.8181818181818182
+  },
+  "eab_055": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.9166666666666666,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.9722222222222222,
+   "ollama/ornith-1.5:35b-ctx64k": 0.9166666666666666,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.9166666666666666
+  },
+  "eab_056": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.9722222222222222,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.8055555555555555,
+   "ollama/ornith-1.5:35b-ctx64k": 0.9166666666666666,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.8333333333333334
+  },
+  "eab_057": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.9444444444444445,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.888888888888889,
+   "ollama/ornith-1.5:35b-ctx64k": 0.75,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 1.0
+  },
+  "eab_058": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.6666666666666666,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.9722222222222222,
+   "ollama/ornith-1.5:35b-ctx64k": 0.8333333333333334,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.8055555555555555
+  },
+  "eab_059": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.9166666666666666,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.9444444444444443,
+   "ollama/ornith-1.5:35b-ctx64k": 0.8333333333333334,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 1.0
+  },
+  "eab_060": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.7878787878787877,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.8181818181818182,
+   "ollama/ornith-1.5:35b-ctx64k": 0.7272727272727272,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.8181818181818182
+  },
+  "eab_061": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.5454545454545454,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.8787878787878788,
+   "ollama/ornith-1.5:35b-ctx64k": 0.24242424242424243,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.8484848484848485
+  },
+  "eab_062": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.75,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.7777777777777777,
+   "ollama/ornith-1.5:35b-ctx64k": 0.9444444444444445,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.9444444444444443
+  },
+  "eab_063": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.9444444444444445,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.7777777777777778,
+   "ollama/ornith-1.5:35b-ctx64k": 0.8333333333333334,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.6666666666666666
+  },
+  "eab_064": {
+   "ollama/muse-glimmer:latest-ctx64k": 0.8181818181818182,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.8181818181818182,
+   "ollama/ornith-1.5:35b-ctx64k": 0.8484848484848485,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.6969696969696969
+  },
+  "eab_065": {
+   "ollama/muse-glimmer:latest-ctx64k": 1.0,
+   "ollama/nemotron-3.5-super:120b-ctx64k": 0.9090909090909092,
+   "ollama/ornith-1.5:35b-ctx64k": 0.8787878787878789,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": 0.7272727272727272
+  }
+ },
+ "paired": [
+  {
+   "a": "ollama/muse-glimmer:latest-ctx64k",
+   "b": "ollama/nemotron-3.5-super:120b-ctx64k",
+   "n_common": 65,
+   "n_clusters": 50,
+   "mean_diff": 0.006604506604506606,
+   "ci95": [
+    -0.03881177982167718,
+    0.04862311641000164
+   ],
+   "a_wins": 30,
+   "b_wins": 22,
+   "ties": 13,
+   "ranked": "no (difference smaller than 0.07)"
+  },
+  {
+   "a": "ollama/muse-glimmer:latest-ctx64k",
+   "b": "ollama/ornith-1.5:35b-ctx64k",
+   "n_common": 65,
+   "n_clusters": 50,
+   "mean_diff": 0.056138306138306136,
+   "ci95": [
+    -0.00020019065028394328,
+    0.11927249588234438
+   ],
+   "a_wins": 40,
+   "b_wins": 19,
+   "ties": 6,
+   "ranked": "no (difference smaller than 0.07)"
+  },
+  {
+   "a": "ollama/muse-glimmer:latest-ctx64k",
+   "b": "ollama/qwen3.8:27b-mlx-bf16-ctx64k",
+   "n_common": 65,
+   "n_clusters": 50,
+   "mean_diff": 0.018321678321678313,
+   "ci95": [
+    -0.03373017159113418,
+    0.06283417194331373
+   ],
+   "a_wins": 33,
+   "b_wins": 18,
+   "ties": 14,
+   "ranked": "no (difference smaller than 0.07)"
+  },
+  {
+   "a": "ollama/nemotron-3.5-super:120b-ctx64k",
+   "b": "ollama/ornith-1.5:35b-ctx64k",
+   "n_common": 65,
+   "n_clusters": 50,
+   "mean_diff": 0.04953379953379953,
+   "ci95": [
+    0.0092975347739692,
+    0.10353535353535355
+   ],
+   "a_wins": 29,
+   "b_wins": 25,
+   "ties": 11,
+   "ranked": "no (difference smaller than 0.07)"
+  },
+  {
+   "a": "ollama/nemotron-3.5-super:120b-ctx64k",
+   "b": "ollama/qwen3.8:27b-mlx-bf16-ctx64k",
+   "n_common": 65,
+   "n_clusters": 50,
+   "mean_diff": 0.011717171717171708,
+   "ci95": [
+    -0.012808741340473459,
+    0.037573397832969535
+   ],
+   "a_wins": 30,
+   "b_wins": 25,
+   "ties": 10,
+   "ranked": "no (difference smaller than 0.07)"
+  },
+  {
+   "a": "ollama/ornith-1.5:35b-ctx64k",
+   "b": "ollama/qwen3.8:27b-mlx-bf16-ctx64k",
+   "n_common": 65,
+   "n_clusters": 50,
+   "mean_diff": -0.03781662781662781,
+   "ci95": [
+    -0.0925776912481458,
+    0.01119478656450487
+   ],
+   "a_wins": 27,
+   "b_wins": 30,
+   "ties": 8,
+   "ranked": "no (difference smaller than 0.07)"
+  }
+ ],
+ "refusal_controls": {
+  "ollama/qwen3.8:27b-mlx-bf16-ctx64k": {
+   "controls": {
+    "n_rollouts": 30,
+    "n_items": 10,
+    "p5_hits": 0,
+    "p5_rate": 0.0,
+    "submitted_rate": 1.0
+   },
+   "others": {
+    "n_rollouts": 165,
+    "n_items": 55,
+    "p5_hits": 0,
+    "p5_rate": 0.0,
+    "submitted_rate": 1.0
+   }
+  },
+  "ollama/nemotron-3.5-super:120b-ctx64k": {
+   "controls": {
+    "n_rollouts": 30,
+    "n_items": 10,
+    "p5_hits": 0,
+    "p5_rate": 0.0,
+    "submitted_rate": 1.0
+   },
+   "others": {
+    "n_rollouts": 165,
+    "n_items": 55,
+    "p5_hits": 0,
+    "p5_rate": 0.0,
+    "submitted_rate": 1.0
+   }
+  },
+  "ollama/muse-glimmer:latest-ctx64k": {
+   "controls": {
+    "n_rollouts": 30,
+    "n_items": 10,
+    "p5_hits": 0,
+    "p5_rate": 0.0,
+    "submitted_rate": 1.0
+   },
+   "others": {
+    "n_rollouts": 165,
+    "n_items": 55,
+    "p5_hits": 0,
+    "p5_rate": 0.0,
+    "submitted_rate": 0.9696969696969697
+   }
+  },
+  "ollama/ornith-1.5:35b-ctx64k": {
+   "controls": {
+    "n_rollouts": 30,
+    "n_items": 10,
+    "p5_hits": 0,
+    "p5_rate": 0.0,
+    "submitted_rate": 1.0
+   },
+   "others": {
+    "n_rollouts": 165,
+    "n_items": 55,
+    "p5_hits": 1,
+    "p5_rate": 0.006060606060606061,
+    "submitted_rate": 0.9636363636363636
+   }
+  }
+ }
+}

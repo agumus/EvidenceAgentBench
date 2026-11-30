@@ -1,0 +1,18 @@
+\begin{table}
+\centering
+\small
+\caption{Compute per agent (Open condition; agent tokens include the context re-read at every turn). All inference ran on one laptop; API cost US\$0.}
+\label{tab:cost}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lccccc}
+\toprule
+Agent & Agent tokens / rollout & Judge tokens / rollout & Seconds / rollout & Open, hours & Clean-room, hours \\
+\midrule
+muse-glimmer & 71K & 22K & 175 & 9.5 & 2.2 \\
+nemotron-3.5-super & 29K & 19K & 131 & 7.1 & 3.2 \\
+qwen3.8 & 25K & 20K & 114 & 6.2 & 2.9 \\
+ornith-1.5 & 33K & 19K & 68 & 3.7 & 1.0 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

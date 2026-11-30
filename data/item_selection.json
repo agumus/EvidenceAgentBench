@@ -1,0 +1,10 @@
+{
+  "description": "Reviews published as items, in batches. build_items.py numbers batch_1 first and then batch_2, each ordered by publication date, so a later batch never changes an earlier batch's ids. Batch 1 (T1.8, 18 Oct 2026; eab_001 to eab_030): all 27 priority-1 screened reviews plus one insufficient-evidence item (42522859) and two very-low-certainty items (42713852, 42741999). Batch 2 (T2.11, 23 Oct 2026; eab_031 to eab_050): the remaining 20 includable reviews (priority 2 and 3 in data/raw/item_drafts.json). Batch 3 (T2.11b, 23 to 24 Oct 2026; eab_051 onward): second questions on reviews already used, each on a genuinely separate comparison (another intervention or comparator); their keys are '<pmid>#2' in data/raw/item_drafts.json and the item shares the review (and the statistical cluster) with its parent item.",
+  "batch_1": ["42389948", "42440279", "42440312", "42445947", "42445958", "42466545", "42486497", "42495907", "42522792", "42522859",
+              "42573020", "42578463", "42626936", "42639841", "42642048", "42644645", "42677885", "42713842", "42713852", "42720098",
+              "42741999", "42742033", "42754260", "42764178", "42764179", "42765454", "42813499", "42841340", "42863850", "42867023"],
+  "batch_2": ["42454655", "42464966", "42478533", "42483935", "42489150", "42489156", "42517322", "42578486", "42583810", "42626977",
+              "42635089", "42644552", "42680183", "42689503", "42746927", "42770372", "42770376", "42775611", "42781843", "42861678"],
+  "batch_3": ["42440279#2", "42445958#2", "42478533#2", "42486497#2", "42489150#2", "42517322#2", "42626936#2", "42626977#2", "42642048#2", "42677885#2",
+              "42680183#2", "42746927#2", "42764178#2", "42764179#2", "42765454#2"]
+}

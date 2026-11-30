@@ -1,0 +1,310 @@
+{
+ "judge_of_record": "ollama/gemma4:31b-mlx-ctx64k",
+ "second_judge": "ollama/laguna-s-2.1:dflash-nvfp4-ctx64k",
+ "files": [
+  "logs/judge2-cleanroom-laguna/decisions.jsonl"
+ ],
+ "excluded_criteria": [],
+ "mdd": 0.07,
+ "n_boot": 1000,
+ "seed": 7,
+ "judge_of_record_scores": {
+  "agents": {
+   "ollama/muse-glimmer:latest-ctx64k": {
+    "n_rollouts": 40,
+    "n_items": 40,
+    "mean_score": 0.43178030303030307,
+    "ci95": [
+     0.31927898321191,
+     0.5462402874902876
+    ]
+   },
+   "ollama/nemotron-3.5-super:120b-ctx64k": {
+    "n_rollouts": 40,
+    "n_items": 40,
+    "mean_score": 0.5697727272727272,
+    "ci95": [
+     0.5058459595959597,
+     0.6287982954545455
+    ]
+   },
+   "ollama/ornith-1.5:35b-ctx64k": {
+    "n_rollouts": 40,
+    "n_items": 40,
+    "mean_score": 0.3196590909090909,
+    "ci95": [
+     0.21043668391229367,
+     0.4287130924630924
+    ]
+   },
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": {
+    "n_rollouts": 40,
+    "n_items": 40,
+    "mean_score": 0.4342424242424242,
+    "ci95": [
+     0.3381654585724353,
+     0.5290052308802309
+    ]
+   }
+  },
+  "paired": [
+   {
+    "a": "ollama/muse-glimmer:latest-ctx64k",
+    "b": "ollama/nemotron-3.5-super:120b-ctx64k",
+    "n_common": 40,
+    "n_clusters": 34,
+    "mean_diff": -0.13799242424242425,
+    "ci95": [
+     -0.2337642660369933,
+     -0.039042738911160065
+    ],
+    "a_wins": 9,
+    "b_wins": 17,
+    "ties": 14,
+    "ranked": "yes"
+   },
+   {
+    "a": "ollama/muse-glimmer:latest-ctx64k",
+    "b": "ollama/ornith-1.5:35b-ctx64k",
+    "n_common": 40,
+    "n_clusters": 34,
+    "mean_diff": 0.11212121212121211,
+    "ci95": [
+     0.011025449519767716,
+     0.2177690365190365
+    ],
+    "a_wins": 15,
+    "b_wins": 7,
+    "ties": 18,
+    "ranked": "yes"
+   },
+   {
+    "a": "ollama/muse-glimmer:latest-ctx64k",
+    "b": "ollama/qwen3.8:27b-mlx-bf16-ctx64k",
+    "n_common": 40,
+    "n_clusters": 34,
+    "mean_diff": -0.0024621212121212098,
+    "ci95": [
+     -0.12090021369581282,
+     0.12471015096015091
+    ],
+    "a_wins": 14,
+    "b_wins": 12,
+    "ties": 14,
+    "ranked": "no (difference smaller than 0.07)"
+   },
+   {
+    "a": "ollama/nemotron-3.5-super:120b-ctx64k",
+    "b": "ollama/ornith-1.5:35b-ctx64k",
+    "n_common": 40,
+    "n_clusters": 34,
+    "mean_diff": 0.25011363636363637,
+    "ci95": [
+     0.13400652910685806,
+     0.3606701887293992
+    ],
+    "a_wins": 24,
+    "b_wins": 9,
+    "ties": 7,
+    "ranked": "yes"
+   },
+   {
+    "a": "ollama/nemotron-3.5-super:120b-ctx64k",
+    "b": "ollama/qwen3.8:27b-mlx-bf16-ctx64k",
+    "n_common": 40,
+    "n_clusters": 34,
+    "mean_diff": 0.13553030303030306,
+    "ci95": [
+     0.05694889621025986,
+     0.21593311160384332
+    ],
+    "a_wins": 20,
+    "b_wins": 9,
+    "ties": 11,
+    "ranked": "yes"
+   },
+   {
+    "a": "ollama/ornith-1.5:35b-ctx64k",
+    "b": "ollama/qwen3.8:27b-mlx-bf16-ctx64k",
+    "n_common": 40,
+    "n_clusters": 34,
+    "mean_diff": -0.11458333333333333,
+    "ci95": [
+     -0.24495415280857352,
+     0.01981658692185007
+    ],
+    "a_wins": 10,
+    "b_wins": 17,
+    "ties": 13,
+    "ranked": "no (CI includes 0)"
+   }
+  ]
+ },
+ "second_judge_scores": {
+  "agents": {
+   "ollama/muse-glimmer:latest-ctx64k": {
+    "n_rollouts": 40,
+    "n_items": 40,
+    "mean_score": 0.3800757575757575,
+    "ci95": [
+     0.2937198691460055,
+     0.4721845384345384
+    ]
+   },
+   "ollama/nemotron-3.5-super:120b-ctx64k": {
+    "n_rollouts": 40,
+    "n_items": 40,
+    "mean_score": 0.4134090909090909,
+    "ci95": [
+     0.34595195374800636,
+     0.4887869318181818
+    ]
+   },
+   "ollama/ornith-1.5:35b-ctx64k": {
+    "n_rollouts": 40,
+    "n_items": 40,
+    "mean_score": 0.24359848484848484,
+    "ci95": [
+     0.14896421694480103,
+     0.34360020881895886
+    ]
+   },
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": {
+    "n_rollouts": 40,
+    "n_items": 40,
+    "mean_score": 0.36803030303030304,
+    "ci95": [
+     0.2798569960741014,
+     0.46142773892773886
+    ]
+   }
+  },
+  "paired": [
+   {
+    "a": "ollama/muse-glimmer:latest-ctx64k",
+    "b": "ollama/nemotron-3.5-super:120b-ctx64k",
+    "n_common": 40,
+    "n_clusters": 34,
+    "mean_diff": -0.03333333333333333,
+    "ci95": [
+     -0.12294165322851572,
+     0.06139763014763012
+    ],
+    "a_wins": 13,
+    "b_wins": 17,
+    "ties": 10,
+    "ranked": "no (difference smaller than 0.07)"
+   },
+   {
+    "a": "ollama/muse-glimmer:latest-ctx64k",
+    "b": "ollama/ornith-1.5:35b-ctx64k",
+    "n_common": 40,
+    "n_clusters": 34,
+    "mean_diff": 0.13647727272727272,
+    "ci95": [
+     0.034956095041322334,
+     0.24655072339940762
+    ],
+    "a_wins": 21,
+    "b_wins": 10,
+    "ties": 9,
+    "ranked": "yes"
+   },
+   {
+    "a": "ollama/muse-glimmer:latest-ctx64k",
+    "b": "ollama/qwen3.8:27b-mlx-bf16-ctx64k",
+    "n_common": 40,
+    "n_clusters": 34,
+    "mean_diff": 0.01204545454545455,
+    "ci95": [
+     -0.09511277548209368,
+     0.13356516175266173
+    ],
+    "a_wins": 17,
+    "b_wins": 14,
+    "ties": 9,
+    "ranked": "no (difference smaller than 0.07)"
+   },
+   {
+    "a": "ollama/nemotron-3.5-super:120b-ctx64k",
+    "b": "ollama/ornith-1.5:35b-ctx64k",
+    "n_common": 40,
+    "n_clusters": 34,
+    "mean_diff": 0.16981060606060608,
+    "ci95": [
+     0.0638577441077441,
+     0.2742980563712271
+    ],
+    "a_wins": 26,
+    "b_wins": 9,
+    "ties": 5,
+    "ranked": "yes"
+   },
+   {
+    "a": "ollama/nemotron-3.5-super:120b-ctx64k",
+    "b": "ollama/qwen3.8:27b-mlx-bf16-ctx64k",
+    "n_common": 40,
+    "n_clusters": 34,
+    "mean_diff": 0.04537878787878787,
+    "ci95": [
+     -0.05862133066080434,
+     0.16280800739957715
+    ],
+    "a_wins": 17,
+    "b_wins": 16,
+    "ties": 7,
+    "ranked": "no (difference smaller than 0.07)"
+   },
+   {
+    "a": "ollama/ornith-1.5:35b-ctx64k",
+    "b": "ollama/qwen3.8:27b-mlx-bf16-ctx64k",
+    "n_common": 40,
+    "n_clusters": 34,
+    "mean_diff": -0.12443181818181819,
+    "ci95": [
+     -0.26592154310871174,
+     0.031126893939393874
+    ],
+    "a_wins": 13,
+    "b_wins": 21,
+    "ties": 6,
+    "ranked": "no (CI includes 0)"
+   }
+  ]
+ },
+ "check": {
+  "against": "results/matrix-cleanroom.json",
+  "max_abs_difference": 0.0,
+  "exclusions": []
+ },
+ "ranked_pairs": {
+  "judge_of_record": [
+   [
+    "muse-glimmer:latest-ctx64k",
+    "nemotron-3.5-super:120b-ctx64k"
+   ],
+   [
+    "muse-glimmer:latest-ctx64k",
+    "ornith-1.5:35b-ctx64k"
+   ],
+   [
+    "nemotron-3.5-super:120b-ctx64k",
+    "ornith-1.5:35b-ctx64k"
+   ],
+   [
+    "nemotron-3.5-super:120b-ctx64k",
+    "qwen3.8:27b-mlx-bf16-ctx64k"
+   ]
+  ],
+  "second_judge": [
+   [
+    "muse-glimmer:latest-ctx64k",
+    "ornith-1.5:35b-ctx64k"
+   ],
+   [
+    "nemotron-3.5-super:120b-ctx64k",
+    "ornith-1.5:35b-ctx64k"
+   ]
+  ]
+ }
+}

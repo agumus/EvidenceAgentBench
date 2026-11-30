@@ -1,0 +1,150 @@
+\section{Reporting checklists}
+\label{app:reporting}
+
+This appendix maps the report to two reporting guidelines. Table~\ref{tab:tripod} follows TRIPOD-LLM~\citep{gallifant2025tripodllm}, with the items taken from the published table of the guideline article for the research design ``LLM evaluation'' and the tasks ``long-form question answering'' and ``information retrieval'', and Table~\ref{tab:chart} follows CHART~\citep{chart2025}. The topic of each item is given in our own words. Neither guideline has a dedicated item for agent harnesses or automated judges, so the harness, its tools and budgets (Section~\ref{sec:harness}), the judge model and the judge prompt (Section~\ref{sec:scoring} and Appendix~\ref{app:prompts}) and the agreement between judges (Section~\ref{sec:results}, Table~\ref{tab:judges}) are reported in full in those sections.
+
+\begin{footnotesize}
+\begin{longtable}{@{}p{0.9cm}p{4.6cm}p{1.2cm}p{7.9cm}@{}}
+\caption{TRIPOD-LLM checklist for this report (research design ``LLM evaluation'', tasks ``long-form question answering'' and ``information retrieval''). Rows 2a to 2l are the guideline's separate checklist for abstracts. Topics are short labels in our own words. ``Applies'' follows the design and task tags of the published checklist, and a row marked ``no'' gives the reason in the last column. An item that applies by its tags is marked ``Not applicable'' when its own condition is not met, for example when it asks about patient data. A capitalised name given with a section is one of its paragraph headings.}\label{tab:tripod} \\
+\toprule
+Item & Topic & Applies & Where reported \\
+\midrule
+\endfirsthead
+\multicolumn{4}{@{}l}{Table~\ref{tab:tripod} (continued)} \\[2pt]
+\toprule
+Item & Topic & Applies & Where reported \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{4}{@{}l}{\emph{Title and abstract}} \\*
+1 & Study type and task in title & yes & Title, which names the evaluation of LLM agents and the task. A patient population and a predicted outcome do not exist in this design. \\[2pt]
+2 & Abstract & yes & Abstract. See rows 2a to 2l. \\[6pt]
+\multicolumn{4}{@{}l}{\emph{Abstract (the guideline's checklist for abstracts)}} \\*
+2a & Study type and task in title & yes & Title. The Abstract then introduces the benchmark and its task. \\[2pt]
+2b & Clinical context and rationale & yes & Abstract, opening sentences. \\[2pt]
+2c & Objectives and kind of study & yes & Abstract: a benchmark is introduced and existing open-weight agents are evaluated on it. \\[2pt]
+2d & Setting of the evaluation & yes & Abstract: literature search through PubMed and Europe PMC, the Open and Clean-room conditions, and local inference and grading. \\[2pt]
+2e & Data and subsets & yes & Abstract: the source reviews with their publication window, and the rollouts in each condition. The study has no training or tuning data. Not reported in the Abstract: that the Clean-room condition uses a subset of the items (Section~\ref{sec:construction}, Clean-room subset and controls). \\[2pt]
+2f & Model names and versions & yes & Not reported in the Abstract, which describes the agents and judges without naming them. Names and version tags are in Table~\ref{tab:models}. \\[2pt]
+2g & How the model was built & no & Model development or methods designs only. No model was built or tuned. \\[2pt]
+2h & Task of the model & yes & Abstract: the agent receives a clinical question, searches PubMed and Europe PMC and submits a structured answer. \\[2pt]
+2i & Evaluation data and measures & yes & Abstract: questions from recent Cochrane reviews, their date relative to published training cut-offs, and a rubric score graded criterion by criterion by an LLM judge. \\[2pt]
+2j & Main results & yes & Abstract: scores in both conditions, the most frequent loss, the role of reading the review, and the agreement between judges. \\[2pt]
+2k & Implications and caveats & yes & Abstract, as caveats: the Clean-room ranking depends on the message budget, one penalty is judge-sensitive and moves rankings, and the rubrics are author-drafted, with their physician review under way and the blinded physician grading planned. Wider implications are in the Discussion. \\[2pt]
+2l & Registration & no & Healthcare-setting evaluations only. Registration status is given in Declarations (Registration and pre-specification). \\[6pt]
+\multicolumn{4}{@{}l}{\emph{Introduction}} \\*
+3a & Background and rationale & yes & Introduction (opening paragraphs) and Section~\ref{sec:related}, with the earlier benchmarks and approaches. \\[2pt]
+3b & Purpose and target users & yes & Introduction (clinicians who ask what the evidence says about a treatment). ``What this benchmark does not claim'' (comparison of agents in research, not a clinical tool). There is no target patient population, because the units are questions (Section~\ref{sec:construction}). \\[2pt]
+4 & Objectives and kind of study & yes & Introduction (the study questions and the list of contributions). The work evaluates existing models and develops or tunes none. \\[6pt]
+\multicolumn{4}{@{}l}{\emph{Methods}} \\*
+5a & Origin and choice of the data & yes & Evaluation data: Section~\ref{sec:construction} (Source reviews, Items), with the rationale in the Introduction. Not reported: the training data of the evaluated models. No developer documentation is cited, and the text states that the developers publish no training cut-off (Limitations, Contamination). \\[2pt]
+5b & Composition of the data & yes & Section~\ref{sec:construction} (Items), Table~\ref{tab:items} and the example in Appendix~\ref{app:example}. Language and question type: Limitations (Task). \\[2pt]
+5c & Date range of the text data & yes & Reference reviews: publication window and query date in Section~\ref{sec:construction} (Source reviews). Retrieved literature: no date limit in the Open condition, the review's search date in the Clean-room condition (Section~\ref{sec:harness}, Conditions). Training text of the models: stated as not available, since the developers publish no cut-off (Limitations, Contamination). \\[2pt]
+5d & Data cleaning and checks & yes & Section~\ref{sec:construction} (Items, What is stored), where every number in the item facts is checked against the abstract by a script. Section~\ref{sec:rubrics} (Drafting and checks). There is one data source and no patient group, so nothing is compared across sources or groups. \\[2pt]
+5e & Missing data and exclusions & yes & Excluded reviews with reasons: Section~\ref{sec:construction} (Source reviews). Criteria absent from an item: Section~\ref{sec:rubrics} (Template). Rollouts without a submitted answer: counted with every criterion lost (Section~\ref{sec:results}), shown as submission counts in Tables~\ref{tab:open} and~\ref{tab:cleanroom}, and left out of the agreement statistics (Section~\ref{sec:scoring}, Second and third judges). Skewed criterion decisions: AC1 and macro-F1 reported beside kappa (Section~\ref{sec:related}, LLM judges and their validation). \\[2pt]
+6a & Model names, versions, cut-off & yes & Section~\ref{sec:harness} (Models) and Table~\ref{tab:models}: tag, architecture, parameter count, weight format and runner of every agent and judge. Training cut-off: stated as not published by the developers (Limitations, Contamination). Ollama versions of the runs: stated as far as they are known (Limitations, Conditions). \\[2pt]
+6b & How the model was developed & no & Model development or methods designs only. No model was developed, trained or aligned. \\[2pt]
+6c & Prompting and run settings & yes & Agents: Section~\ref{sec:harness} (Agent, Conditions, Models) and Appendix~\ref{app:prompts}, covering the harness, the tools, the message, token and time limits, the context window and the repeated rollouts. Judges: Section~\ref{sec:scoring} (Judge, Second and third judges), covering temperature, seed, output limit and output schema. No temperature, top-p or seed was set for the agents; the values that Ollama applied are stated (Section~\ref{sec:harness}, Models; Limitations, Conditions). \\[2pt]
+6d & Raw and processed outputs & yes & Agent output, a structured free-text answer sent through the submit call: Section~\ref{sec:harness} (Agent). Judge output, one verdict per criterion in a fixed schema, and the identifier check made by the harness: Section~\ref{sec:scoring} (Judge). Score formula: Section~\ref{sec:rubrics} (Template). \\[2pt]
+6e & Classification and thresholds & no & Classification or outcome-forecasting tasks only. \\[2pt]
+7a & Quality measures for answers & yes & Section~\ref{sec:rubrics}, with Table~\ref{tab:template} and the score formula. Section~\ref{sec:scoring} (Metrics), which includes the tool-trace audit of retrieval. Error classes: Section~\ref{sec:coding} (Failure coding). \\[2pt]
+7b & Validity of the measures & yes & Relevance of the criteria to a clinical reader: Introduction (opening paragraph) and Discussion (What the agents do well and where they slip). Not reported in this version: agreement of the score with human grading. The blinded physician grading is pre-specified (Section~\ref{sec:validation}, Planned physician validation), and no physician grade exists yet (Section~\ref{sec:results}, Status of the physician validation). \\[2pt]
+7c & Outcome and its computation & yes & Section~\ref{sec:rubrics} (score formula) and Section~\ref{sec:scoring} (Judge, Metrics). Code: Declarations (Data and code availability). All models are open-weight and run locally (Section~\ref{sec:harness}, Models), so no inference date of a closed-source model arises. \\[2pt]
+7d & Assessors and their agreement & yes & No human graded an answer in this version. Automated judges and their instructions: Section~\ref{sec:scoring} (Judge, Second and third judges), Appendix~\ref{app:prompts} and Table~\ref{tab:models}. Agreement between judges: Section~\ref{sec:results} (Second judge), Tables~\ref{tab:judges} and~\ref{tab:judgescores}. Planned blinded physician grading: Section~\ref{sec:validation} (Planned physician validation). Failure coding by AI coders with a spot check by the author: Section~\ref{sec:coding} (Failure coding). \\[2pt]
+7e & Comparison with other models & yes & Between agents: paired differences and the ranking rule in Section~\ref{sec:scoring} (Metrics), applied in Section~\ref{sec:results}. Reference standard: the conclusion and certainty of the source review (Section~\ref{sec:construction}, Items). No human answered the questions, so there is no human comparator. \\[2pt]
+8a & Labelling method and guidance & yes & Item facts and labels: Section~\ref{sec:construction} (Items, Labels for contamination analysis), with an example in Appendix~\ref{app:example}. Rubrics: Section~\ref{sec:rubrics} (Template, Drafting and checks). Failure codes: Section~\ref{sec:coding} (Failure coding), with the codebook in the repository. \\[2pt]
+8b & Annotators and agreement & yes & Item facts: drafted by the single author with AI assistance (Declarations, Use of AI assistance), with every number checked by a script (Section~\ref{sec:construction}, Items). Rubrics: generated from these facts by a script (Section~\ref{sec:rubrics}, Drafting and checks), with a physician review that is under way and whose decisions do not enter this version (Physician review). Failure coding: AI coders, the second on a subset, with a spot check by the author (Section~\ref{sec:coding}, Failure coding) and their agreement in Section~\ref{sec:failures} (Reliability and two examples). \\[2pt]
+8c & Who or what did the labelling & yes & Models: the judges in Table~\ref{tab:models} and Section~\ref{sec:scoring} (Judge, Second and third judges), the AI coders named in Section~\ref{sec:coding} (Failure coding), and the AI drafting of item facts in Declarations (Use of AI assistance). People: the author alone (Declarations, Author contributions). ``What this benchmark does not claim'' states that the rubrics were drafted by the author and not by physicians. \\[2pt]
+9a & How prompts were developed & yes & Final prompts with version labels: Appendix~\ref{app:prompts}. One prompt for all agents: Section~\ref{sec:harness} (Agent). Changes made after a pilot and after the empty-answer check: Section~\ref{sec:scoring} (Judge) and Section~\ref{sec:rubrics} (Drafting and checks). Not reported: how the agent prompt and the judge prompt reached their final versions. \\[2pt]
+9b & Data behind the prompts & yes & Not reported. A pilot is mentioned (Section~\ref{sec:scoring}, Judge), but the text does not say which questions or transcripts informed the prompts, or whether they are among the evaluated items. \\[2pt]
+10 & Inputs to summarisation & no & Summarisation and simplification tasks only. \\[2pt]
+11 & Tuning and alignment & no & Model development or methods designs only. No model was tuned or aligned. \\[2pt]
+12 & Compute, time and cost & yes & Hardware: Section~\ref{sec:harness} (Models). Running time: Section~\ref{sec:results}. Tokens, seconds and hours for each agent: Table~\ref{tab:cost} in Appendix~\ref{app:tables}. \\[2pt]
+13 & Ethics approval and consent & yes & Declarations (Ethics): the study uses no patient data and involves no patients, and physicians take part as collaborators, not as research participants. Ethics committee review was not sought, as the same paragraph states. \\[2pt]
+14a & Funding & yes & Declarations (Funding). \\[2pt]
+14b & Competing interests & yes & Declarations (Competing interests). \\[2pt]
+14c & Protocol & no & Healthcare-setting evaluations only. The protocol of the planned physician validation is in the repository (Section~\ref{sec:validation}, Planned physician validation), and what else was fixed in advance is listed in Declarations (Registration and pre-specification). \\[2pt]
+14d & Registration & no & Healthcare-setting evaluations only. Registration status and the hash of the frozen sample manifest are in Declarations (Registration and pre-specification). \\[2pt]
+14e & Data availability & yes & Declarations (Data and code availability, Licences), which also says what is withheld until the physician grading is complete. What is not stored or redistributed: Section~\ref{sec:construction} (What is stored). \\[2pt]
+14f & Code availability & yes & Declarations (Data and code availability, Licences). \\[2pt]
+15 & Role of patients and the public & no & Healthcare-setting evaluations only. \\[6pt]
+\multicolumn{4}{@{}l}{\emph{Results}} \\*
+16a & Path of patient or record data & yes & Not applicable: no patient or health-record data are used (Declarations, Ethics). The flow from candidate reviews to items is in Section~\ref{sec:construction} (Source reviews, Items), and the rollouts with and without a submitted answer are in Section~\ref{sec:results}. \\[2pt]
+16b & Patient-data characteristics & yes & Not applicable: no patient or health-record data. Characteristics and dates of the items are in Section~\ref{sec:construction} and Table~\ref{tab:items}. \\[2pt]
+16c & Clinical variables across sets & yes & Not applicable: no patient outcomes are evaluated, and there is no development set. \\[2pt]
+16d & Counts behind each analysis & yes & Not applicable: no participants. The items, rollouts or decisions behind each analysis are given in the captions and columns of Tables~\ref{tab:open}, \ref{tab:cleanroom}, \ref{tab:budget}, \ref{tab:judges} and~\ref{tab:failures}. \\[2pt]
+17 & Performance results & yes & Section~\ref{sec:results}: Tables~\ref{tab:open}, \ref{tab:criteria}, \ref{tab:cleanroom} and~\ref{tab:budget}, Figures~\ref{fig:conditions} and~\ref{fig:budget}. Splits and the tool-trace audit: Tables~\ref{tab:splits} and~\ref{tab:audit}. Scores under the other judges: Table~\ref{tab:judgescores}. This version has no results of human evaluation (Section~\ref{sec:results}, Status of the physician validation). \\[2pt]
+18 & Effect of model updates & yes & Not applicable: no model was updated or retrained. Each model ran from a fixed tag (Table~\ref{tab:models}). \\[6pt]
+\multicolumn{4}{@{}l}{\emph{Discussion}} \\*
+19a & Interpretation and fairness & yes & Discussion, with comparisons to earlier benchmarks. Fairness was not assessed: the benchmark holds no patient-level data, and Limitations (Task) states that accuracy was not analysed by patient population or specialty. \\[2pt]
+19b & Limitations & yes & Limitations and ``What this benchmark does not claim''. Statistical uncertainty: the intervals in Section~\ref{sec:results} and the ranking rule in Section~\ref{sec:scoring} (Metrics). \\[2pt]
+19c & Known problems with the data & yes & Section~\ref{sec:construction} (Labels for contamination analysis). Section~\ref{sec:harness} (Conditions), on the limits of the Clean-room filter. Limitations (Rubrics, Contamination, Task). \\[2pt]
+19d & Intended use and oversight & yes & ``What this benchmark does not claim'': comparison of literature-searching agents in research, not a clinical tool. Input and autonomy of the agent: Section~\ref{sec:harness} (Agent). No use in care is evaluated, so no level of clinical oversight is defined. \\[2pt]
+19e & Input quality problems & yes & Not applicable to deployment, which is outside the study. Within the benchmark, the agent is told to say when the evidence is insufficient (Appendix~\ref{app:prompts}), and the Clean-room condition tests answers without the review (Section~\ref{sec:harness}, Conditions). \\[2pt]
+19f & Demands on the user & yes & Not applicable: no user takes part in a run, and the agent works alone from the question to the submitted answer (Section~\ref{sec:harness}, Agent). The answers are written for clinicians (Appendix~\ref{app:prompts}). \\[2pt]
+19g & Outlook and wider use & yes & Discussion (Retrieval comes first, Evidence that existed before the review, Design lessons). Conclusion (the planned physician grading and the regular refresh of the item pool). Protocol of the physician validation: Section~\ref{sec:validation} (Planned physician validation). Limits on generalisation: Limitations (Scale, Task). \\
+\end{longtable}
+\end{footnotesize}
+
+\begin{footnotesize}
+\begin{longtable}{@{}p{0.9cm}p{4.6cm}p{9.5cm}@{}}
+\caption{CHART checklist for this report. The guideline is written for chatbot studies, so ``prompts'' is read here as the questions together with the fixed agent and judge prompts. Topics are short labels in our own words. A capitalised name given with a section is one of its paragraph headings.}\label{tab:chart} \\
+\toprule
+Item & Topic & Where reported \\
+\midrule
+\endfirsthead
+\multicolumn{3}{@{}l}{Table~\ref{tab:chart} (continued)} \\[2pt]
+\toprule
+Item & Topic & Where reported \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{3}{@{}l}{\emph{Title and abstract}} \\*
+1a & Evaluation named in the title & Title, which names the evaluation of LLM agents and the clinical evidence task. \\[2pt]
+1b & Structured abstract & Not applicable: the Abstract is one unstructured paragraph, the usual form for an arXiv preprint. \\[6pt]
+\multicolumn{3}{@{}l}{\emph{Introduction}} \\*
+2a & Background and rationale & Introduction (opening paragraphs) and Section~\ref{sec:related}. \\[2pt]
+2b & Objectives and comparisons & Introduction (the study questions and the list of contributions). Intended readers of the answers: Introduction (opening paragraph). Agents and conditions compared: Section~\ref{sec:harness}. Outcome measures: Section~\ref{sec:scoring} (Metrics). \\[6pt]
+\multicolumn{3}{@{}l}{\emph{Methods}} \\*
+3a & Model names, versions, dates & Names, version tags and weight formats: Section~\ref{sec:harness} (Models) and Table~\ref{tab:models}. Not reported: when each model was released or last updated. The Ollama versions of the runs are stated as far as they are known (Limitations, Conditions). \\[2pt]
+3b & Open or proprietary models & Section~\ref{sec:harness} (Models): all agents and judges are open-weight models run locally, and no API model was evaluated. \\[2pt]
+4a & Type of model & Section~\ref{sec:harness} (Agent, Models): released open-weight models at the quantisation in Table~\ref{tab:models}, with a fixed context window and literature tools supplied by the harness. The models were used as released, without training or fine-tuning (Models). \\[2pt]
+4b & Reference for each base model & Table~\ref{tab:models} identifies each model by tag, architecture, parameter count and weight format. Not reported: references to the developers' model cards or papers. For the models, the text cites only the Ollama runtime. \\[2pt]
+4c & Details of tuned models & Not applicable: no model was trained or fine-tuned. What the harness adds (tools, limits, context window) is in Section~\ref{sec:harness}. \\[2pt]
+5a & History of the prompts & Questions: built from the source reviews (Section~\ref{sec:construction}, Items). Agent and judge prompts: final versions with version labels in Appendix~\ref{app:prompts}. Not reported: the steps by which these prompts reached their final versions, apart from a change after a pilot (Section~\ref{sec:scoring}, Judge) and one after the empty-answer check (Section~\ref{sec:rubrics}, Drafting and checks). \\[2pt]
+5ai & Origin of the prompts & Section~\ref{sec:construction} (Source reviews, Items): each question is built from the primary comparison and outcome of a Cochrane review. \\[2pt]
+5aii & People who wrote the prompts & The single author (Declarations, Author contributions), with AI assistance as described in Declarations (Use of AI assistance). No physician decision enters this version; the physician review of the rubrics is under way (Section~\ref{sec:rubrics}, Physician review). \\[2pt]
+5aiii & Public role in prompt writing & Not applicable: patients and the public were not involved, as Declarations (Ethics) states. \\[2pt]
+5b & Full text of the prompts & Agent and judge prompts: Appendix~\ref{app:prompts}. One question with its rubric: Appendix~\ref{app:example}. The questions and the draft rubrics: the repository given in Declarations (Data and code availability). \\[2pt]
+6a & How the models were accessed & Section~\ref{sec:harness} (Agent, Models): local inference through Ollama on one laptop, driven by a scripted Inspect harness, with no API model. Network use for the literature search: Section~\ref{sec:localfirst} (Local-first operation). \\[2pt]
+6b & When and where queried & Section~\ref{sec:harness} (Models): the dates of the agent runs, of the budget sensitivity run and of the re-judging by the other judges, and the country in which the laptop ran them. Date of the PubMed candidate query: Section~\ref{sec:construction} (Source reviews). \\[2pt]
+6c & Session handling & Section~\ref{sec:harness} (Agent, Conditions): each rollout is a separate episode on one question, ended by the submit call or by a limit. The judge receives one criterion in each call (Section~\ref{sec:scoring}, Judge). \\[2pt]
+6d & Release of all outputs & Declarations (Data and code availability): redacted transcripts in the repository. Everything specific to the questions of the grading sample, including their transcripts, is withheld until the blinded physician grading is complete, and the raw logs with fetched abstracts are not distributed. \\[2pt]
+7a & Reference standard & Section~\ref{sec:construction} (Items): direction, estimate, GRADE certainty, downgrade reasons and harms taken from the source review. Item-specific rubric: Section~\ref{sec:rubrics}, Table~\ref{tab:template} and Appendix~\ref{app:example}. \\[2pt]
+7b & Evaluation procedure & Section~\ref{sec:scoring} (Judge, Metrics, Second and third judges) and Figure~\ref{fig:overview}. Planned physician grading: Section~\ref{sec:validation} (Planned physician validation). Failure coding: Section~\ref{sec:coding} (Failure coding). \\[2pt]
+7bi & Who evaluated the answers & No human graded an answer in this version. Automated judges: Section~\ref{sec:scoring} (Judge, Second and third judges) and Table~\ref{tab:models}. Failure coding: AI coders with a spot check by the author (Section~\ref{sec:coding}, Failure coding). Physician grading is planned (Section~\ref{sec:validation}, Planned physician validation). \\[2pt]
+7bii & Public role in evaluation & Not applicable: patients and the public took no part in the evaluation (Declarations, Ethics). \\[2pt]
+7biii & Blinding to model identity & The judge input has no model name (Section~\ref{sec:scoring}, Judge, with the prompt in Appendix~\ref{app:prompts}). The failure coding was blind to the agent, the score and the judge's decisions (Section~\ref{sec:coding}, Failure coding). The planned physician grading is blind to model and judge (Section~\ref{sec:validation}, Planned physician validation). \\[2pt]
+8 & Basis for the sample size & Not reported: a formal sample-size calculation. Items: every eligible Cochrane review in the stated publication window (Section~\ref{sec:construction}, Source reviews). Precision of the design: the paired minimal detectable difference used for ranking (Section~\ref{sec:scoring}, Metrics). Physician sample and failure-coding sample: Section~\ref{sec:scoring} (Planned physician validation, Failure coding). \\[2pt]
+9a & Statistics and repeatability & Section~\ref{sec:scoring} (Metrics): cluster bootstrap over reviews, paired differences, the ranking rule, and reliability over repeated rollouts. Agreement statistics: Section~\ref{sec:validation} (Planned physician validation) and Table~\ref{tab:judges}. Repeated rollouts and the budget sensitivity run: Section~\ref{sec:harness} (Conditions) and Section~\ref{sec:results} (Budget sensitivity). \\[2pt]
+9ai & Scoring measures & Section~\ref{sec:rubrics}, with Table~\ref{tab:template} and the score formula. Section~\ref{sec:scoring} (Metrics). \\[6pt]
+\multicolumn{3}{@{}l}{\emph{Results}} \\*
+10a & Agreement with the reference & Section~\ref{sec:results}: Tables~\ref{tab:open}, \ref{tab:criteria}, \ref{tab:cleanroom}, \ref{tab:budget} and~\ref{tab:splits}, Figures~\ref{fig:conditions} and~\ref{fig:budget}. \\[2pt]
+10b & Kinds of deviation & Section~\ref{sec:results} (Where answers lose points) with Table~\ref{tab:criteria}. Section~\ref{sec:failures} with Tables~\ref{tab:access} and~\ref{tab:failures}, Figure~\ref{fig:failures} and examples from the transcripts. \\[2pt]
+10c & Safety and bias of answers & Misleading or unsafe content is scored through the penalties for unretrieved citations, irrelevant sources, overclaiming and individual advice (Table~\ref{tab:template}). Rates: Tables~\ref{tab:criteria} and~\ref{tab:audit}. Direction of the wording errors: Section~\ref{sec:failures} and Figure~\ref{fig:failures}. Not reported: a separate assessment of bias in the answers. \\[6pt]
+\multicolumn{3}{@{}l}{\emph{Discussion}} \\*
+11a & Results against earlier work & Discussion, with comparisons to earlier benchmarks, and Section~\ref{sec:related}. \\[2pt]
+11b & Strengths and weaknesses & Limitations and ``What this benchmark does not claim''. Strengths: Discussion (Design lessons, Local-first evaluation). \\[2pt]
+11c & Implications & Research and agent design: Discussion (Retrieval comes first, Means hide reliability, Evidence that existed before the review, Local-first evaluation). Regulation: Section~\ref{sec:related} (Regulatory context). Limits on use in practice: ``What this benchmark does not claim''. Education is not discussed. \\[6pt]
+\multicolumn{3}{@{}l}{\emph{Declarations}} \\*
+12a & Competing interests & Declarations (Competing interests). \\[2pt]
+12b & Funding & Declarations (Funding). \\[2pt]
+12c & Ethics review & Declarations (Ethics): the study uses no patient data and involves no patients, and physicians take part as collaborators, not as research participants. Ethics committee review was not sought, as the same paragraph states. \\[2pt]
+12ci & Protection of patient data & Not applicable: no patient data are used (Declarations, Ethics). Section~\ref{sec:localfirst} (Local-first operation) notes that the question text leaves the machine during the literature search. \\[2pt]
+12cii & Rights to source material & Section~\ref{sec:construction} (What is stored): no Cochrane abstract or summary text is stored or redistributed, and fetched abstracts are removed from the released logs. Licences of the author's own material: Declarations (Licences). Not reported: whether permission was sought from the publisher of the reviews. \\[2pt]
+12d & Protocol & Not reported: a protocol for the whole study. The protocol of the planned physician validation is in the repository (Section~\ref{sec:validation}, Planned physician validation). What else was fixed in advance, with the hash of the frozen sample manifest: Declarations (Registration and pre-specification). \\[2pt]
+12e & Access to data, code, weights & Declarations (Data and code availability, Licences): repository, release tag and archive DOI. Model weights: open-weight models identified by the tags in Table~\ref{tab:models}. \\
+\end{longtable}
+\end{footnotesize}

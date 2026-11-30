@@ -1,0 +1,20 @@
+{
+ "_release_note": "Release v0.9, filtered file: 1 entries on questions of the grading sample were removed. To keep the blinded physician grading blind, everything specific to the 13 questions of the grading sample is withheld until that grading is complete. Pooled statistics in this file still include those questions. See HELD_BACK.md.",
+ "date": "2026-11-07",
+ "by": "the author",
+ "transcripts": [
+  "T04",
+  "T13",
+  "T19",
+  "T23",
+  "T33",
+  "T37",
+  "T43",
+  "T53",
+  "T60"
+ ],
+ "agreed": 10,
+ "disagreed": 0,
+ "statement": "The author read the ten packs and the coder's code after each one, and reported agreeing with the evaluations. The per-transcript verdict lines were left empty, so this is one overall verdict.",
+ "kind": "a plausibility check, not independent coding"
+}

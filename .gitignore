@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+
+# keys for the PubMed E-utilities: never commit
+.env
+
+# raw Inspect logs and cached records contain fetched abstracts: never publish
+logs/
+data/raw/
+
+# per-criterion decision exports can quote answer text
+results/*_decisions.csv
+
+# LaTeX build files of the paper (report.bbl and report.pdf are part of the release)
+docs/arxiv_v1/*.aux
+docs/arxiv_v1/*.log
+docs/arxiv_v1/*.out
+docs/arxiv_v1/*.blg
+docs/arxiv_v1/*.fls
+docs/arxiv_v1/*.fdb_latexmk
+docs/arxiv_v1/*.synctex.gz
+
+.DS_Store

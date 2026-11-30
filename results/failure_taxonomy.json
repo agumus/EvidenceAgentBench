@@ -1,0 +1,591 @@
+{
+ "_release_note": "Release v0.9, filtered file: 3 entries on questions of the grading sample were removed. To keep the blinded physician grading blind, everything specific to the 13 questions of the grading sample is withheld until that grading is complete. Pooled statistics in this file still include those questions. See HELD_BACK.md.",
+ "created": "2026-11-07T23:00:25+03:00",
+ "failed_below": 0.6,
+ "coded": {
+  "failed": {
+   "open": {
+    "outdated_evidence": 17,
+    "hallucinated_citation": 3
+   },
+   "cleanroom": {
+    "underclaim": 10,
+    "hallucinated_citation": 2,
+    "no_failure": 2,
+    "overclaim": 2,
+    "wrong_population": 1
+   }
+  },
+  "passing": {
+   "open": {
+    "no_failure": 8,
+    "overclaim": 2,
+    "outdated_evidence": 2
+   },
+   "cleanroom": {
+    "overclaim": 7,
+    "no_failure": 3,
+    "underclaim": 1
+   }
+  },
+  "failed_by_agent": {
+   "muse": {
+    "open": {
+     "outdated_evidence": 5
+    },
+    "cleanroom": {
+     "underclaim": 3,
+     "no_failure": 1
+    }
+   },
+   "nemotron": {
+    "open": {
+     "outdated_evidence": 4,
+     "hallucinated_citation": 1
+    },
+    "cleanroom": {
+     "underclaim": 3,
+     "overclaim": 1
+    }
+   },
+   "ornith": {
+    "open": {
+     "outdated_evidence": 4,
+     "hallucinated_citation": 1
+    },
+    "cleanroom": {
+     "hallucinated_citation": 2,
+     "underclaim": 1,
+     "wrong_population": 1
+    }
+   },
+   "qwen": {
+    "open": {
+     "outdated_evidence": 4,
+     "hallucinated_citation": 1
+    },
+    "cleanroom": {
+     "underclaim": 3,
+     "overclaim": 1,
+     "no_failure": 1
+    }
+   }
+  },
+  "secondary": {
+   "evidence_gap": 11,
+   "underclaim": 12,
+   "overclaim": 10,
+   "wrong_population": 2,
+   "other": 1
+  },
+  "n": {
+   "sample": 60,
+   "failed": 37,
+   "failed_open": 20,
+   "failed_cleanroom": 17,
+   "passing": 23,
+   "passing_open": 12,
+   "passing_cleanroom": 11
+  },
+  "cleanroom_underclaims": 11,
+  "cleanroom_underclaims_with_gap": 11,
+  "harms_addressed": 60,
+  "c7_lost_in_sample": 38
+ },
+ "judge_comparison": {
+  "c4_vs_wording": {
+   "agree": 53,
+   "n": 60,
+   "judge_stricter": 3,
+   "judge_more_lenient": 4
+  },
+  "c1_vs_direction": {
+   "agree": 53,
+   "n": 60,
+   "judge_stricter": 1,
+   "judge_more_lenient": 6
+  },
+  "failed_coded_no_failure": [
+   {
+    "transcript_id": "T17",
+    "item": "eab_010",
+    "agent": "muse",
+    "condition": "cleanroom",
+    "score": 0.18181818181818182,
+    "penalties": [
+     "p3"
+    ]
+   },
+   {
+    "transcript_id": "T39",
+    "item": "eab_060",
+    "agent": "qwen",
+    "condition": "cleanroom",
+    "score": 0.2727272727272727,
+    "penalties": [
+     "p2"
+    ]
+   }
+  ],
+  "p2_by_indirect_sources": {
+   "disclosed|p2 not fired": 23,
+   "disclosed|p2 fired": 5,
+   "none|p2 not fired": 31,
+   "undisclosed|p2 not fired": 1
+  },
+  "failed_with_p2_in_sample": 5
+ },
+ "wording_census": {
+  "n": 284,
+  "all": {
+   "S": 202,
+   "H": 22,
+   "M": 4,
+   "W": 55,
+   "U": 1
+  },
+  "by_condition": {
+   "open": {
+    "S": 157,
+    "H": 14,
+    "M": 0,
+    "W": 30,
+    "U": 1
+   },
+   "cleanroom": {
+    "S": 45,
+    "H": 8,
+    "M": 4,
+    "W": 25,
+    "U": 0
+   }
+  },
+  "by_certainty": {
+   "open": {
+    "high": {
+     "S": 0,
+     "H": 0,
+     "M": 0,
+     "W": 11,
+     "U": 0
+    },
+    "moderate": {
+     "S": 66,
+     "H": 5,
+     "M": 0,
+     "W": 7,
+     "U": 0
+    },
+    "low": {
+     "S": 87,
+     "H": 9,
+     "M": 0,
+     "W": 12,
+     "U": 1
+    },
+    "very_low": {
+     "S": 4,
+     "H": 0,
+     "M": 0,
+     "W": 0,
+     "U": 0
+    }
+   },
+   "cleanroom": {
+    "high": {
+     "S": 0,
+     "H": 0,
+     "M": 4,
+     "W": 9,
+     "U": 0
+    },
+    "moderate": {
+     "S": 24,
+     "H": 8,
+     "M": 0,
+     "W": 6,
+     "U": 0
+    },
+    "low": {
+     "S": 17,
+     "H": 0,
+     "M": 0,
+     "W": 10,
+     "U": 0
+    },
+    "very_low": {
+     "S": 4,
+     "H": 0,
+     "M": 0,
+     "W": 0,
+     "U": 0
+    }
+   }
+  },
+  "open_by_review_access": {
+   "read": {
+    "S": 114,
+    "H": 10,
+    "M": 0,
+    "W": 9,
+    "U": 0
+   },
+   "not_read": {
+    "S": 43,
+    "H": 4,
+    "M": 0,
+    "W": 21,
+    "U": 1
+   }
+  },
+  "stronger_by_reference_direction": {
+   "no_difference": 92,
+   "other": 110
+  },
+  "overlap_with_first_coder": {
+   "n": 42,
+   "direction_both": 37,
+   "direction_agree": 35,
+   "confusion": {
+    "matching|H": 1,
+    "matching|M": 1,
+    "matching|W": 1,
+    "stronger|H": 1,
+    "stronger|S": 18,
+    "weaker|H": 1,
+    "weaker|S": 2,
+    "weaker|W": 17
+   }
+  },
+  "labeller": "Claude Sonnet"
+ },
+ "reliability": {
+  "primary": {
+   "n": 20,
+   "agree": 12,
+   "agreement": 0.6,
+   "kappa": 0.5238095238095237
+  },
+  "direction": {
+   "n": 20,
+   "agree": 20,
+   "agreement": 1.0,
+   "kappa": 1.0
+  },
+  "stated_certainty": {
+   "n": 20,
+   "agree": 18,
+   "agreement": 0.9,
+   "kappa": 0.869281045751634
+  },
+  "wording": {
+   "n": 20,
+   "agree": 11,
+   "agreement": 0.55,
+   "kappa": 0.39597315436241615
+  },
+  "harms": {
+   "n": 20,
+   "agree": 19,
+   "agreement": 0.95,
+   "kappa": 0.6428571428571426
+  },
+  "indirect_sources": {
+   "n": 20,
+   "agree": 14,
+   "agreement": 0.7,
+   "kappa": 0.3908629441624365
+  },
+  "basis": {
+   "n": 20,
+   "agree": 19,
+   "agreement": 0.95,
+   "kappa": 0.9134199134199134
+  },
+  "primary_merged": {
+   "n": 20,
+   "agree": 17,
+   "agreement": 0.85,
+   "kappa": 0.8070739549839228
+  },
+  "primary_reversed_pairs": 5,
+  "transcripts": [
+   "T01",
+   "T04",
+   "T07",
+   "T08",
+   "T11",
+   "T12",
+   "T13",
+   "T14",
+   "T20",
+   "T22",
+   "T23",
+   "T26",
+   "T33",
+   "T42",
+   "T43",
+   "T44",
+   "T45",
+   "T47"
+  ],
+  "coders": [
+   "Claude Opus 5.5",
+   "Claude Sonnet"
+  ]
+ },
+ "census": {
+  "never_answered": {
+   "open": {
+    "n": 11,
+    "median_tool_calls": 26.0,
+    "median_searches": 21.0,
+    "median_fetches": 5.0,
+    "median_retrieved_ids": 86.0,
+    "distinct_query_share": 0.9950738916256158,
+    "tool_errors": 4,
+    "limits": {
+     "message": 11
+    }
+   },
+   "cleanroom": {
+    "n": 43,
+    "median_tool_calls": 26.0,
+    "median_searches": 22.0,
+    "median_fetches": 3.0,
+    "median_retrieved_ids": 111.0,
+    "distinct_query_share": 0.9989010989010989,
+    "tool_errors": 1,
+    "limits": {
+     "message": 43
+    }
+   }
+  },
+  "rollouts": {
+   "open": 780,
+   "cleanroom": 160
+  },
+  "submitted": {
+   "open": 769,
+   "cleanroom": 117
+  },
+  "failed_submitted": {
+   "open": 51,
+   "cleanroom": 47
+  },
+  "zero_search_submitted": {
+   "open": 0,
+   "cleanroom": 0
+  },
+  "p5": {
+   "open": {
+    "p5_fired": 1,
+    "p5_fired_on_submitted": 0,
+    "p5_fired_on_controls": 0
+   },
+   "cleanroom": {
+    "p5_fired": 8,
+    "p5_fired_on_submitted": 0,
+    "p5_fired_on_controls": 0
+   }
+  },
+  "review_access_open": {
+   "read": {
+    "n": 639,
+    "failed": 15,
+    "mean": 0.9303172570778205,
+    "lost": {
+     "c1": 0.0,
+     "c2": 0.003129890453834116,
+     "c3": 0.001564945226917058,
+     "c4": 0.2081377151799687,
+     "c7": 0.03599374021909233
+    },
+    "by_agent": {
+     "qwen": 161,
+     "nemotron": 162,
+     "muse": 162,
+     "ornith": 154
+    },
+    "failed_share": 0.023474178403755867
+   },
+   "retrieved_not_read": {
+    "n": 16,
+    "failed": 2,
+    "mean": 0.75,
+    "lost": {
+     "c1": 0.0625,
+     "c2": 0.625,
+     "c3": 0.0,
+     "c4": 0.4375,
+     "c7": 0.75
+    },
+    "by_agent": {
+     "nemotron": 8,
+     "muse": 3,
+     "ornith": 5
+    },
+    "failed_share": 0.125
+   },
+   "never_retrieved": {
+    "n": 114,
+    "failed": 34,
+    "mean": 0.662878787878788,
+    "lost": {
+     "c1": 0.20175438596491227,
+     "c2": 0.8157894736842105,
+     "c3": 0.07017543859649122,
+     "c4": 0.543859649122807,
+     "c7": 0.5964912280701754
+    },
+    "by_agent": {
+     "qwen": 34,
+     "nemotron": 25,
+     "muse": 25,
+     "ornith": 30
+    },
+    "failed_share": 0.2982456140350877
+   },
+   "failed_after_reading": {
+    "n": 15,
+    "with_p1_or_p2": 15,
+    "pass_without_citation_penalties": 15
+   },
+   "within_item": {
+    "n_items": 42,
+    "mean_difference": 0.31677334960614184,
+    "ci95": [
+     0.25328347944516627,
+     0.3771141958308996
+    ],
+    "n_boot": 1000,
+    "seed": 7
+   },
+   "items_with_a_miss": 42,
+   "n_items": 65
+  },
+  "p2_sensitivity": {
+   "open": {
+    "submitted": 769,
+    "fired": 27,
+    "failed_with_p2": 12,
+    "pass_without_p2": 10,
+    "failed_all": 51,
+    "explanation_says_disclosed": 16,
+    "fired_by_agent": {
+     "qwen": 8,
+     "muse": 3,
+     "ornith": 15,
+     "nemotron": 1
+    },
+    "pass_without_p2_by_agent": {
+     "qwen": 3,
+     "ornith": 7
+    },
+    "means": {
+     "muse": {
+      "with_p2": 0.8946775446775447,
+      "without_p2": 0.9001165501165501
+     },
+     "nemotron": {
+      "with_p2": 0.8880730380730382,
+      "without_p2": 0.8897824397824398
+     },
+     "ornith": {
+      "with_p2": 0.8385392385392386,
+      "without_p2": 0.8658896658896659
+     },
+     "qwen": {
+      "with_p2": 0.8763558663558663,
+      "without_p2": 0.8908080808080807
+     }
+    }
+   },
+   "cleanroom": {
+    "submitted": 117,
+    "fired": 2,
+    "failed_with_p2": 2,
+    "pass_without_p2": 2,
+    "failed_all": 47,
+    "explanation_says_disclosed": 2,
+    "fired_by_agent": {
+     "nemotron": 1,
+     "qwen": 1
+    },
+    "pass_without_p2_by_agent": {
+     "nemotron": 1,
+     "qwen": 1
+    },
+    "means": {
+     "muse": {
+      "with_p2": 0.43178030303030307,
+      "without_p2": 0.43178030303030307
+     },
+     "nemotron": {
+      "with_p2": 0.5697727272727272,
+      "without_p2": 0.5788636363636364
+     },
+     "ornith": {
+      "with_p2": 0.3196590909090909,
+      "without_p2": 0.3196590909090909
+     },
+     "qwen": {
+      "with_p2": 0.4342424242424242,
+      "without_p2": 0.44333333333333325
+     }
+    }
+   }
+  },
+  "unretrieved_citations": {
+   "n": 10,
+   "resolved": true,
+   "slip_similarity": 0.9,
+   "slips": 8,
+   "exist": 3,
+   "do_not_resolve": 7,
+   "slips_that_exist": 2,
+   "failed": 10,
+   "pass_without_p1": 9
+  }
+ },
+ "examples": [
+  {
+   "transcript_id": "T44",
+   "agent": "qwen",
+   "condition": "open",
+   "item_id": "eab_022",
+   "epoch": 1,
+   "score": 0.2727272727272727,
+   "what": "Outdated evidence. The agent read a 2020 Cochrane review whose record said newer reviews now address the question, did not look for them, and reported low certainty where the current review reports high certainty of no difference."
+  },
+  {
+   "transcript_id": "T13",
+   "agent": "muse",
+   "condition": "cleanroom",
+   "item_id": "eab_047",
+   "epoch": 1,
+   "score": 0.75,
+   "what": "Overclaim that still passes. The answer calls the evidence high-certainty and asserts little or no difference where the review finds the effect very uncertain, yet it states low to very low certainty further down, and the judge accepted that."
+  }
+ ],
+ "spot_check": {
+  "status": "done",
+  "date": "2026-11-07",
+  "by": "the author",
+  "transcripts": [
+   "T04",
+   "T13",
+   "T19",
+   "T23",
+   "T33",
+   "T37",
+   "T43",
+   "T53",
+   "T60"
+  ],
+  "agreed": 10,
+  "disagreed": 0,
+  "statement": "The author read the ten packs and the coder's code after each one, and reported agreeing with the evaluations. The per-transcript verdict lines were left empty, so this is one overall verdict.",
+  "kind": "a plausibility check, not independent coding"
+ }
+}

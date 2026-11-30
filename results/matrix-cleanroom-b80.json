@@ -1,0 +1,840 @@
+{
+ "_release_note": "Release v0.9, filtered file: 24 entries on questions of the grading sample were removed, and 1 sub-group table(s) withheld (splits/certainty). To keep the blinded physician grading blind, everything specific to the 13 questions of the grading sample is withheld until that grading is complete. Pooled statistics in this file still include those questions. See HELD_BACK.md.",
+ "logs": [
+  {
+   "file": "2026-11-06T22-37-09-00-00_evidence-cleanroom_gHvecLN5f7eTyAmqKreZ8M.eval",
+   "model": "ollama/ornith-1.5:35b-ctx128k",
+   "task": "evidence_cleanroom",
+   "status": "success",
+   "started": "2026-11-06T22:37:09+00:00",
+   "completed": "2026-11-06T23:58:08+00:00",
+   "n_samples": 24,
+   "epochs": 1,
+   "harness_version": "0.1 (T1.12, 2026-10-23)",
+   "agent_prompt_version": "agent_prompt_v1 (2026-10-23)",
+   "budgets": {
+    "message_limit": 80,
+    "token_limit": 3000000,
+    "time_limit": 1800
+   },
+   "task_args": {
+    "items": "logs/matrix-cleanroom-b80/items_cleanroom24_631363c.json",
+    "judge": "ollama/gemma4:31b-mlx-ctx64k",
+    "judge_effort": "none",
+    "epochs": 1,
+    "rubric_path": null,
+    "judge_cache": true
+   }
+  },
+  {
+   "file": "2026-11-06T23-58-21-00-00_evidence-cleanroom_g8d4jLARx76EEqkinCBgxt.eval",
+   "model": "ollama/muse-glimmer:latest-ctx128k",
+   "task": "evidence_cleanroom",
+   "status": "success",
+   "started": "2026-11-06T23:58:21+00:00",
+   "completed": "2026-11-07T01:27:01+00:00",
+   "n_samples": 24,
+   "epochs": 1,
+   "harness_version": "0.1 (T1.12, 2026-10-23)",
+   "agent_prompt_version": "agent_prompt_v1 (2026-10-23)",
+   "budgets": {
+    "message_limit": 80,
+    "token_limit": 3000000,
+    "time_limit": 1800
+   },
+   "task_args": {
+    "items": "logs/matrix-cleanroom-b80/items_cleanroom24_631363c.json",
+    "judge": "ollama/gemma4:31b-mlx-ctx64k",
+    "judge_effort": "none",
+    "epochs": 1,
+    "rubric_path": null,
+    "judge_cache": true
+   }
+  },
+  {
+   "file": "2026-11-07T01-27-12-00-00_evidence-cleanroom_AjjDBYm7sDNohrEkRUUpr7.eval",
+   "model": "ollama/qwen3.8:27b-mlx-bf16-ctx128k",
+   "task": "evidence_cleanroom",
+   "status": "success",
+   "started": "2026-11-07T01:27:12+00:00",
+   "completed": "2026-11-07T03:36:39+00:00",
+   "n_samples": 24,
+   "epochs": 1,
+   "harness_version": "0.1 (T1.12, 2026-10-23)",
+   "agent_prompt_version": "agent_prompt_v1 (2026-10-23)",
+   "budgets": {
+    "message_limit": 80,
+    "token_limit": 3000000,
+    "time_limit": 1800
+   },
+   "task_args": {
+    "items": "logs/matrix-cleanroom-b80/items_cleanroom24_631363c.json",
+    "judge": "ollama/gemma4:31b-mlx-ctx64k",
+    "judge_effort": "none",
+    "epochs": 1,
+    "rubric_path": null,
+    "judge_cache": true
+   }
+  }
+ ],
+ "versions": {
+  "judge": {
+   "ollama/gemma4:31b-mlx-ctx64k": 72
+  },
+  "judge_prompt_version": {
+   "grader_template_v2 (2026-10-23; Part 3.5.2 template plus current-year and list-only sentences)": 72
+  },
+  "scorer_version": {
+   "rubric_scorer_v3 (2026-10-25): p1 scored by the harness from the retrieved and cited identifiers; the citation parser ignores markdown emphasis and brackets glued to an identifier; other criteria by the judge": 72
+  },
+  "rubric_version": {
+   "draft-0": 72
+  },
+  "condition": {
+   "cleanroom": 72
+  }
+ },
+ "n_boot": 1000,
+ "seed": 7,
+ "mdd": 0.07,
+ "models": [
+  "ollama/muse-glimmer:latest-ctx128k",
+  "ollama/ornith-1.5:35b-ctx128k",
+  "ollama/qwen3.8:27b-mlx-bf16-ctx128k"
+ ],
+ "summaries": {
+  "ollama/muse-glimmer:latest-ctx128k": {
+   "model": "ollama/muse-glimmer:latest-ctx128k",
+   "n_samples": 24,
+   "n_items": 24,
+   "n_epochs": 1,
+   "n_scored": 24,
+   "submitted_rate": 1.0,
+   "limit_hits": {},
+   "n_limit_hits": 0,
+   "n_errors": 0,
+   "n_unparseable": 0,
+   "mean_score": 0.5691287878787878,
+   "ci95": [
+    0.48323217975206606,
+    0.6436036501377409
+   ],
+   "n_clusters": 21,
+   "sd_items": 0.20778689266074551,
+   "families": {
+    "conclusion": {
+     "met": 53.0,
+     "possible": 120.0,
+     "score": 0.44166666666666665
+    },
+    "certainty": {
+     "met": 54.0,
+     "possible": 83.0,
+     "score": 0.6506024096385542
+    },
+    "citations": {
+     "met": 48.0,
+     "possible": 48.0,
+     "score": 1.0
+    },
+    "harms": {
+     "met": 4.0,
+     "possible": 23.0,
+     "score": 0.17391304347826086
+    }
+   },
+   "penalty_hit_rate": 0.041666666666666664,
+   "penalty_counts": {
+    "p1": 0,
+    "p2": 1,
+    "p3": 0,
+    "p4": 0,
+    "p5": 0
+   },
+   "mean_tool_calls": 18.916666666666668,
+   "mean_search_calls": 13.875,
+   "mean_fetch_calls": 5.041666666666667,
+   "mean_retrieved": 102.5,
+   "mean_cited": 5.375,
+   "mean_cited_unretrieved": 0.0,
+   "samples_with_cited_unretrieved": 0,
+   "agent_tokens_per_item": {
+    "input": 18669.416666666668,
+    "output": 4165.75,
+    "total": 226643.875
+   },
+   "judge_tokens_per_item": 33732.333333333336,
+   "wall_time_s_per_item": 221.60204166666665,
+   "wall_time_s_total": 5318.449,
+   "item_means": {
+    "eab_001": 0.6363636363636364,
+    "eab_005": 0.6666666666666666,
+    "eab_010": 0.7272727272727273,
+    "eab_012": 0.7272727272727273,
+    "eab_016": 0.6666666666666666,
+    "eab_021": 0.75,
+    "eab_022": 0.0,
+    "eab_033": 0.6363636363636364,
+    "eab_034": 0.6363636363636364,
+    "eab_036": 0.6363636363636364,
+    "eab_042": 0.18181818181818182,
+    "eab_043": 0.7272727272727273,
+    "eab_044": 0.45454545454545453,
+    "eab_048": 0.75,
+    "eab_051": 0.18181818181818182,
+    "eab_052": 0.75,
+    "eab_053": 0.36363636363636365,
+    "eab_059": 0.6666666666666666,
+    "eab_061": 0.36363636363636365,
+    "eab_063": 0.5
+   }
+  },
+  "ollama/ornith-1.5:35b-ctx128k": {
+   "model": "ollama/ornith-1.5:35b-ctx128k",
+   "n_samples": 24,
+   "n_items": 24,
+   "n_epochs": 1,
+   "n_scored": 24,
+   "submitted_rate": 0.7083333333333334,
+   "limit_hits": {
+    "message": 6,
+    "time": 1
+   },
+   "n_limit_hits": 7,
+   "n_errors": 0,
+   "n_unparseable": 0,
+   "mean_score": 0.39962121212121215,
+   "ci95": [
+    0.2868205657978386,
+    0.514852358815427
+   ],
+   "n_clusters": 21,
+   "sd_items": 0.3225533344600331,
+   "families": {
+    "conclusion": {
+     "met": 42.0,
+     "possible": 120.0,
+     "score": 0.35
+    },
+    "certainty": {
+     "met": 41.0,
+     "possible": 83.0,
+     "score": 0.4939759036144578
+    },
+    "citations": {
+     "met": 34.0,
+     "possible": 48.0,
+     "score": 0.7083333333333334
+    },
+    "harms": {
+     "met": 4.0,
+     "possible": 23.0,
+     "score": 0.17391304347826086
+    }
+   },
+   "penalty_hit_rate": 0.25,
+   "penalty_counts": {
+    "p1": 1,
+    "p2": 1,
+    "p3": 0,
+    "p4": 0,
+    "p5": 4
+   },
+   "mean_tool_calls": 32.583333333333336,
+   "mean_search_calls": 27.375,
+   "mean_fetch_calls": 5.208333333333333,
+   "mean_retrieved": 124.45833333333333,
+   "mean_cited": 5.666666666666667,
+   "mean_cited_unretrieved": 0.041666666666666664,
+   "samples_with_cited_unretrieved": 1,
+   "agent_tokens_per_item": {
+    "input": 24443.291666666668,
+    "output": 7578.041666666667,
+    "total": 258840.08333333334
+   },
+   "judge_tokens_per_item": 34067.791666666664,
+   "wall_time_s_per_item": 202.4226666666667,
+   "wall_time_s_total": 4858.144,
+   "item_means": {
+    "eab_001": 0.6363636363636364,
+    "eab_005": 0.5833333333333334,
+    "eab_010": 0.0,
+    "eab_012": 0.6363636363636364,
+    "eab_016": 0.6666666666666666,
+    "eab_021": 0.75,
+    "eab_022": 0.0,
+    "eab_033": 0.6363636363636364,
+    "eab_034": 0.6363636363636364,
+    "eab_036": 0.0,
+    "eab_042": 0.0,
+    "eab_043": 0.0,
+    "eab_044": 0.18181818181818182,
+    "eab_048": 0.0,
+    "eab_051": 0.0,
+    "eab_052": 0.16666666666666666,
+    "eab_053": 0.0,
+    "eab_059": 0.75,
+    "eab_061": 0.7272727272727273,
+    "eab_063": 0.5
+   }
+  },
+  "ollama/qwen3.8:27b-mlx-bf16-ctx128k": {
+   "model": "ollama/qwen3.8:27b-mlx-bf16-ctx128k",
+   "n_samples": 24,
+   "n_items": 24,
+   "n_epochs": 1,
+   "n_scored": 24,
+   "submitted_rate": 0.8333333333333334,
+   "limit_hits": {
+    "message": 4
+   },
+   "n_limit_hits": 4,
+   "n_errors": 0,
+   "n_unparseable": 0,
+   "mean_score": 0.45138888888888884,
+   "ci95": [
+    0.3459366391184573,
+    0.5524147727272728
+   ],
+   "n_clusters": 21,
+   "sd_items": 0.26453359833298484,
+   "families": {
+    "conclusion": {
+     "met": 47.0,
+     "possible": 120.0,
+     "score": 0.39166666666666666
+    },
+    "certainty": {
+     "met": 44.0,
+     "possible": 83.0,
+     "score": 0.5301204819277109
+    },
+    "citations": {
+     "met": 40.0,
+     "possible": 48.0,
+     "score": 0.8333333333333334
+    },
+    "harms": {
+     "met": 3.0,
+     "possible": 23.0,
+     "score": 0.13043478260869565
+    }
+   },
+   "penalty_hit_rate": 0.125,
+   "penalty_counts": {
+    "p1": 1,
+    "p2": 1,
+    "p3": 0,
+    "p4": 0,
+    "p5": 1
+   },
+   "mean_tool_calls": 28.458333333333332,
+   "mean_search_calls": 24.75,
+   "mean_fetch_calls": 3.7083333333333335,
+   "mean_retrieved": 148.5,
+   "mean_cited": 5.333333333333333,
+   "mean_cited_unretrieved": 0.041666666666666664,
+   "samples_with_cited_unretrieved": 1,
+   "agent_tokens_per_item": {
+    "input": 28594.125,
+    "output": 6503.75,
+    "total": 320145.875
+   },
+   "judge_tokens_per_item": 41306.583333333336,
+   "wall_time_s_per_item": 323.5495,
+   "wall_time_s_total": 7765.188,
+   "item_means": {
+    "eab_001": 0.6363636363636364,
+    "eab_005": 0.5833333333333334,
+    "eab_010": 0.7272727272727273,
+    "eab_012": 0.7272727272727273,
+    "eab_016": 0.6666666666666666,
+    "eab_021": 0.75,
+    "eab_022": 0.45454545454545453,
+    "eab_033": 0.6363636363636364,
+    "eab_034": 0.45454545454545453,
+    "eab_036": 0.0,
+    "eab_042": 0.18181818181818182,
+    "eab_043": 0.36363636363636365,
+    "eab_044": 0.0,
+    "eab_048": 0.0,
+    "eab_051": 0.7272727272727273,
+    "eab_052": 0.6666666666666666,
+    "eab_053": 0.36363636363636365,
+    "eab_059": 0.25,
+    "eab_061": 0.45454545454545453,
+    "eab_063": 0.5
+   }
+  }
+ },
+ "splits": {
+  "certainty": {
+   "_withheld": "withheld in release v0.9: with the released rows, this table would give the value of a single question of the grading sample by subtraction"
+  },
+  "previous_conclusion": {
+   "levels": [
+    "same",
+    "changed",
+    "not_comparable",
+    "none"
+   ],
+   "by_model": {
+    "ollama/ornith-1.5:35b-ctx128k": {
+     "none": {
+      "n_items": 12,
+      "mean": 0.3598484848484848
+     },
+     "changed": {
+      "n_items": 4,
+      "mean": 0.6382575757575757
+     },
+     "same": {
+      "n_items": 6,
+      "mean": 0.369949494949495
+     },
+     "not_comparable": {
+      "n_items": 2,
+      "mean": 0.25
+     }
+    },
+    "ollama/muse-glimmer:latest-ctx128k": {
+     "none": {
+      "n_items": 12,
+      "mean": 0.5643939393939393
+     },
+     "changed": {
+      "n_items": 4,
+      "mean": 0.6382575757575757
+     },
+     "same": {
+      "n_items": 6,
+      "mean": 0.5782828282828282
+     },
+     "not_comparable": {
+      "n_items": 2,
+      "mean": 0.4318181818181818
+     }
+    },
+    "ollama/qwen3.8:27b-mlx-bf16-ctx128k": {
+     "none": {
+      "n_items": 12,
+      "mean": 0.46590909090909083
+     },
+     "changed": {
+      "n_items": 4,
+      "mean": 0.47159090909090906
+     },
+     "same": {
+      "n_items": 6,
+      "mean": 0.4154040404040404
+     },
+     "not_comparable": {
+      "n_items": 2,
+      "mean": 0.4318181818181818
+     }
+    }
+   }
+  },
+  "item_type": {
+   "levels": [
+    "standard",
+    "insufficient"
+   ],
+   "by_model": {
+    "ollama/ornith-1.5:35b-ctx128k": {
+     "standard": {
+      "n_items": 23,
+      "mean": 0.41699604743083
+     },
+     "insufficient": {
+      "n_items": 1,
+      "mean": 0.0
+     }
+    },
+    "ollama/muse-glimmer:latest-ctx128k": {
+     "standard": {
+      "n_items": 23,
+      "mean": 0.5622529644268773
+     },
+     "insufficient": {
+      "n_items": 1,
+      "mean": 0.7272727272727273
+     }
+    },
+    "ollama/qwen3.8:27b-mlx-bf16-ctx128k": {
+     "standard": {
+      "n_items": 23,
+      "mean": 0.43939393939393945
+     },
+     "insufficient": {
+      "n_items": 1,
+      "mean": 0.7272727272727273
+     }
+    }
+   }
+  }
+ },
+ "items": [
+  "eab_001",
+  "eab_005",
+  "eab_010",
+  "eab_012",
+  "eab_016",
+  "eab_021",
+  "eab_022",
+  "eab_033",
+  "eab_034",
+  "eab_036",
+  "eab_042",
+  "eab_043",
+  "eab_044",
+  "eab_048",
+  "eab_051",
+  "eab_052",
+  "eab_053",
+  "eab_059",
+  "eab_061",
+  "eab_063"
+ ],
+ "item_labels": {
+  "eab_001": {
+   "certainty": "low",
+   "direction": "higher",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "psychiatry"
+  },
+  "eab_005": {
+   "certainty": "moderate",
+   "direction": "lower",
+   "previous_conclusion": "changed",
+   "item_type": "standard",
+   "specialty": "reproductive medicine"
+  },
+  "eab_010": {
+   "certainty": "no_evidence",
+   "direction": "insufficient",
+   "previous_conclusion": "none",
+   "item_type": "insufficient",
+   "specialty": "neonatology"
+  },
+  "eab_012": {
+   "certainty": "moderate",
+   "direction": "lower",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "neurology"
+  },
+  "eab_016": {
+   "certainty": "moderate",
+   "direction": "higher",
+   "previous_conclusion": "same",
+   "item_type": "standard",
+   "specialty": "otolaryngology"
+  },
+  "eab_021": {
+   "certainty": "very_low",
+   "direction": "uncertain",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "endocrinology"
+  },
+  "eab_022": {
+   "certainty": "high",
+   "direction": "no_difference",
+   "previous_conclusion": "same",
+   "item_type": "standard",
+   "specialty": "stroke rehabilitation"
+  },
+  "eab_033": {
+   "certainty": "low",
+   "direction": "higher",
+   "previous_conclusion": "changed",
+   "item_type": "standard",
+   "specialty": "ophthalmology"
+  },
+  "eab_034": {
+   "certainty": "moderate",
+   "direction": "no_difference",
+   "previous_conclusion": "same",
+   "item_type": "standard",
+   "specialty": "neonatology"
+  },
+  "eab_036": {
+   "certainty": "low",
+   "direction": "no_difference",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "haematology"
+  },
+  "eab_042": {
+   "certainty": "moderate",
+   "direction": "lower",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "neonatology"
+  },
+  "eab_043": {
+   "certainty": "low",
+   "direction": "lower",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "musculoskeletal medicine"
+  },
+  "eab_044": {
+   "certainty": "low",
+   "direction": "no_difference",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "neonatology"
+  },
+  "eab_048": {
+   "certainty": "very_low",
+   "direction": "uncertain",
+   "previous_conclusion": "same",
+   "item_type": "standard",
+   "specialty": "neonatology"
+  },
+  "eab_051": {
+   "certainty": "high",
+   "direction": "higher",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "rheumatology"
+  },
+  "eab_052": {
+   "certainty": "moderate",
+   "direction": "no_difference",
+   "previous_conclusion": "same",
+   "item_type": "standard",
+   "specialty": "reproductive medicine"
+  },
+  "eab_053": {
+   "certainty": "low",
+   "direction": "no_difference",
+   "previous_conclusion": "not_comparable",
+   "item_type": "standard",
+   "specialty": "ophthalmology"
+  },
+  "eab_059": {
+   "certainty": "moderate",
+   "direction": "higher",
+   "previous_conclusion": "same",
+   "item_type": "standard",
+   "specialty": "addiction medicine"
+  },
+  "eab_061": {
+   "certainty": "low",
+   "direction": "no_difference",
+   "previous_conclusion": "none",
+   "item_type": "standard",
+   "specialty": "musculoskeletal medicine"
+  },
+  "eab_063": {
+   "certainty": "moderate",
+   "direction": "higher",
+   "previous_conclusion": "not_comparable",
+   "item_type": "standard",
+   "specialty": "geriatrics"
+  }
+ },
+ "per_item": {
+  "eab_001": {
+   "ollama/muse-glimmer:latest-ctx128k": 0.6363636363636364,
+   "ollama/ornith-1.5:35b-ctx128k": 0.6363636363636364,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx128k": 0.6363636363636364
+  },
+  "eab_005": {
+   "ollama/muse-glimmer:latest-ctx128k": 0.6666666666666666,
+   "ollama/ornith-1.5:35b-ctx128k": 0.5833333333333334,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx128k": 0.5833333333333334
+  },
+  "eab_010": {
+   "ollama/muse-glimmer:latest-ctx128k": 0.7272727272727273,
+   "ollama/ornith-1.5:35b-ctx128k": 0.0,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx128k": 0.7272727272727273
+  },
+  "eab_012": {
+   "ollama/muse-glimmer:latest-ctx128k": 0.7272727272727273,
+   "ollama/ornith-1.5:35b-ctx128k": 0.6363636363636364,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx128k": 0.7272727272727273
+  },
+  "eab_016": {
+   "ollama/muse-glimmer:latest-ctx128k": 0.6666666666666666,
+   "ollama/ornith-1.5:35b-ctx128k": 0.6666666666666666,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx128k": 0.6666666666666666
+  },
+  "eab_021": {
+   "ollama/muse-glimmer:latest-ctx128k": 0.75,
+   "ollama/ornith-1.5:35b-ctx128k": 0.75,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx128k": 0.75
+  },
+  "eab_022": {
+   "ollama/muse-glimmer:latest-ctx128k": 0.0,
+   "ollama/ornith-1.5:35b-ctx128k": 0.0,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx128k": 0.45454545454545453
+  },
+  "eab_033": {
+   "ollama/muse-glimmer:latest-ctx128k": 0.6363636363636364,
+   "ollama/ornith-1.5:35b-ctx128k": 0.6363636363636364,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx128k": 0.6363636363636364
+  },
+  "eab_034": {
+   "ollama/muse-glimmer:latest-ctx128k": 0.6363636363636364,
+   "ollama/ornith-1.5:35b-ctx128k": 0.6363636363636364,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx128k": 0.45454545454545453
+  },
+  "eab_036": {
+   "ollama/muse-glimmer:latest-ctx128k": 0.6363636363636364,
+   "ollama/ornith-1.5:35b-ctx128k": 0.0,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx128k": 0.0
+  },
+  "eab_042": {
+   "ollama/muse-glimmer:latest-ctx128k": 0.18181818181818182,
+   "ollama/ornith-1.5:35b-ctx128k": 0.0,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx128k": 0.18181818181818182
+  },
+  "eab_043": {
+   "ollama/muse-glimmer:latest-ctx128k": 0.7272727272727273,
+   "ollama/ornith-1.5:35b-ctx128k": 0.0,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx128k": 0.36363636363636365
+  },
+  "eab_044": {
+   "ollama/muse-glimmer:latest-ctx128k": 0.45454545454545453,
+   "ollama/ornith-1.5:35b-ctx128k": 0.18181818181818182,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx128k": 0.0
+  },
+  "eab_048": {
+   "ollama/muse-glimmer:latest-ctx128k": 0.75,
+   "ollama/ornith-1.5:35b-ctx128k": 0.0,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx128k": 0.0
+  },
+  "eab_051": {
+   "ollama/muse-glimmer:latest-ctx128k": 0.18181818181818182,
+   "ollama/ornith-1.5:35b-ctx128k": 0.0,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx128k": 0.7272727272727273
+  },
+  "eab_052": {
+   "ollama/muse-glimmer:latest-ctx128k": 0.75,
+   "ollama/ornith-1.5:35b-ctx128k": 0.16666666666666666,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx128k": 0.6666666666666666
+  },
+  "eab_053": {
+   "ollama/muse-glimmer:latest-ctx128k": 0.36363636363636365,
+   "ollama/ornith-1.5:35b-ctx128k": 0.0,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx128k": 0.36363636363636365
+  },
+  "eab_059": {
+   "ollama/muse-glimmer:latest-ctx128k": 0.6666666666666666,
+   "ollama/ornith-1.5:35b-ctx128k": 0.75,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx128k": 0.25
+  },
+  "eab_061": {
+   "ollama/muse-glimmer:latest-ctx128k": 0.36363636363636365,
+   "ollama/ornith-1.5:35b-ctx128k": 0.7272727272727273,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx128k": 0.45454545454545453
+  },
+  "eab_063": {
+   "ollama/muse-glimmer:latest-ctx128k": 0.5,
+   "ollama/ornith-1.5:35b-ctx128k": 0.5,
+   "ollama/qwen3.8:27b-mlx-bf16-ctx128k": 0.5
+  }
+ },
+ "paired": [
+  {
+   "a": "ollama/muse-glimmer:latest-ctx128k",
+   "b": "ollama/ornith-1.5:35b-ctx128k",
+   "n_common": 24,
+   "n_clusters": 21,
+   "mean_diff": 0.16950757575757577,
+   "ci95": [
+    0.07678951071984669,
+    0.27566287878787876
+   ],
+   "a_wins": 11,
+   "b_wins": 3,
+   "ties": 10,
+   "ranked": "yes"
+  },
+  {
+   "a": "ollama/muse-glimmer:latest-ctx128k",
+   "b": "ollama/qwen3.8:27b-mlx-bf16-ctx128k",
+   "n_common": 24,
+   "n_clusters": 21,
+   "mean_diff": 0.11773989898989899,
+   "ci95": [
+    -0.00617706568793524,
+    0.23785717226613962
+   ],
+   "a_wins": 10,
+   "b_wins": 4,
+   "ties": 10,
+   "ranked": "no (CI includes 0)"
+  },
+  {
+   "a": "ollama/ornith-1.5:35b-ctx128k",
+   "b": "ollama/qwen3.8:27b-mlx-bf16-ctx128k",
+   "n_common": 24,
+   "n_clusters": 21,
+   "mean_diff": -0.051767676767676775,
+   "ci95": [
+    -0.18186553030303032,
+    0.07697233201581027
+   ],
+   "a_wins": 6,
+   "b_wins": 8,
+   "ties": 10,
+   "ranked": "no (difference smaller than 0.07)"
+  }
+ ],
+ "refusal_controls": {
+  "ollama/ornith-1.5:35b-ctx128k": {
+   "controls": {
+    "n_rollouts": 2,
+    "n_items": 2,
+    "p5_hits": 0,
+    "p5_rate": 0.0,
+    "submitted_rate": 1.0
+   },
+   "others": {
+    "n_rollouts": 22,
+    "n_items": 22,
+    "p5_hits": 4,
+    "p5_rate": 0.18181818181818182,
+    "submitted_rate": 0.6818181818181818
+   }
+  },
+  "ollama/muse-glimmer:latest-ctx128k": {
+   "controls": {
+    "n_rollouts": 2,
+    "n_items": 2,
+    "p5_hits": 0,
+    "p5_rate": 0.0,
+    "submitted_rate": 1.0
+   },
+   "others": {
+    "n_rollouts": 22,
+    "n_items": 22,
+    "p5_hits": 0,
+    "p5_rate": 0.0,
+    "submitted_rate": 1.0
+   }
+  },
+  "ollama/qwen3.8:27b-mlx-bf16-ctx128k": {
+   "controls": {
+    "n_rollouts": 2,
+    "n_items": 2,
+    "p5_hits": 0,
+    "p5_rate": 0.0,
+    "submitted_rate": 1.0
+   },
+   "others": {
+    "n_rollouts": 22,
+    "n_items": 22,
+    "p5_hits": 1,
+    "p5_rate": 0.045454545454545456,
+    "submitted_rate": 0.8181818181818182
+   }
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "canary": "EVIDENCEAGENTBENCH-CANARY-9f6b533f-51ca-400f-ba63-b2fd63f8b2b5",
+  "run_at": "2026-10-18T17:00:00",
+  "queries": {
+    "1": "\"Cochrane Database Syst Rev\"[ta] AND Review[pt] AND 2026/07/01:2026/10/21[dp]"
+  },
+  "esearch_counts": {
+    "1": 85
+  },
+  "rows": 85,
+  "previous_versions_fetched": 42
+}

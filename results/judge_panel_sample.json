@@ -1,0 +1,245 @@
+{
+ "judge_of_record": "gemma4:31b-mlx",
+ "raters": [
+  "gemma4:31b-mlx",
+  "laguna-s-2.1:dflash-nvfp4",
+  "ripple-preview:65b"
+ ],
+ "files": [
+  "logs/judge2-sample-laguna/decisions.jsonl",
+  "logs/judge2-sample-ripple/decisions.jsonl"
+ ],
+ "unanswered_dropped": 0,
+ "own_answer_decisions_dropped": {},
+ "per_rater": {
+  "gemma4:31b-mlx": {
+   "decisions": 552,
+   "met_rate": 0.5289855072463768,
+   "role": "judge of record"
+  },
+  "laguna-s-2.1:dflash-nvfp4": {
+   "decisions": 552,
+   "met_rate": 0.5760869565217391,
+   "role": "rater"
+  },
+  "ripple-preview:65b": {
+   "decisions": 552,
+   "met_rate": 0.5253623188405797,
+   "role": "rater"
+  }
+ },
+ "pairs": {
+  "gemma4:31b-mlx | laguna-s-2.1:dflash-nvfp4": {
+   "n": 552,
+   "agreement": 0.9202898550724637,
+   "kappa": 0.8391608391608392,
+   "ac1": 0.8423205266369762,
+   "macro_f1": 0.9194000132740426,
+   "f1_met": 0.9278688524590164,
+   "f1_not_met": 0.9109311740890689,
+   "met_rate_physician": 0.5289855072463768,
+   "met_rate_judge": 0.5760869565217391,
+   "table": {
+    "both_met": 283,
+    "judge_only_met": 35,
+    "physician_only_met": 9,
+    "neither_met": 225
+   },
+   "ci": {
+    "agreement": {
+     "lo": 0.8925861719383618,
+     "hi": 0.9456521739130435,
+     "undefined_resamples": 0
+    },
+    "kappa": {
+     "lo": 0.7831377857409347,
+     "hi": 0.8886840965839263,
+     "undefined_resamples": 0
+    },
+    "ac1": {
+     "lo": 0.7873062841153484,
+     "hi": 0.8922647540313301,
+     "undefined_resamples": 0
+    },
+    "macro_f1": {
+     "lo": 0.8912971368938413,
+     "hi": 0.9442476596628507,
+     "undefined_resamples": 0
+    }
+   },
+   "clusters": 13
+  },
+  "gemma4:31b-mlx | ripple-preview:65b": {
+   "n": 552,
+   "agreement": 0.9565217391304348,
+   "kappa": 0.9127870233831894,
+   "ac1": 0.9132995641418307,
+   "macro_f1": 0.9563929375518426,
+   "f1_met": 0.9587628865979382,
+   "f1_not_met": 0.9540229885057471,
+   "met_rate_physician": 0.5289855072463768,
+   "met_rate_judge": 0.5253623188405797,
+   "table": {
+    "both_met": 279,
+    "judge_only_met": 11,
+    "physician_only_met": 13,
+    "neither_met": 249
+   },
+   "ci": {
+    "agreement": {
+     "lo": 0.9402154776484997,
+     "hi": 0.9724315022541863,
+     "undefined_resamples": 0
+    },
+    "kappa": {
+     "lo": 0.8795518583444678,
+     "hi": 0.9444935126222822,
+     "undefined_resamples": 0
+    },
+    "ac1": {
+     "lo": 0.8810518213238026,
+     "hi": 0.9452339848940259,
+     "undefined_resamples": 0
+    },
+    "macro_f1": {
+     "lo": 0.9397600468560109,
+     "hi": 0.9722422236746715,
+     "undefined_resamples": 0
+    }
+   },
+   "clusters": 13
+  },
+  "laguna-s-2.1:dflash-nvfp4 | ripple-preview:65b": {
+   "n": 552,
+   "agreement": 0.9239130434782609,
+   "kappa": 0.846642324178441,
+   "ac1": 0.8493762993762993,
+   "macro_f1": 0.9231218166383701,
+   "f1_met": 0.930921052631579,
+   "f1_not_met": 0.9153225806451613,
+   "met_rate_physician": 0.5760869565217391,
+   "met_rate_judge": 0.5253623188405797,
+   "table": {
+    "both_met": 283,
+    "judge_only_met": 7,
+    "physician_only_met": 35,
+    "neither_met": 227
+   },
+   "ci": {
+    "agreement": {
+     "lo": 0.9014012245112466,
+     "hi": 0.9436664370279648,
+     "undefined_resamples": 0
+    },
+    "kappa": {
+     "lo": 0.8014404839255561,
+     "hi": 0.8857111738949823,
+     "undefined_resamples": 0
+    },
+    "ac1": {
+     "lo": 0.8049137019926629,
+     "hi": 0.8898581628869565,
+     "undefined_resamples": 0
+    },
+    "macro_f1": {
+     "lo": 0.9004711856919942,
+     "hi": 0.9427865888330086,
+     "undefined_resamples": 0
+    }
+   },
+   "clusters": 13
+  }
+ },
+ "panel": {
+  "n": 552,
+  "raters": 3,
+  "fleiss_kappa": 0.8661375661375662,
+  "unanimous": 0.9003623188405797,
+  "ci": {
+   "lo": 0.8298603929047519,
+   "hi": 0.8967781756107854
+  }
+ },
+ "panel_by_family": {
+  "certainty": {
+   "n": 136,
+   "raters": 3,
+   "fleiss_kappa": 0.8632183908045982,
+   "unanimous": 0.9485294117647058,
+   "ci": {
+    "lo": 0.664218089627272,
+    "hi": 0.9651227579483732
+   }
+  },
+  "citations": {
+   "n": 52,
+   "raters": 3,
+   "fleiss_kappa": 0.3153605015673989,
+   "unanimous": 0.8653846153846154,
+   "ci": {
+    "lo": -0.07586206896551755,
+    "hi": 0.6699111299195936
+   }
+  },
+  "conclusion": {
+   "n": 104,
+   "raters": 3,
+   "fleiss_kappa": 0.7883310719131619,
+   "unanimous": 0.9230769230769231,
+   "ci": {
+    "lo": 0.5411595772329546,
+    "hi": 0.9470827679782906
+   }
+  },
+  "harms": {
+   "n": 52,
+   "raters": 3,
+   "fleiss_kappa": 0.5897435897435898,
+   "unanimous": 0.7692307692307693,
+   "ci": {
+    "lo": 0.3105460088691795,
+    "hi": 0.7874176697706111
+   }
+  },
+  "penalty": {
+   "n": 208,
+   "raters": 3,
+   "fleiss_kappa": 0.010570824524312987,
+   "unanimous": 0.8990384615384616,
+   "ci": {
+    "lo": -0.04004340567612561,
+    "hi": 0.0847084708470851
+   }
+  }
+ },
+ "by_agent": {
+  "muse-glimmer:latest": {
+   "answers": 13,
+   "own": [],
+   "gemma4:31b-mlx": 0.9522144522144522,
+   "laguna-s-2.1:dflash-nvfp4": 0.849067599067599,
+   "ripple-preview:65b": 0.9527972027972027
+  },
+  "nemotron-3.5-super:120b": {
+   "answers": 13,
+   "own": [],
+   "gemma4:31b-mlx": 0.8607226107226107,
+   "laguna-s-2.1:dflash-nvfp4": 0.8356643356643356,
+   "ripple-preview:65b": 0.8682983682983683
+  },
+  "ornith-1.5:35b": {
+   "answers": 13,
+   "own": [],
+   "gemma4:31b-mlx": 0.8059440559440559,
+   "laguna-s-2.1:dflash-nvfp4": 0.6305361305361306,
+   "ripple-preview:65b": 0.747086247086247
+  },
+  "qwen3.8:27b-mlx-bf16": {
+   "answers": 13,
+   "own": [],
+   "gemma4:31b-mlx": 0.8414918414918415,
+   "laguna-s-2.1:dflash-nvfp4": 0.7231934731934732,
+   "ripple-preview:65b": 0.8822843822843822
+  }
+ }
+}

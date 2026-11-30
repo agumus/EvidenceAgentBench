@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use EvidenceAgentBench, please cite the paper given under preferred-citation."
+title: "EvidenceAgentBench"
+abstract: "A benchmark of clinical evidence synthesis by tool-using LLM agents: 65 PICO questions from 50 Cochrane systematic reviews published between July and October 2026, item-specific rubrics with penalties, an agent harness with a tool-trace audit, result tables and redacted transcripts. Release 0.9 uses author-drafted rubrics; physician review and blinded physician grading are reported in a later release."
+type: dataset
+version: "0.9"
+date-released: "2026-11-27"
+doi: "10.5281/zenodo.24375031"
+repository-code: "https://github.com/agumus/EvidenceAgentBench"
+license:
+  - MIT
+  - CC-BY-4.0
+authors:
+  - family-names: "Gumus"
+    given-names: "Abdurrahman"
+    orcid: "https://orcid.org/0000-0003-2993-5769"
+    affiliation: "MIRA Lab, Department of Computer Engineering, Isparta University of Applied Sciences"
+keywords:
+  - "large language models"
+  - "LLM agents"
+  - "evidence synthesis"
+  - "systematic reviews"
+  - "GRADE"
+  - "benchmark"
+  - "evaluation"
+preferred-citation:
+  type: article
+  title: "EvidenceAgentBench: rubric-scored evaluation of LLM agents on clinical evidence synthesis"
+  authors:
+    - family-names: "Gumus"
+      given-names: "Abdurrahman"
+      orcid: "https://orcid.org/0000-0003-2993-5769"
+  year: 2026
+  journal: "arXiv preprint"
+  notes: "arXiv:2611.37125"
+  url: "https://arxiv.org/abs/2611.37125"

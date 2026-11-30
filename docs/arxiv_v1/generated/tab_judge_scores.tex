@@ -1,0 +1,20 @@
+\begin{table}
+\centering
+\small
+\caption{Mean rubric score per agent under the judge of record, the second judge (\texttt{laguna-s-2.1}) and, in the Clean-room, the third judge (\texttt{ripple-preview}), recomputed from the criterion decisions with the scorer's arithmetic (this reproduces the reported means of the judge of record exactly), and the number of agent pairs ranked by the study's rule (paired difference at least 0.07 and its interval excluding zero).}
+\label{tab:judgescores}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lccccc}
+\toprule
+Agent & Open: record & Open: \texttt{laguna-s-2.1} & Clean-room: record & Clean-room: \texttt{laguna-s-2.1} & Clean-room: \texttt{ripple-preview} \\
+\midrule
+muse-glimmer & 0.895 & 0.858 & 0.432 & 0.380 & 0.376 \\
+nemotron-3.5-super & 0.888 & 0.839 & 0.570 & 0.413 & 0.523 \\
+qwen3.8 & 0.876 & 0.773 & 0.434 & 0.368 & 0.380 \\
+ornith-1.5 & 0.839 & 0.757 & 0.320 & 0.244 & 0.293 \\
+\midrule Ranked pairs & 0 & 3 & 4 & 2 & 3 \\
+Ranked pairs, p2 left out (post hoc) & 0 & 0 & 4 & 5 & n/a \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

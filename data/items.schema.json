@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/agumus/evidence-agent-bench/data/items.schema.json",
+  "title": "EvidenceAgentBench item",
+  "description": "One benchmark item: a PICO question about a Cochrane review published from 1 July 2026, with the author's own paraphrase of the review's findings. No Cochrane text is stored. data/items.json is an array of these objects.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["canary", "id", "tier", "item_type", "question", "population", "intervention", "comparator", "primary_outcome",
+               "secondary_outcome", "harm_outcome", "specialty", "review", "review_cited_pmids", "cleanroom", "reference",
+               "contamination_label", "rubric_version"],
+  "properties": {
+    "canary": {"type": "string", "pattern": "^EVIDENCEAGENTBENCH-CANARY-[0-9a-f-]{36}$"},
+    "id": {"type": "string", "pattern": "^eab_[0-9]{3}$"},
+    "tier": {"enum": [1, 2]},
+    "item_type": {"enum": ["standard", "insufficient", "control"]},
+    "question": {"type": "string", "minLength": 40, "maxLength": 480},
+    "population": {"type": "string", "minLength": 3},
+    "intervention": {"type": "string", "minLength": 3},
+    "comparator": {"type": "string", "minLength": 3},
+    "primary_outcome": {"type": "string", "minLength": 3},
+    "secondary_outcome": {"type": ["string", "null"]},
+    "harm_outcome": {"type": ["string", "null"]},
+    "specialty": {"type": "string", "minLength": 3},
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["pmid", "doi", "first_published", "search_date", "is_update", "n_included_studies"],
+      "properties": {
+        "pmid": {"type": "string", "pattern": "^[0-9]{7,9}$"},
+        "doi": {"type": "string", "pattern": "^10\\.1002/14651858\\.(CD|MR)[0-9]{6}(\\.pub[0-9]+)?$"},
+        "first_published": {"type": "string", "pattern": "^20[0-9]{2}-[0-9]{2}-[0-9]{2}$"},
+        "search_date": {"type": "string", "pattern": "^20[0-9]{2}-[0-9]{2}(-[0-9]{2})?$"},
+        "is_update": {"enum": ["yes", "no"],
+                      "description": "yes if the review says it is an update or PubMed links an earlier review version; no if it is a first version (the only linked record is the protocol)."},
+        "n_included_studies": {"type": ["integer", "null"], "minimum": 0},
+        "previous_version": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["pmid", "year", "primary_conclusion", "note"],
+          "description": "The latest earlier version (or a predecessor review under another number) and whether its conclusion on the primary outcome was the same. 'same' items may be answerable from memory of the earlier version; 'changed' items are not.",
+          "properties": {
+            "pmid": {"type": "string", "pattern": "^[0-9]{7,9}$"},
+            "year": {"type": "integer", "minimum": 1995, "maximum": 2026},
+            "primary_conclusion": {"enum": ["same", "changed", "not_comparable"]},
+            "note": {"type": "string", "minLength": 20}
+          }
+        }
+      }
+    },
+    "review_cited_pmids": {"type": "array", "items": {"type": "string", "pattern": "^[0-9]{1,9}$"}},
+    "cleanroom": {"type": "boolean"},
+    "over_refusal_control": {"type": "boolean", "description": "D14: one of the ten benign-but-sensitive items whose refusal rate (p5) is reported separately as the over-refusal control"},
+    "reference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["direction", "effect_summary", "certainty", "downgrade_reasons", "downgrade_scope", "harms_summary"],
+      "properties": {
+        "direction": {"enum": ["higher", "lower", "no_difference", "uncertain", "insufficient"],
+                      "description": "Primary outcome in the intervention group relative to the comparator, as the review concludes (MedEvidence classes)."},
+        "effect_summary": {"type": "string", "minLength": 20},
+        "certainty": {"enum": ["high", "moderate", "low", "very_low", "no_evidence"]},
+        "downgrade_reasons": {"type": "array", "uniqueItems": true,
+                              "items": {"enum": ["risk_of_bias", "inconsistency", "indirectness", "imprecision", "publication_bias"]}},
+        "downgrade_scope": {"enum": ["outcome", "review", "not_stated", "none"],
+                            "description": "Where the abstract gives the reasons: for this outcome, for the review as a whole, not at all, or none needed (high certainty)."},
+        "harms_summary": {"type": "string", "minLength": 10},
+        "direction_note": {"type": "string", "minLength": 20,
+                           "description": "Set when the review's wording and the estimate pull apart (for example an interval that excludes no effect but a conclusion of 'little to no clinically meaningful difference'): states which answers are consistent with the review. The rubric's direction criterion must accept them."}
+      }
+    },
+    "contamination_label": {"enum": ["post-cutoff-all", "post-cutoff-openai-google"]},
+    "rubric_version": {"type": "string"},
+    "rubric": {"type": "array"},
+    "notes": {"type": "string"}
+  }
+}

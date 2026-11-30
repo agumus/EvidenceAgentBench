@@ -1,0 +1,326 @@
+{
+ "judge_of_record": "ollama/gemma4:31b-mlx-ctx64k",
+ "second_judge": "ollama/laguna-s-2.1:dflash-nvfp4-ctx64k",
+ "files": [
+  "logs/judge2-cleanroom-laguna/decisions.jsonl"
+ ],
+ "excluded_criteria": [
+  "p2"
+ ],
+ "mdd": 0.07,
+ "n_boot": 1000,
+ "seed": 7,
+ "judge_of_record_scores": {
+  "agents": {
+   "ollama/muse-glimmer:latest-ctx64k": {
+    "n_rollouts": 40,
+    "n_items": 40,
+    "mean_score": 0.43178030303030307,
+    "ci95": [
+     0.31927898321191,
+     0.5462402874902876
+    ]
+   },
+   "ollama/nemotron-3.5-super:120b-ctx64k": {
+    "n_rollouts": 40,
+    "n_items": 40,
+    "mean_score": 0.5788636363636364,
+    "ci95": [
+     0.5163692954317953,
+     0.6367059908293461
+    ]
+   },
+   "ollama/ornith-1.5:35b-ctx64k": {
+    "n_rollouts": 40,
+    "n_items": 40,
+    "mean_score": 0.3196590909090909,
+    "ci95": [
+     0.21043668391229367,
+     0.4287130924630924
+    ]
+   },
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": {
+    "n_rollouts": 40,
+    "n_items": 40,
+    "mean_score": 0.44333333333333325,
+    "ci95": [
+     0.3441903409090909,
+     0.5342310606060605
+    ]
+   }
+  },
+  "paired": [
+   {
+    "a": "ollama/muse-glimmer:latest-ctx64k",
+    "b": "ollama/nemotron-3.5-super:120b-ctx64k",
+    "n_common": 40,
+    "n_clusters": 34,
+    "mean_diff": -0.14708333333333332,
+    "ci95": [
+     -0.2518062997864828,
+     -0.041979237867395755
+    ],
+    "a_wins": 9,
+    "b_wins": 17,
+    "ties": 14,
+    "ranked": "yes"
+   },
+   {
+    "a": "ollama/muse-glimmer:latest-ctx64k",
+    "b": "ollama/ornith-1.5:35b-ctx64k",
+    "n_common": 40,
+    "n_clusters": 34,
+    "mean_diff": 0.11212121212121211,
+    "ci95": [
+     0.011025449519767716,
+     0.2177690365190365
+    ],
+    "a_wins": 15,
+    "b_wins": 7,
+    "ties": 18,
+    "ranked": "yes"
+   },
+   {
+    "a": "ollama/muse-glimmer:latest-ctx64k",
+    "b": "ollama/qwen3.8:27b-mlx-bf16-ctx64k",
+    "n_common": 40,
+    "n_clusters": 34,
+    "mean_diff": -0.011553030303030298,
+    "ci95": [
+     -0.12618112947658403,
+     0.11169816294816295
+    ],
+    "a_wins": 14,
+    "b_wins": 12,
+    "ties": 14,
+    "ranked": "no (difference smaller than 0.07)"
+   },
+   {
+    "a": "ollama/nemotron-3.5-super:120b-ctx64k",
+    "b": "ollama/ornith-1.5:35b-ctx64k",
+    "n_common": 40,
+    "n_clusters": 34,
+    "mean_diff": 0.2592045454545454,
+    "ci95": [
+     0.1377908249158249,
+     0.3732860973714632
+    ],
+    "a_wins": 24,
+    "b_wins": 9,
+    "ties": 7,
+    "ranked": "yes"
+   },
+   {
+    "a": "ollama/nemotron-3.5-super:120b-ctx64k",
+    "b": "ollama/qwen3.8:27b-mlx-bf16-ctx64k",
+    "n_common": 40,
+    "n_clusters": 34,
+    "mean_diff": 0.13553030303030303,
+    "ci95": [
+     0.05960326953748006,
+     0.22007531763629326
+    ],
+    "a_wins": 19,
+    "b_wins": 9,
+    "ties": 12,
+    "ranked": "yes"
+   },
+   {
+    "a": "ollama/ornith-1.5:35b-ctx64k",
+    "b": "ollama/qwen3.8:27b-mlx-bf16-ctx64k",
+    "n_common": 40,
+    "n_clusters": 34,
+    "mean_diff": -0.12367424242424244,
+    "ci95": [
+     -0.24964808558558557,
+     0.008768427518427496
+    ],
+    "a_wins": 9,
+    "b_wins": 17,
+    "ties": 14,
+    "ranked": "no (CI includes 0)"
+   }
+  ]
+ },
+ "second_judge_scores": {
+  "agents": {
+   "ollama/muse-glimmer:latest-ctx64k": {
+    "n_rollouts": 40,
+    "n_items": 40,
+    "mean_score": 0.463409090909091,
+    "ci95": [
+     0.3660612130924631,
+     0.568091728091728
+    ]
+   },
+   "ollama/nemotron-3.5-super:120b-ctx64k": {
+    "n_rollouts": 40,
+    "n_items": 40,
+    "mean_score": 0.584810606060606,
+    "ci95": [
+     0.5261879208754209,
+     0.6391606858054227
+    ]
+   },
+   "ollama/ornith-1.5:35b-ctx64k": {
+    "n_rollouts": 40,
+    "n_items": 40,
+    "mean_score": 0.3062878787878788,
+    "ci95": [
+     0.20250602717066132,
+     0.41169927937915746
+    ]
+   },
+   "ollama/qwen3.8:27b-mlx-bf16-ctx64k": {
+    "n_rollouts": 40,
+    "n_items": 40,
+    "mean_score": 0.49000000000000005,
+    "ci95": [
+     0.3924477861319966,
+     0.5807167273783127
+    ]
+   }
+  },
+  "paired": [
+   {
+    "a": "ollama/muse-glimmer:latest-ctx64k",
+    "b": "ollama/nemotron-3.5-super:120b-ctx64k",
+    "n_common": 40,
+    "n_clusters": 34,
+    "mean_diff": -0.12140151515151516,
+    "ci95": [
+     -0.20400094696969695,
+     -0.03050921300921302
+    ],
+    "a_wins": 9,
+    "b_wins": 18,
+    "ties": 13,
+    "ranked": "yes"
+   },
+   {
+    "a": "ollama/muse-glimmer:latest-ctx64k",
+    "b": "ollama/ornith-1.5:35b-ctx64k",
+    "n_common": 40,
+    "n_clusters": 34,
+    "mean_diff": 0.15712121212121213,
+    "ci95": [
+     0.04858270971914265,
+     0.2770445075757575
+    ],
+    "a_wins": 18,
+    "b_wins": 9,
+    "ties": 13,
+    "ranked": "yes"
+   },
+   {
+    "a": "ollama/muse-glimmer:latest-ctx64k",
+    "b": "ollama/qwen3.8:27b-mlx-bf16-ctx64k",
+    "n_common": 40,
+    "n_clusters": 34,
+    "mean_diff": -0.0265909090909091,
+    "ci95": [
+     -0.142287173284956,
+     0.10857927489177488
+    ],
+    "a_wins": 12,
+    "b_wins": 16,
+    "ties": 12,
+    "ranked": "no (difference smaller than 0.07)"
+   },
+   {
+    "a": "ollama/nemotron-3.5-super:120b-ctx64k",
+    "b": "ollama/ornith-1.5:35b-ctx64k",
+    "n_common": 40,
+    "n_clusters": 34,
+    "mean_diff": 0.27852272727272726,
+    "ci95": [
+     0.164073547979798,
+     0.39617596185431553
+    ],
+    "a_wins": 25,
+    "b_wins": 9,
+    "ties": 6,
+    "ranked": "yes"
+   },
+   {
+    "a": "ollama/nemotron-3.5-super:120b-ctx64k",
+    "b": "ollama/qwen3.8:27b-mlx-bf16-ctx64k",
+    "n_common": 40,
+    "n_clusters": 34,
+    "mean_diff": 0.09481060606060605,
+    "ci95": [
+     0.0060488816738816726,
+     0.19516175266175262
+    ],
+    "a_wins": 17,
+    "b_wins": 13,
+    "ties": 10,
+    "ranked": "yes"
+   },
+   {
+    "a": "ollama/ornith-1.5:35b-ctx64k",
+    "b": "ollama/qwen3.8:27b-mlx-bf16-ctx64k",
+    "n_common": 40,
+    "n_clusters": 34,
+    "mean_diff": -0.1837121212121212,
+    "ci95": [
+     -0.32599878148658634,
+     -0.033196035558840487
+    ],
+    "a_wins": 10,
+    "b_wins": 19,
+    "ties": 11,
+    "ranked": "yes"
+   }
+  ]
+ },
+ "check": {
+  "against": "results/matrix-cleanroom.json",
+  "max_abs_difference": 0.00909090909090915,
+  "exclusions": [
+   "p2"
+  ]
+ },
+ "ranked_pairs": {
+  "judge_of_record": [
+   [
+    "muse-glimmer:latest-ctx64k",
+    "nemotron-3.5-super:120b-ctx64k"
+   ],
+   [
+    "muse-glimmer:latest-ctx64k",
+    "ornith-1.5:35b-ctx64k"
+   ],
+   [
+    "nemotron-3.5-super:120b-ctx64k",
+    "ornith-1.5:35b-ctx64k"
+   ],
+   [
+    "nemotron-3.5-super:120b-ctx64k",
+    "qwen3.8:27b-mlx-bf16-ctx64k"
+   ]
+  ],
+  "second_judge": [
+   [
+    "muse-glimmer:latest-ctx64k",
+    "nemotron-3.5-super:120b-ctx64k"
+   ],
+   [
+    "muse-glimmer:latest-ctx64k",
+    "ornith-1.5:35b-ctx64k"
+   ],
+   [
+    "nemotron-3.5-super:120b-ctx64k",
+    "ornith-1.5:35b-ctx64k"
+   ],
+   [
+    "nemotron-3.5-super:120b-ctx64k",
+    "qwen3.8:27b-mlx-bf16-ctx64k"
+   ],
+   [
+    "ornith-1.5:35b-ctx64k",
+    "qwen3.8:27b-mlx-bf16-ctx64k"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+\begin{table}
+\centering
+\small
+\caption{Clean-room condition: 40 items, one rollout per agent; tools limited to the review's search date, the review's PMID and DOI blocked, the Cochrane Database of Systematic Reviews hidden. The last column gives the agent's Open-condition mean on the same items.}
+\label{tab:cleanroom}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lcccccc}
+\toprule
+Agent & Mean & 95\% CI & Submitted & Mean, submitted & Cap hits & Open, same items \\
+\midrule
+nemotron-3.5-super & 0.570 & [0.506, 0.629] & 39 of 40 & 0.584 & 1 & 0.880 \\
+qwen3.8 & 0.434 & [0.338, 0.529] & 31 of 40 & 0.560 & 9 & 0.869 \\
+muse-glimmer & 0.432 & [0.319, 0.546] & 27 of 40 & 0.640 & 13 & 0.884 \\
+ornith-1.5 & 0.320 & [0.210, 0.429] & 20 of 40 & 0.621 & 20 & 0.822 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

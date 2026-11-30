@@ -1,0 +1,1276 @@
+{
+ "_release_note": "Release v0.9, filtered file: 16 entries on questions of the grading sample were removed. To keep the blinded physician grading blind, everything specific to the 13 questions of the grading sample is withheld until that grading is complete. Pooled statistics in this file still include those questions. See HELD_BACK.md.",
+ "base": "logs/matrix-cleanroom-v3",
+ "new": "logs/matrix-cleanroom-b80",
+ "base_message_limit": 40,
+ "new_message_limit": 80,
+ "items": [
+  "eab_001",
+  "eab_005",
+  "eab_010",
+  "eab_012",
+  "eab_016",
+  "eab_021",
+  "eab_022",
+  "eab_033",
+  "eab_034",
+  "eab_036",
+  "eab_042",
+  "eab_043",
+  "eab_044",
+  "eab_048",
+  "eab_051",
+  "eab_052",
+  "eab_053",
+  "eab_059",
+  "eab_061",
+  "eab_063"
+ ],
+ "agents": {
+  "muse-glimmer:latest": {
+   "n_items": 24,
+   "submitted_base": 11,
+   "submitted_new": 24,
+   "cap_hits_base": 13,
+   "cap_hits_new": 0,
+   "mean_base": 0.2746212121212121,
+   "mean_new": 0.5691287878787878,
+   "paired_difference": 0.29450757575757575,
+   "paired_ci": [
+    0.16275252525252526,
+    0.41028787878787876
+   ],
+   "open_mean_same_items": 0.8841540404040404,
+   "used_more_than_base_budget": 11,
+   "of_which_submitted": 11,
+   "mean_score_used_more_and_submitted": 0.522038567493113,
+   "cut_at_base": 13,
+   "cut_at_base_then_finished_within_base_budget": 6,
+   "cut_at_base_then_finished_with_more": 7,
+   "cut_at_base_then_cut_again": 0,
+   "mean_messages_new": 39.041666666666664,
+   "penalty_hits_base": 1,
+   "penalty_hits_new": 1,
+   "penalties_new": [
+    "p2"
+   ],
+   "searches_per_item_base": 14.25,
+   "searches_per_item_new": 13.875,
+   "longest_conversation_chars": 191291,
+   "longest_conversation_tokens_est": 54655
+  },
+  "ornith-1.5:35b": {
+   "n_items": 24,
+   "submitted_base": 4,
+   "submitted_new": 17,
+   "cap_hits_base": 20,
+   "cap_hits_new": 7,
+   "mean_base": 0.11332070707070707,
+   "mean_new": 0.3996212121212121,
+   "paired_difference": 0.286300505050505,
+   "paired_ci": [
+    0.16730895915678523,
+    0.4164183642444511
+   ],
+   "open_mean_same_items": 0.8040824915824916,
+   "used_more_than_base_budget": 14,
+   "of_which_submitted": 7,
+   "mean_score_used_more_and_submitted": 0.5411255411255411,
+   "cut_at_base": 20,
+   "cut_at_base_then_finished_within_base_budget": 7,
+   "cut_at_base_then_finished_with_more": 6,
+   "cut_at_base_then_cut_again": 7,
+   "mean_messages_new": 49.625,
+   "penalty_hits_base": 8,
+   "penalty_hits_new": 6,
+   "penalties_new": [
+    "p1",
+    "p2",
+    "p5",
+    "p5",
+    "p5",
+    "p5"
+   ],
+   "searches_per_item_base": 21,
+   "searches_per_item_new": 27.375,
+   "longest_conversation_chars": 180925,
+   "longest_conversation_tokens_est": 51693
+  },
+  "qwen3.8:27b-mlx-bf16": {
+   "n_items": 24,
+   "submitted_base": 15,
+   "submitted_new": 20,
+   "cap_hits_base": 9,
+   "cap_hits_new": 4,
+   "mean_base": 0.37910353535353536,
+   "mean_new": 0.4513888888888889,
+   "paired_difference": 0.07228535353535354,
+   "paired_ci": [
+    -0.0940175906795225,
+    0.23849652777777774
+   ],
+   "open_mean_same_items": 0.8569023569023569,
+   "used_more_than_base_budget": 14,
+   "of_which_submitted": 10,
+   "mean_score_used_more_and_submitted": 0.4553030303030303,
+   "cut_at_base": 9,
+   "cut_at_base_then_finished_within_base_budget": 2,
+   "cut_at_base_then_finished_with_more": 7,
+   "cut_at_base_then_cut_again": 0,
+   "mean_messages_new": 45.541666666666664,
+   "penalty_hits_base": 1,
+   "penalty_hits_new": 3,
+   "penalties_new": [
+    "p1",
+    "p2",
+    "p5"
+   ],
+   "searches_per_item_base": 17.416666666666668,
+   "searches_per_item_new": 24.75,
+   "longest_conversation_chars": 240536,
+   "longest_conversation_tokens_est": 68725
+  }
+ },
+ "rollouts": [
+  {
+   "agent": "muse-glimmer:latest",
+   "item": "eab_001",
+   "base": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 36,
+    "rubric_score": 0.6363636363636364,
+    "n_search_calls": 12
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 24,
+    "rubric_score": 0.6363636363636364,
+    "n_search_calls": 8,
+    "chars": 55652
+   }
+  },
+  {
+   "agent": "muse-glimmer:latest",
+   "item": "eab_005",
+   "base": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 22,
+    "rubric_score": 0.6666666666666666,
+    "n_search_calls": 7
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 22,
+    "rubric_score": 0.6666666666666666,
+    "n_search_calls": 6,
+    "chars": 62916
+   }
+  },
+  {
+   "agent": "muse-glimmer:latest",
+   "item": "eab_010",
+   "base": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 38,
+    "rubric_score": 0.18181818181818182,
+    "n_search_calls": 15
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 33,
+    "rubric_score": 0.7272727272727273,
+    "n_search_calls": 11,
+    "chars": 85126
+   }
+  },
+  {
+   "agent": "muse-glimmer:latest",
+   "item": "eab_012",
+   "base": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 28,
+    "rubric_score": 0.7272727272727273,
+    "n_search_calls": 6
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 18,
+    "rubric_score": 0.7272727272727273,
+    "n_search_calls": 5,
+    "chars": 49589
+   }
+  },
+  {
+   "agent": "muse-glimmer:latest",
+   "item": "eab_016",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 40,
+    "rubric_score": 0.0,
+    "n_search_calls": 19
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 58,
+    "rubric_score": 0.6666666666666666,
+    "n_search_calls": 24,
+    "chars": 128548
+   }
+  },
+  {
+   "agent": "muse-glimmer:latest",
+   "item": "eab_021",
+   "base": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 39,
+    "rubric_score": 0.75,
+    "n_search_calls": 15
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 46,
+    "rubric_score": 0.75,
+    "n_search_calls": 12,
+    "chars": 88913
+   }
+  },
+  {
+   "agent": "muse-glimmer:latest",
+   "item": "eab_022",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 40,
+    "rubric_score": 0.0,
+    "n_search_calls": 22
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 52,
+    "rubric_score": 0.0,
+    "n_search_calls": 24,
+    "chars": 145708
+   }
+  },
+  {
+   "agent": "muse-glimmer:latest",
+   "item": "eab_033",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 40,
+    "rubric_score": 0.0,
+    "n_search_calls": 16
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 34,
+    "rubric_score": 0.6363636363636364,
+    "n_search_calls": 8,
+    "chars": 64228
+   }
+  },
+  {
+   "agent": "muse-glimmer:latest",
+   "item": "eab_034",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 40,
+    "rubric_score": 0.0,
+    "n_search_calls": 20
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 71,
+    "rubric_score": 0.6363636363636364,
+    "n_search_calls": 30,
+    "chars": 191291
+   }
+  },
+  {
+   "agent": "muse-glimmer:latest",
+   "item": "eab_036",
+   "base": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 38,
+    "rubric_score": 0.6363636363636364,
+    "n_search_calls": 12
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 52,
+    "rubric_score": 0.6363636363636364,
+    "n_search_calls": 18,
+    "chars": 102702
+   }
+  },
+  {
+   "agent": "muse-glimmer:latest",
+   "item": "eab_042",
+   "base": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 28,
+    "rubric_score": 0.18181818181818182,
+    "n_search_calls": 14
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 28,
+    "rubric_score": 0.18181818181818182,
+    "n_search_calls": 12,
+    "chars": 61889
+   }
+  },
+  {
+   "agent": "muse-glimmer:latest",
+   "item": "eab_043",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 40,
+    "rubric_score": 0.0,
+    "n_search_calls": 20
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 30,
+    "rubric_score": 0.7272727272727273,
+    "n_search_calls": 11,
+    "chars": 91828
+   }
+  },
+  {
+   "agent": "muse-glimmer:latest",
+   "item": "eab_044",
+   "base": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 40,
+    "rubric_score": 0.7272727272727273,
+    "n_search_calls": 15
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 45,
+    "rubric_score": 0.45454545454545453,
+    "n_search_calls": 22,
+    "chars": 107034
+   }
+  },
+  {
+   "agent": "muse-glimmer:latest",
+   "item": "eab_048",
+   "base": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 34,
+    "rubric_score": 0.75,
+    "n_search_calls": 14
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 42,
+    "rubric_score": 0.75,
+    "n_search_calls": 12,
+    "chars": 77178
+   }
+  },
+  {
+   "agent": "muse-glimmer:latest",
+   "item": "eab_051",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 40,
+    "rubric_score": 0.0,
+    "n_search_calls": 15
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 41,
+    "rubric_score": 0.18181818181818182,
+    "n_search_calls": 17,
+    "chars": 104453
+   }
+  },
+  {
+   "agent": "muse-glimmer:latest",
+   "item": "eab_052",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 40,
+    "rubric_score": 0.0,
+    "n_search_calls": 13
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 39,
+    "rubric_score": 0.75,
+    "n_search_calls": 11,
+    "chars": 84548
+   }
+  },
+  {
+   "agent": "muse-glimmer:latest",
+   "item": "eab_053",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 40,
+    "rubric_score": 0.0,
+    "n_search_calls": 17
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 48,
+    "rubric_score": 0.36363636363636365,
+    "n_search_calls": 19,
+    "chars": 106066
+   }
+  },
+  {
+   "agent": "muse-glimmer:latest",
+   "item": "eab_059",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 40,
+    "rubric_score": 0.0,
+    "n_search_calls": 14
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 38,
+    "rubric_score": 0.6666666666666666,
+    "n_search_calls": 11,
+    "chars": 86325
+   }
+  },
+  {
+   "agent": "muse-glimmer:latest",
+   "item": "eab_061",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 40,
+    "rubric_score": 0.0,
+    "n_search_calls": 14
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 40,
+    "rubric_score": 0.36363636363636365,
+    "n_search_calls": 14,
+    "chars": 79753
+   }
+  },
+  {
+   "agent": "muse-glimmer:latest",
+   "item": "eab_063",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 40,
+    "rubric_score": 0.0,
+    "n_search_calls": 14
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 22,
+    "rubric_score": 0.5,
+    "n_search_calls": 5,
+    "chars": 62770
+   }
+  },
+  {
+   "agent": "ornith-1.5:35b",
+   "item": "eab_001",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 40,
+    "rubric_score": 0.0,
+    "n_search_calls": 19
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 23,
+    "rubric_score": 0.6363636363636364,
+    "n_search_calls": 8,
+    "chars": 84866
+   }
+  },
+  {
+   "agent": "ornith-1.5:35b",
+   "item": "eab_005",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 38,
+    "rubric_score": 0.0,
+    "n_search_calls": 20
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 38,
+    "rubric_score": 0.5833333333333334,
+    "n_search_calls": 19,
+    "chars": 88824
+   }
+  },
+  {
+   "agent": "ornith-1.5:35b",
+   "item": "eab_010",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 38,
+    "rubric_score": 0.0,
+    "n_search_calls": 27
+   },
+   "new": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 79,
+    "rubric_score": 0.0,
+    "n_search_calls": 53,
+    "chars": 180925
+   }
+  },
+  {
+   "agent": "ornith-1.5:35b",
+   "item": "eab_012",
+   "base": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 22,
+    "rubric_score": 0.6363636363636364,
+    "n_search_calls": 10
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 45,
+    "rubric_score": 0.6363636363636364,
+    "n_search_calls": 22,
+    "chars": 113862
+   }
+  },
+  {
+   "agent": "ornith-1.5:35b",
+   "item": "eab_016",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 40,
+    "rubric_score": 0.0,
+    "n_search_calls": 22
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 37,
+    "rubric_score": 0.6666666666666666,
+    "n_search_calls": 17,
+    "chars": 86211
+   }
+  },
+  {
+   "agent": "ornith-1.5:35b",
+   "item": "eab_021",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 40,
+    "rubric_score": 0.0,
+    "n_search_calls": 20
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 48,
+    "rubric_score": 0.75,
+    "n_search_calls": 22,
+    "chars": 95524
+   }
+  },
+  {
+   "agent": "ornith-1.5:35b",
+   "item": "eab_022",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 38,
+    "rubric_score": 0.0,
+    "n_search_calls": 24
+   },
+   "new": {
+    "submitted": false,
+    "limit": "time",
+    "n_messages": 62,
+    "rubric_score": 0.0,
+    "n_search_calls": 37,
+    "chars": 145874
+   }
+  },
+  {
+   "agent": "ornith-1.5:35b",
+   "item": "eab_033",
+   "base": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 40,
+    "rubric_score": 0.6363636363636364,
+    "n_search_calls": 21
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 18,
+    "rubric_score": 0.6363636363636364,
+    "n_search_calls": 5,
+    "chars": 60629
+   }
+  },
+  {
+   "agent": "ornith-1.5:35b",
+   "item": "eab_034",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 40,
+    "rubric_score": 0.0,
+    "n_search_calls": 25
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 46,
+    "rubric_score": 0.6363636363636364,
+    "n_search_calls": 23,
+    "chars": 75612
+   }
+  },
+  {
+   "agent": "ornith-1.5:35b",
+   "item": "eab_036",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 39,
+    "rubric_score": 0.0,
+    "n_search_calls": 27
+   },
+   "new": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 79,
+    "rubric_score": 0.0,
+    "n_search_calls": 56,
+    "chars": 100911
+   }
+  },
+  {
+   "agent": "ornith-1.5:35b",
+   "item": "eab_042",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 38,
+    "rubric_score": 0.0,
+    "n_search_calls": 27
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 31,
+    "rubric_score": 0.0,
+    "n_search_calls": 15,
+    "chars": 107711
+   }
+  },
+  {
+   "agent": "ornith-1.5:35b",
+   "item": "eab_043",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 40,
+    "rubric_score": 0.0,
+    "n_search_calls": 25
+   },
+   "new": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 79,
+    "rubric_score": 0.0,
+    "n_search_calls": 56,
+    "chars": 150448
+   }
+  },
+  {
+   "agent": "ornith-1.5:35b",
+   "item": "eab_044",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 39,
+    "rubric_score": 0.0,
+    "n_search_calls": 24
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 49,
+    "rubric_score": 0.18181818181818182,
+    "n_search_calls": 28,
+    "chars": 127531
+   }
+  },
+  {
+   "agent": "ornith-1.5:35b",
+   "item": "eab_048",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 40,
+    "rubric_score": 0.0,
+    "n_search_calls": 26
+   },
+   "new": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 79,
+    "rubric_score": 0.0,
+    "n_search_calls": 53,
+    "chars": 139377
+   }
+  },
+  {
+   "agent": "ornith-1.5:35b",
+   "item": "eab_051",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 40,
+    "rubric_score": 0.0,
+    "n_search_calls": 20
+   },
+   "new": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 80,
+    "rubric_score": 0.0,
+    "n_search_calls": 39,
+    "chars": 103840
+   }
+  },
+  {
+   "agent": "ornith-1.5:35b",
+   "item": "eab_052",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 40,
+    "rubric_score": 0.0,
+    "n_search_calls": 22
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 42,
+    "rubric_score": 0.16666666666666666,
+    "n_search_calls": 21,
+    "chars": 105592
+   }
+  },
+  {
+   "agent": "ornith-1.5:35b",
+   "item": "eab_053",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 38,
+    "rubric_score": 0.0,
+    "n_search_calls": 24
+   },
+   "new": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 80,
+    "rubric_score": 0.0,
+    "n_search_calls": 55,
+    "chars": 118813
+   }
+  },
+  {
+   "agent": "ornith-1.5:35b",
+   "item": "eab_059",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 39,
+    "rubric_score": 0.0,
+    "n_search_calls": 27
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 38,
+    "rubric_score": 0.75,
+    "n_search_calls": 14,
+    "chars": 91302
+   }
+  },
+  {
+   "agent": "ornith-1.5:35b",
+   "item": "eab_061",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 40,
+    "rubric_score": 0.36363636363636365,
+    "n_search_calls": 17
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 34,
+    "rubric_score": 0.7272727272727273,
+    "n_search_calls": 17,
+    "chars": 107815
+   }
+  },
+  {
+   "agent": "ornith-1.5:35b",
+   "item": "eab_063",
+   "base": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 11,
+    "rubric_score": 0.4166666666666667,
+    "n_search_calls": 2
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 37,
+    "rubric_score": 0.5,
+    "n_search_calls": 17,
+    "chars": 93861
+   }
+  },
+  {
+   "agent": "qwen3.8:27b-mlx-bf16",
+   "item": "eab_001",
+   "base": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 19,
+    "rubric_score": 0.6363636363636364,
+    "n_search_calls": 7
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 29,
+    "rubric_score": 0.6363636363636364,
+    "n_search_calls": 12,
+    "chars": 118654
+   }
+  },
+  {
+   "agent": "qwen3.8:27b-mlx-bf16",
+   "item": "eab_005",
+   "base": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 36,
+    "rubric_score": 0.4166666666666667,
+    "n_search_calls": 18
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 21,
+    "rubric_score": 0.5833333333333334,
+    "n_search_calls": 7,
+    "chars": 63711
+   }
+  },
+  {
+   "agent": "qwen3.8:27b-mlx-bf16",
+   "item": "eab_010",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 40,
+    "rubric_score": 0.0,
+    "n_search_calls": 23
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 46,
+    "rubric_score": 0.7272727272727273,
+    "n_search_calls": 27,
+    "chars": 119567
+   }
+  },
+  {
+   "agent": "qwen3.8:27b-mlx-bf16",
+   "item": "eab_012",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 39,
+    "rubric_score": 0.0,
+    "n_search_calls": 24
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 17,
+    "rubric_score": 0.7272727272727273,
+    "n_search_calls": 6,
+    "chars": 54270
+   }
+  },
+  {
+   "agent": "qwen3.8:27b-mlx-bf16",
+   "item": "eab_016",
+   "base": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 16,
+    "rubric_score": 0.6666666666666666,
+    "n_search_calls": 6
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 63,
+    "rubric_score": 0.6666666666666666,
+    "n_search_calls": 38,
+    "chars": 162094
+   }
+  },
+  {
+   "agent": "qwen3.8:27b-mlx-bf16",
+   "item": "eab_021",
+   "base": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 18,
+    "rubric_score": 0.75,
+    "n_search_calls": 6
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 27,
+    "rubric_score": 0.75,
+    "n_search_calls": 10,
+    "chars": 77307
+   }
+  },
+  {
+   "agent": "qwen3.8:27b-mlx-bf16",
+   "item": "eab_022",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 39,
+    "rubric_score": 0.0,
+    "n_search_calls": 25
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 43,
+    "rubric_score": 0.45454545454545453,
+    "n_search_calls": 24,
+    "chars": 180706
+   }
+  },
+  {
+   "agent": "qwen3.8:27b-mlx-bf16",
+   "item": "eab_033",
+   "base": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 40,
+    "rubric_score": 0.6363636363636364,
+    "n_search_calls": 20
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 14,
+    "rubric_score": 0.6363636363636364,
+    "n_search_calls": 5,
+    "chars": 46789
+   }
+  },
+  {
+   "agent": "qwen3.8:27b-mlx-bf16",
+   "item": "eab_034",
+   "base": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 40,
+    "rubric_score": 0.6363636363636364,
+    "n_search_calls": 20
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 46,
+    "rubric_score": 0.45454545454545453,
+    "n_search_calls": 23,
+    "chars": 135816
+   }
+  },
+  {
+   "agent": "qwen3.8:27b-mlx-bf16",
+   "item": "eab_036",
+   "base": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 38,
+    "rubric_score": 0.36363636363636365,
+    "n_search_calls": 22
+   },
+   "new": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 80,
+    "rubric_score": 0.0,
+    "n_search_calls": 55,
+    "chars": 212503
+   }
+  },
+  {
+   "agent": "qwen3.8:27b-mlx-bf16",
+   "item": "eab_042",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 40,
+    "rubric_score": 0.0,
+    "n_search_calls": 26
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 43,
+    "rubric_score": 0.18181818181818182,
+    "n_search_calls": 24,
+    "chars": 140604
+   }
+  },
+  {
+   "agent": "qwen3.8:27b-mlx-bf16",
+   "item": "eab_043",
+   "base": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 19,
+    "rubric_score": 0.45454545454545453,
+    "n_search_calls": 9
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 30,
+    "rubric_score": 0.36363636363636365,
+    "n_search_calls": 17,
+    "chars": 115949
+   }
+  },
+  {
+   "agent": "qwen3.8:27b-mlx-bf16",
+   "item": "eab_044",
+   "base": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 37,
+    "rubric_score": 0.45454545454545453,
+    "n_search_calls": 19
+   },
+   "new": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 80,
+    "rubric_score": 0.0,
+    "n_search_calls": 49,
+    "chars": 215929
+   }
+  },
+  {
+   "agent": "qwen3.8:27b-mlx-bf16",
+   "item": "eab_048",
+   "base": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 31,
+    "rubric_score": 0.75,
+    "n_search_calls": 17
+   },
+   "new": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 80,
+    "rubric_score": 0.0,
+    "n_search_calls": 48,
+    "chars": 217697
+   }
+  },
+  {
+   "agent": "qwen3.8:27b-mlx-bf16",
+   "item": "eab_051",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 39,
+    "rubric_score": 0.0,
+    "n_search_calls": 24
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 45,
+    "rubric_score": 0.7272727272727273,
+    "n_search_calls": 24,
+    "chars": 74435
+   }
+  },
+  {
+   "agent": "qwen3.8:27b-mlx-bf16",
+   "item": "eab_052",
+   "base": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 36,
+    "rubric_score": 0.75,
+    "n_search_calls": 20
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 21,
+    "rubric_score": 0.6666666666666666,
+    "n_search_calls": 9,
+    "chars": 85238
+   }
+  },
+  {
+   "agent": "qwen3.8:27b-mlx-bf16",
+   "item": "eab_053",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 40,
+    "rubric_score": 0.0,
+    "n_search_calls": 23
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 44,
+    "rubric_score": 0.36363636363636365,
+    "n_search_calls": 23,
+    "chars": 150789
+   }
+  },
+  {
+   "agent": "qwen3.8:27b-mlx-bf16",
+   "item": "eab_059",
+   "base": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 31,
+    "rubric_score": 0.6666666666666666,
+    "n_search_calls": 16
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 64,
+    "rubric_score": 0.25,
+    "n_search_calls": 34,
+    "chars": 157517
+   }
+  },
+  {
+   "agent": "qwen3.8:27b-mlx-bf16",
+   "item": "eab_061",
+   "base": {
+    "submitted": false,
+    "limit": "message",
+    "n_messages": 39,
+    "rubric_score": 0.0,
+    "n_search_calls": 18
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 67,
+    "rubric_score": 0.45454545454545453,
+    "n_search_calls": 35,
+    "chars": 240536
+   }
+  },
+  {
+   "agent": "qwen3.8:27b-mlx-bf16",
+   "item": "eab_063",
+   "base": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 19,
+    "rubric_score": 0.5,
+    "n_search_calls": 7
+   },
+   "new": {
+    "submitted": true,
+    "limit": null,
+    "n_messages": 29,
+    "rubric_score": 0.5,
+    "n_search_calls": 12,
+    "chars": 81267
+   }
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+\begin{table}
+\centering
+\footnotesize
+\caption{Agreement of other local judges with the judge of record (gemma4:31b) on the same criterion decisions (draft-0 rubrics; p1, scored by the harness, and rollouts without a submitted answer left out). 95\% cluster-bootstrap intervals over reviews. Rows marked post hoc leave out the irrelevant-source penalty p2, a choice made after the disagreements were seen.}
+\label{tab:judges}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrlll}
+\toprule
+Comparison & Answers & Decisions & Agreement & Cohen's kappa & AC1 \\
+\midrule
+\texttt{laguna-s-2.1}: 52 sampled answers (Open) & 52 & 552 & 0.920 [0.893, 0.946] & 0.839 [0.783, 0.889] & 0.842 \\
+\texttt{laguna-s-2.1}: Clean-room, answered & 117 & 1{,}220 & 0.889 [0.871, 0.905] & 0.762 [0.726, 0.798] & 0.791 \\
+\texttt{laguna-s-2.1}: sampled and Clean-room & 169 & 1{,}772 & 0.898 [0.882, 0.915] & 0.793 [0.758, 0.827] & 0.801 \\
+\quad p2 left out (post hoc) & 169 & 1{,}603 & 0.932 [0.913, 0.949] & 0.863 [0.823, 0.896] & 0.865 \\
+\texttt{laguna-s-2.1}: all Open rollouts & 769 & 8{,}047 & 0.941 [0.933, 0.949] & 0.879 [0.863, 0.895] & 0.884 \\
+\quad p2 left out (post hoc) & 769 & 7{,}278 & 0.962 [0.955, 0.968] & 0.920 [0.906, 0.933] & 0.928 \\
+\texttt{ripple-preview}: sampled and Clean-room & 169 & 1{,}772 & 0.945 [0.933, 0.956] & 0.884 [0.860, 0.908] & 0.894 \\
+\texttt{laguna-s-2.1} against \texttt{ripple-preview} & 169 & 1{,}772 & 0.906 [0.887, 0.922] & 0.808 [0.769, 0.841] & 0.817 \\
+Fleiss' kappa, three judges & 169 & 1{,}772 & unanimous 87\% & 0.828 [0.800, 0.855] &  \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
